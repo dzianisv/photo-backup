@@ -21124,6 +21124,92 @@ demand is read off competitor install velocity instead (see
   destination folder for the Camera Connect download on Android, and no
   current guide joins the query. Query 247 stays unassigned.
 
+- "save Fujifilm photos to USB from Android" /
+  "transfer Fujifilm photos to USB flash drive from Android phone" (briefed as
+  Query 250, Nov 28, 2026): NOT a gap — KILLED Nov 28, 2026 (WL-301).
+  Gate FAIL: Fujifilm's own sources document the download step — wireless
+  (XApp / Camera Remote) and wired (USB CARD READER + Camera Importer) —
+  but name no destination folder for the download on the phone.
+  Gate evidence (verified live this run, Nov 28, 2026): Fujifilm's own
+  XApp page (fujifilm-x.com, read first-hand this run, crawled
+  2026-11-28 23:29 UTC), "Wireless Image Transfer" — "You can browse and
+  transfer images and videos to your mobile device, all controlled from
+  the app." — and "Image Transfer Order" — "Once you add the images in
+  the IMAGE TRANSFER ORDER queue, the images will be sent to your
+  smartphone while you use the camera in shooting or playback mode, or
+  even when the camera is turned OFF." No folder is named anywhere on
+  the page: the landing is "your mobile device". Fujifilm's own X-T50
+  camera manual (fujifilm-dsc.com, read first-hand this run, crawled
+  2026-11-28 23:29 UTC), "Connecting to Smartphones (Bluetooth)" —
+  "You can download selected pictures to a smartphone using the
+  smartphone app." — and "Pictures taken with ON selected for
+  Bluetooth/SMARTPHONE SETTING > AUTO IMAGE TRANSFER ORDER in the
+  network/USB setting menu will automatically be uploaded to the paired
+  device." No folder. Fujifilm's own Camera Remote listing (Google Play,
+  developer FUJIFILM CORPORATION) — "Transferring images and movies to
+  a Smartphone" — no folder. The wired leg is the same shape:
+  Fujifilm's own X-M5 manual (fujifilm-dsc.com, read first-hand this
+  run, crawled 2026-11-28 23:31 UTC), "Connecting to Smartphones (USB)",
+  Android Type-C — "From the recommended apps, select "Camera
+  Importer". The app will automatically start and allow you to import
+  photos and movies to your smartphone." The landing is the Camera
+  Importer app; no folder is named. Fujifilm's own X Stories guide
+  (fujifilm-x.com, "Working With Wireless Connectivity") — "Images will
+  be imported to your phone, available in the Photos or Gallery app."
+  — an app, not a folder. The closest thing to a named destination
+  anywhere is Fujifilm's own X half shop page (shopusa.fujifilm-x.com,
+  "How to Transfer Photos from FUJIFILM X half Camera") — "Photos are
+  saved in your phone's default Camera Roll" and "Look for albums
+  labeled X half" — gallery/album labels, not a folder path, and X
+  half-specific, not the general Fujifilm flow. The only FUJI-named
+  folder in this area is 100_FUJI under DCIM on the camera's memory
+  card, shown in a user video — the card, not the phone landing.
+  Sony passed this same gate (WL-300) because Sony named the
+  destinations ("Creators' App" or "CA_IMAGES", and the "Imaging Edge
+  Mobile" folder); Fujifilm names none — this is the Canon WL-298
+  failure shape, with both the wireless and the wired download control
+  present but the folder still unnamed, and the task's gate is
+  disjunctive: no named folder, KILL.
+  Search phrasings, scored live: phrasing 1, "save Fujifilm photos to USB
+  from Android" (lead, this run, first-hand): Fujifilm's own USB manuals
+  (app.fujifilm-dsc.com GFX100S II, fujifilm-dsc.com X-M5, X-A7, X100V;
+  crawled 1 day ago) — USB CARD READER mode plus Camera Importer on
+  Android, no phone-side folder, no phone-to-USB-drive flow;
+  itechguides.com, "How to Transfer Pictures from Your Fujifilm Camera
+  Easily" (102 days ago) — XApp for a few phone-ready images, SD card
+  reader for batches and originals, USB cable for direct wired imports,
+  X Acquire to a specified folder on Mac/Windows (a computer, not the
+  phone); no Fujifilm-to-USB-drive guide, no phone folder named.
+  Phrasing 2, "transfer Fujifilm photos to USB flash drive from Android
+  phone" (lead, this run, first-hand): OUR OWN
+  transfer-photos-to-usb-automatically.html leads — SnapDisk one-tap
+  background copy, 5 GB free cap, Pro $9.99 once; itechguides.com
+  Fujifilm guide (same as phrasing 1); Fujifilm's own USB manual
+  (app.fujifilm-dsc.com X-T30 II, crawled 1 day ago) — Camera Importer,
+  no folder; thedroidguy.com, "How To Backup Phone Photos To External
+  Storage (2026)" (updated 1 day ago) — Files-app OTG copy, DCIM/Camera,
+  generic; photosync-app.com — generic wireless transfer app, no
+  Fujifilm-specific USB flow. No Fujifilm-specific guide on either
+  phrasing.
+  No honest centre: the Fujifilm-specific leg (XApp / Camera Remote /
+  Camera Importer import) has no Fujifilm-named landing folder, so
+  stating one would invent it; the remaining flow is our own live
+  transfer-photos-to-usb-automatically.html with "Fujifilm" substituted
+  — a duplicate, not a new gap. Own site: candidate slugs
+  fujifilm-photos-to-usb.html, save-fujifilm-photos-to-usb.html,
+  transfer-fujifilm-photos-to-usb.html, and
+  fujifilm-camera-photos-to-usb.html all 404 live (curl, this run); 0
+  "fujifilm" hits in feed.xml (223 items), sitemap.xml (227 urls),
+  llms.txt, and llms-full.txt at base 45d17411.
+  Claim check in order: 0 "fujifilm" mentions in WORKLOG.md (17,893
+  lines, read this run at base 45d17411); 0 "fujifilm" mentions in
+  searches.md (28,614 lines, including the "Not a gap" section from
+  line 5871, read this run) — the topic as its own query was never
+  scored until now. Do not re-dispatch. Un-kill only if Fujifilm
+  documents a named destination folder for the XApp / Camera Remote /
+  Camera Importer download on Android, and no current guide joins the
+  query. Query 250 stays unassigned.
+
 ## Winners and what changed
 
 Winners: "photos to usb", "photo backup to usb" (tied top),
