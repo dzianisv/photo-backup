@@ -28443,3 +28443,172 @@ unchanged (already "Back up photos & videos to a USB disk").
   phone with a real gallery landing — a real file, not a cache — with the
   2-megapixel auto-download limit, the RAW and video limits, and the
   100-at-a-time cap stated rather than hidden.
+### 222. "Save Sony photos to USB from Android, no computer" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 249, Nov 28, 2026 (WL-300).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a photo already on a Sony camera, downloaded on the Android phone itself
+  with Creators' App (recent bodies) or Imaging Edge Mobile (older bodies),
+  saved to the phone in the folder Sony names ("Creators' App" or "CA_IMAGES",
+  or the "Imaging Edge Mobile" folder), onto a USB drive plugged into the
+  phone, no computer — with the size question stated (the import defaults to
+  2-megapixel still images; the full-size setting is the keeping download, and
+  RAW files need it too), the destinations named as Sony names them (two folder
+  names, not an absolute path — Sony publishes no absolute Android path for the
+  download folder, and does not say which of the two names applies when), the
+  viewing-versus-saving untangling stated (looking at a photo in Creators' App
+  shows a streamed copy from the camera; only Import writes a file to the
+  phone), the app-only trap stated (a photo imported into Creators' App but
+  never saved to the phone's album lives in the app's private storage,
+  invisible to the gallery and to SnapDisk, with no picker route into it — the
+  Saving Destination setting, internal storage or SD card, is the control),
+  the RAW limit stated (the picker route does not keep .arw, so an ARW RAW
+  file needs the default run and the gallery check, or the card-reader route),
+  the Android-version limit stated (Creators' App needs Android 13.0 to 17.0
+  per its own Play listing), the differential-import limit stated (only images
+  captured after the setting was turned on, at the size setting you left it
+  on), and the Transfer & Tagging limit stated (Sony's wired route names no
+  landing folder at all — only that imported images are always stored in
+  internal memory). Our own Sony Xperia article ranks top on both phrasings and
+  never opens a Sony camera app — it is about a Sony phone, not a Sony camera;
+  the generic phone-to-USB guides never name the Creators' App import legs; no
+  Sony-camera listing ranks on any phrasing.
+  The gap stands ONLY on that narrow angle: the Sony photo, downloaded from
+  the camera into Creators' App or Imaging Edge Mobile, saved to the phone in
+  the folder Sony names, onto a USB drive, no computer, with the 2-megapixel
+  default stated, the folder names stated as Sony states them with the
+  no-absolute-path limit stated rather than hidden, and the RAW and
+  Android-version limits stated plainly.
+- Gate evidence (verified live this run, Nov 28, 2026): Sony's own Creators'
+  App Help Guide, "Importing camera images"
+  (helpguide.sony.net/di-app/ca/v1/en/contents/CA_import_from_camera.html, read
+  first-hand this run, crawled 2026-11-28 22:31 UTC) — "You can transfer images
+  stored on the memory card inside the camera to the smartphone (Creators'
+  App). You can select which images to transfer with your smartphone or with
+  your camera." — "Transferred images will be stored in the “Creators' App” or
+  “CA_IMAGES” folder." — "On your smartphone, launch Creators' App." — "Open
+  the (Cameras) screen and select [Import]." — "The camera and smartphone will
+  be connected by Wi-Fi via the Bluetooth function, and captured images on the
+  camera will be displayed on the Creators' App screen." — "Select which images
+  to transfer, and then select (Transfer) at the bottom of the screen." —
+  Camera-led: "Press the (Playback) button on the camera to switch the camera
+  to the playback mode." — "Press the (Transfer) button." — "Select which images
+  to transfer." — "When the message [Image import starts, once you connect to
+  your camera via Wi-Fi.] appears, select [OK]." — "While the camera is turned
+  off, you can turn the camera on temporarily using your smartphone, and use
+  the smartphone to view and transfer images stored on the camera." —
+  "Depending on the material in which your camera is placed, such as a metal
+  case, this function may not work." — "Note that removing the camera battery
+  while a transfer is paused will prevent you from resuming the transfer." —
+  Differential import: "Open the (Cameras) screen and select [Others] →
+  [Differential import settings] → turn on [Use differential import]." —
+  "With some cameras, you can automatically import only images that have not
+  yet been imported." Sony's own Creators' App Help Guide, "Cameras screen"
+  (helpguide.sony.net/di-app/ca/v1/en/contents/CA_camera_screen.html, read
+  first-hand this run, crawled 2026-11-28 22:33 UTC) — "[Saving Destination]
+  (Android only) — Selects whether to save images imported to the smartphone
+  to either the internal storage or an SD card." — "Image Size for Importing:
+  In the default settings, 2M (2 megapixel, approximately 2 million pixels)
+  still images are transferred." — "[USB connection] — You can connect from
+  here when connecting the camera and the smartphone with a USB cable." —
+  "[Storage] screen: You can view images imported to Creators' App or uploaded
+  to the cloud." Sony's own supported-cameras page (sony.net/ca/help/camera/,
+  read first-hand this run; the fetched copy carried a May 7, 2025 crawl stamp,
+  so newer bodies may be missing from the list as read) — no-update list:
+  ILCE-1M2, ILCE-9M3, ILCE-7CR, ILCE-7CM2, ILCE-6700, ZV-E1, ZV-E10M2, ZV-1F,
+  ZV-1M2, ILX-LR1; firmware-needed: ILCE-1 Ver. 2.00 or later, ILCE-7RM5 Ver.
+  2.00 or later, ILCE-7SM3 Ver. 3.00 or later, ILCE-7M4 Ver. 2.00 or later,
+  ILME-FX3 Ver. 3.00 or later, ILME-FX30 Ver. 2.00 or later — "For cameras
+  that cannot use Creators' App, use Imaging Edge Mobile." Sony's own community
+  article (community.sony.de, "Connecting your camera and smartphone for file
+  transfers and geotagging", read first-hand this run, crawled 2026-11-28 22:33
+  UTC) — "First things first: Download the Imaging Edge Mobile app. You’ll
+  find it (for free) on Google Play or the App Store." — "Looking for the
+  images you’ve transferred? You’ll find them inside the Imaging Edge Mobile
+  folder on your smartphone." — "To change the size of the images you transfer,
+  open the Imaging Edge Mobile app and go to Settings > Copy Image Size. You
+  can then choose between Original, 2M or VGA." Sony's own Transfer &
+  Tagging guide, "Importing images via a USB mass storage connection"
+  (support.d-imaging.sony.co.jp/app/transfer/en/instruction/22_usb.php, read
+  first-hand this run, crawled 2026-11-28 22:33 UTC) — "Your camera connects
+  as a mass storage device via a USB cable in order to import images." —
+  Android needs a "Smartphone or tablet with support for USB host function,
+  USB-C® connector, and mass storage device class." — "You can also insert an
+  SD card containing images into an SD card reader, connect the SD card reader
+  to your smartphone, and import the images." — "The imported images are always
+  stored in internal memory." — no folder is named anywhere on the page.
+  Sony's own Creators' App Play listing
+  (play.google.com/store/apps/details?id=jp.co.sony.ips.portalapp, updated Nov
+  6, 2026) — "Operating environment: Android 13.0-17.0" — Price: 0 USD.
+  DPReview's test of the app
+  (dpreview.com/articles/sony-creators-app-tested-how-well-does-it-actually-work/)
+  — "If you want to transfer Raw files, you’ll need to change the 'Image Size
+  for Importing' option to 'Original,' even if you turned Raw on for the import
+  target option." — "The Creators’ App supports models going back to the a7S
+  III." Sony camera manuals describe the on-card folders as a folder number
+  plus MSDCF (for example 100MSDCF) inside DCIM, with a Date Form alternative,
+  and MP4 movies in folders named with a folder number plus ANV01. Sony's RAW
+  format is ARW (.arw files), per file-format references. Sony names the
+  on-phone destination folders — "Creators' App" or "CA_IMAGES", and the
+  "Imaging Edge Mobile" folder — and the download is a real file download with
+  a size setting, so the gate passes and the row is written, not killed. This
+  is the opposite of the Canon kill (WL-298, Query 247): Canon documented the
+  download step but named no folder anywhere on its own pages, while Sony
+  names the folders in its own help. It differs from the Nikon pass (WL-299,
+  Query 248) in one honest respect: Nikon names an absolute path
+  (/DCIM/Nikon/SnapBridge) while Sony names folder names only, with no absolute
+  path published — the article states both names as Sony states them, states
+  plainly that Sony publishes no absolute path, and never invents one.
+- Gap verified with two phrasings (lead, this run, first-hand): phrasing 1,
+  "save Sony photos to USB from Android" — our own Sony Xperia article (a Sony
+  phone, not a Sony camera), a generic phone-to-external-storage guide, Sony's
+  own Transfer & Tagging USB mass-storage guide (camera-to-phone import, stops
+  at the phone), and our own lending-phone and storage-full articles (generic
+  phone articles, never open a Sony camera app) — no Sony-camera-photos-to-USB
+  guide; phrasing 2, "transfer Sony camera photos to USB flash drive from
+  Android phone" — our own Sony Xperia article, a generic
+  phone-to-external-storage guide, a generic YouTube OTG video, a generic
+  ask-a-question guide, and a forum thread about moving phone photos to a flash
+  drive — no Sony-camera result at all on this phrasing, and no
+  Sony-camera-photos-to-USB guide on either phrasing.
+- Anti-duplicate check (first, before writing — the WL-189 lesson): new slug
+  docs/sony-camera-photos-to-usb.html verified 0 collisions in feed.xml,
+  sitemap.xml, blog index, llms.txt, and llms-full.txt before writing;
+  "sony-camera" returns 0 matches in feed.xml, sitemap.xml, blog index,
+  llms.txt, and llms-full.txt pre-write, 0 matches in searches.md for
+  "sony camera", "Creators", "Imaging Edge", "Alpha camera" or "Sony Alpha"
+  (whole file, including the "Not a gap" section — read, no kill; the "sony"
+  hits in searches.md are the Xperia Query 17 gap row, the Sony IMX258 passing
+  mention, and the Sony video-out passing mention — all read, none a kill),
+  and 0 matches in WORKLOG.md for "sony camera", "Creators", "Imaging Edge",
+  "Alpha camera" or "Sony Alpha" pre-write (the "sony" hits there are the
+  Xperia WL-47 row and passing mentions); 0 "sony-camera-photos-to-usb" slugs
+  in docs/ pre-write (git trees at base eab9f23c); the live URL 404s
+  (sony-camera-photos-to-usb.html, verified this run); 0 "sony-camera" hits in
+  live feed.xml and sitemap.xml (verified this run); never scored before, never
+  killed. Query 249 stays assigned to this row.
+- There are no near matches from other articles that cover the Sony save legs —
+  the near matches are our own generic flight, storage-full, and
+  transfer-automatically articles — all different, already-live articles,
+  untouched — plus the other camera articles (nikon-photos-to-usb.html,
+  dji-photos-to-usb.html, gopro-photos-to-usb.html), the Sony Xperia phone
+  article (sony-xperia-photos-to-usb.html — a phone, not a camera), the other
+  NAS articles (nextcloud-photos-to-usb.html, seafile-photos-to-usb.html,
+  qnap-photos-to-usb.html) and the other cloud articles
+  (google-drive-photos-to-usb.html, dropbox-photos-to-usb.html,
+  onedrive-photos-to-usb.html, icloud-photos-to-usb.html,
+  amazon-photos-to-usb.html, mega-photos-to-usb.html,
+  pcloud-photos-to-usb.html) and the other social articles
+  (whatsapp-photos-to-usb.html, telegram-photos-to-usb.html,
+  instagram-photos-to-usb.html, facebook-photos-to-usb.html,
+  snapchat-photos-to-usb.html, tiktok-photos-videos-to-usb.html,
+  x-twitter-photos-to-usb.html, kik-photos-to-usb.html,
+  pinterest-photos-to-usb.html, messenger-photos-to-usb.html) — all
+  different, already-live articles, untouched. Sony also survives the
+  WL-265 Box kill test where Box failed: Box's own help documents no
+  Download control for photos and names no on-disk folder, while Sony's own
+  support documents the Import control verbatim, names the on-phone folders
+  ("Creators' App" or "CA_IMAGES", and the "Imaging Edge Mobile" folder), and
+  the import saves a real file to the phone with a real gallery landing — a
+  real file, not a cache — with the 2-megapixel default, the RAW and
+  Android-version limits, and the Transfer & Tagging unnamed-folder limit
+  stated rather than hidden.
