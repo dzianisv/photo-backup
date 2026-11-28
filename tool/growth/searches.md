@@ -20933,6 +20933,101 @@ demand is read off competitor install velocity instead (see
   app ships and no guide covers it.
   Query 243 stays unassigned.
 
+- "save Fire tablet photos to USB from Android" /
+  "transfer Fire tablet photos to USB flash drive from Android phone" (briefed as
+  Query 246, Nov 28, 2026): NOT a gap — KILLED Nov 28, 2026 (WL-297).
+  Gate FAIL: Amazon's own sources document the Amazon Photos Download step
+  but name no destination folder for the download — and the generic
+  tablet-to-USB flow is already joined by our own live tablet article plus
+  third-party guides. No SnapDisk-specific honest centre: the only
+  Fire-specific angle is the Amazon Photos download, and its landing
+  folder is unnamed by Amazon, so the article would have to invent it.
+  Gate evidence (verified live this run, Nov 28, 2026): Amazon's own help,
+  "Download Photos and Videos Using the Android App" (Amazon-hosted help,
+  digprjsurvey.amazon.com/csad/help/node/GFM5MCG64V2K4BMK, read first-hand
+  this run, crawled 2026-11-28 19:31 UTC) — "Download photos and videos to
+  your device for offline use." — "1. Open Amazon Photos. 2. Press and
+  hold a photo or video until a check mark appears. ... 4. Select the
+  '...' icon. 5. Select Download. If a photo is already on the device,
+  the Download option may not display." — "It's not possible to download
+  entire albums." No folder is named anywhere on the page: the landing is
+  "your device", "for offline use". The Fire tablet's own Photos app
+  (Gallery) has no Amazon-owned page documenting a download step or a
+  folder: Amazon forum staff on the Fire Max 11 thread say "You can now
+  view and manage your photos and videos with the Amazon Photos website
+  or the Fire Tablet Gallery app", and a forum user reports Gallery "only
+  sees files on the local Fire tablet" — a viewer, not a documented
+  landing. Silk browser downloads: no Amazon-owned page names the folder;
+  the "Downloads folder" claim is third-party only (techbloat.com,
+  robots.net), and the third-party sources disagree on the name ("a
+  folder named Download" in one old guide, "Downloads folder" in the
+  others). microSD: Amazon's storage guidance documents the setting
+  "Store Photos and Personal Videos on Your SD Card" (Settings > Storage
+  > SD Card) — a named storage volume, not a folder — and it applies to
+  newly captured photos only, naming no folder on the card. The only
+  folder Amazon itself names anywhere in this area is Pictures/Screenshots
+  — for screenshots, in Amazon's developer docs
+  (developer.amazon.com, "Taking Screenshots on Fire Devices", last
+  updated Oct 02, 2023): Windows "Internal Storage > Pictures >
+  Screenshots" — a USB-transfer path for screenshots, not a photo
+  download destination. DCIM/Camera is standard-Android convention cited
+  by third-party guides, never by Amazon for Fire tablets. The USB leg
+  fails the same way: no Amazon-owned help page documents USB-OTG
+  flash-drive use on Fire tablets — OTG capability is community-reported
+  (Amazon forum thread: "Fire tablets are OTG capable... you'll need to
+  format the USB flash drive to FAT32"), FAT32-only per the same thread,
+  so SnapDisk's OTG detection on Fire OS is unverified, and SnapDisk is
+  not on the Amazon Appstore while Fire tablets have no Google Play, so
+  the install would be a GitHub APK sideload, also unverified on Fire OS.
+  DJI passed this same gate (WL-296) because DJI named the destinations
+  ("local album", "storage path you pick"); Amazon names none — this is
+  the WL-265 Box failure shape (no Download control, no folder), with the
+  Download control present but the folder still unnamed, and the task's
+  gate is disjunctive: no named folder, KILL.
+  Search phrasings, scored live: phrasing 1, "save Fire tablet photos to
+  USB from Android" (lead, this run, first-hand): ceedo.com, "How To
+  Transfer Photos From Tablet To USB Flash Drive" (236 days ago) — Android
+  tablet USB-C and micro-USB sections, DCIM/Camera, file-manager copy to
+  the drive, never names a Fire tablet; asapguide.com, "How to Transfer
+  Files from Tablet to USB Flash Drive" (1425 days ago) — OTG adapter,
+  FAT32, the "for transferring photos and media" notification, file
+  manager copy; thedroidguy.com, "How To Copy Files From Android To A USB
+  Drive (2026)" (updated 6 days ago) — Files by Google / My Files copy,
+  Samsung and Pixel only; groovypost.com, "How to Transfer Photos from
+  Android to a USB Drive" (936 days ago) — OTG dual drive, file-manager
+  copy; thedroidguy.com, "How To Backup Phone Photos To External Storage
+  (2026)" (updated 1 day ago) — phone OTG copy plus the computer route —
+  no Fire-tablet guide on the phrasing. Phrasing 2, "transfer Fire tablet
+  photos to USB flash drive from Android phone" (lead, this run,
+  first-hand): howtogeek.com, "How to Use a USB Flash Drive With Your
+  Android Phone or Tablet" (Oct 24, 2023) — generic Android OTG file
+  manager copy; OUR OWN tablet-photos-to-usb.html (live, 200, verified
+  this run, Nov 20, 2026) — "Back up photos from a tablet to USB (no
+  computer)": microSD slot, OTG varies by model, SnapDisk GitHub APK
+  install, 5 GB free cap, Pro $9.99 once — the whole tablet-to-USB flow
+  already joined; ceedo.com again; coolmuster.com, "How to Transfer
+  Photos from Android to Flash Drive [5 Ways]" (295 days ago) — OTG,
+  drag-and-drop via computer, Google Drive, AirDroid — no Fire-tablet
+  guide on the phrasing either.
+  No honest centre: the Fire-specific leg (Amazon Photos Download) has no
+  Amazon-named landing folder, so stating one would invent it; the USB
+  leg (OTG drive on Fire OS) is undocumented by Amazon; and the remaining
+  flow is our own live tablet-photos-to-usb.html with "Fire tablet"
+  substituted plus our own live amazon-photos-to-usb.html for the cloud
+  leg — a duplicate, not a new gap. Own site: candidate slugs
+  fire-tablet-photos-to-usb.html and
+  transfer-fire-tablet-photos-to-usb.html both 404 live (browser.open,
+  this run); 0 "fire-tablet" hits in feed.xml, sitemap.xml, llms.txt, and
+  llms-full.txt at base 27ef1d6. Claim check in order: 0 dedicated WORKLOG
+  rows (the "fire" hits are passing text — Firefox, fireebok, "fired" —
+  read this run); the searches.md "Not a gap" "fire" hits are incidental
+  words (fires, Firefox), read this run, not kills, and whole-file
+  "fire tablet" returns 0 hits — the topic as its own query was never
+  scored until now. Do not re-dispatch. Un-kill only if Amazon documents
+  a named destination folder for the Fire-tablet photo download, or
+  documents USB-OTG flash-drive support with a SnapDisk-usable step, and
+  no current guide joins the query. Query 246 stays unassigned.
+
 ## Winners and what changed
 
 Winners: "photos to usb", "photo backup to usb" (tied top),
