@@ -1560,5 +1560,12 @@
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
       <description>A Nikon photo isn't on your phone until SnapBridge saves it. Download it to /DCIM/Nikon/SnapBridge, check the gallery — then back it up to USB.</description>
     </item>
+    <item>
+      <title>Save Sony photos to USB from Android — SnapDisk</title>
+      <link>https://dzianisv.github.io/photo-backup/sony-camera-photos-to-usb.html</link>
+      <guid>https://dzianisv.github.io/photo-backup/sony-camera-photos-to-usb.html</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A Sony photo isn't on your phone until Creators' App saves it. Download it to the folder Sony names, check the gallery — then back it up to USB.</description>
+    </item>
 </channel>
 </rss>
