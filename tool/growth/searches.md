@@ -21028,6 +21028,102 @@ demand is read off competitor install velocity instead (see
   documents USB-OTG flash-drive support with a SnapDisk-usable step, and
   no current guide joins the query. Query 246 stays unassigned.
 
+- "save Canon photos to USB from Android" /
+  "transfer Canon photos to USB flash drive from Android phone" (briefed as
+  Query 247, Nov 28, 2026): NOT a gap — KILLED Nov 28, 2026 (WL-298).
+  Gate FAIL: Canon's own sources document the Camera Connect download step
+  but name no destination folder for the download on the phone.
+  Gate evidence (verified live this run, Nov 28, 2026): Canon's own
+  support page, "Sending images from a camera to an Android smartphone"
+  (my.canon, https://my.canon/en/support/8202020600, read first-hand this
+  run, crawled 2026-11-28 20:31 UTC), Step 4 — "1. Use the smartphone to
+  import images from the camera to the smartphone. When the camera is
+  connected to the smartphone, a list of the images on the camera will
+  appear in [Camera Connect]. 2. After the screen refreshes, choose the
+  desired images, and then touch [Save] on the bottom right of the
+  screen. The selected images will be saved to the smartphone." No folder
+  is named anywhere on the page: the landing is "the smartphone". Canon's
+  own Camera Connect product page (sg.canon, read first-hand this run,
+  crawled 2026-11-28 20:32 UTC), "Transfer Photos" — "1. Start the Camera
+  Connect app and tap [Images on camera] 2. Tap [Select] to select images
+  from the list of photos in the camera 3. Tap images to select (marked
+  by a check) and tap [Save] at the bottom right corner" — again no
+  folder, and the page warns "Images and steps may differ on Android and
+  iOS mobile devices." Canon's own EOS R1 manual (cam.start.canon,
+  "Importing Images to a Smartphone", crawled 6 hours ago per search) —
+  "Using Camera Connect: 1. Install Camera Connect on the smartphone and
+  start it. ... 3. Tap [Images on camera]. Select images displayed to
+  import them to the smartphone." — no folder. The Google Play listing
+  for Canon Camera Connect (play.google.com, jp.co.canon.ic.cameraconnect)
+  — "Transfer and save camera images to a smartphone." Compatible file
+  types JPEG, MP4, MOV; "Importing original RAW files is not supported
+  (RAW files are resized to JPEG)"; "MOV files and 8K movie files shot
+  with EOS cameras cannot be saved." No folder named. The only folder
+  names anywhere in this area come from Canon community forum users, not
+  Canon's own docs, and they disagree with each other: one user reports
+  the app "put this folder in my phone's internal storage" — a "Canon EOS
+  R5" folder, findable with the Files app (community.usa.canon.com,
+  "Canon Connect App: How to set file destination, how to find
+  downloaded images"); another reports a pop-up reading "The download
+  folder has been changed to [Pictures]..." and asks where the app is
+  changing it from (community.usa.canon.com, "Camera Connect cellphone
+  download folder?"). A forum answer also notes "I've tried every version
+  of this app since 2017 and it has never had this option" — no
+  destination setting exists to name. DCIM/Camera (and 100CANON under
+  DCIM) is the folder on the camera's memory card, per community answers
+  — the card, not the phone landing. The USB leg is the same shape:
+  Canon's own manual documents a USB-cable import ("Use of a Canon USB
+  cable (Interface Cable IFC-100U or IFC-400U) is recommended when
+  connecting Android smartphones") but again names no phone-side folder,
+  and third-party guides that do name a folder name the card's DCIM, not
+  a Camera Connect landing. DJI passed this same gate (WL-296) because
+  DJI named the destinations ("local album", "storage path you pick");
+  Canon names none — this is the WL-265 Box failure shape (no Download
+  control, no folder), with the Download control present but the folder
+  still unnamed, and the task's gate is disjunctive: no named folder,
+  KILL.
+  Search phrasings, scored live: phrasing 1, "save Canon photos to USB
+  from Android" (lead, this run, first-hand): cameratimes.org, "How to
+  Transfer Canon EOS R6 V Photos and Videos over Wi-Fi or USB" (10 days
+  ago) — Camera Connect over Wi-Fi, EOS Utility to a computer, USB data
+  connection, card reader; no phone-to-USB-drive flow, never names a
+  Canon folder on the phone; lindseyshoots.com, "Revolutionary Methods
+  for How to Connect Canon PowerShot SX510 HS to Phone Unveiled" (913
+  days ago) — Camera Connect "Download" button plus a USB OTG cable to
+  the phone, file-manager copy, no Canon folder named; retrocameraland.com,
+  "How to Transfer Photos From a Camera to Your Phone" (updated Nov 16,
+  2026) — card reader first, maker's app, USB cable, computer; generic,
+  no Canon-to-USB guide; cam.start.canon, Canon's own EOS R1 manual
+  (crawled 6 hours ago) — Camera Connect import, no folder; OUR OWN
+  transfer-photos-to-usb-automatically.html (live, 200, verified this
+  run) — the whole phone-to-USB flow already joined. Phrasing 2,
+  "transfer Canon photos to USB flash drive from Android phone" (lead,
+  this run, first-hand): OUR OWN transfer-photos-to-usb-automatically.html
+  leads — SnapDisk one-tap background copy, 5 GB free cap, Pro $9.99
+  once; thedroidguy.com, "How To Backup Phone Photos To External Storage
+  (2026)" (updated 1 day ago) — Files-app OTG copy, DCIM/Camera, generic;
+  howtogeek.com, "How to Use a USB Flash Drive With Your Android Phone
+  or Tablet" (Oct 24, 2023) — generic OTG file-manager copy; two YouTube
+  OTG tutorials (207 and 406 days ago) — generic file-manager copy;
+  eyefi.com forum thread (822 days ago) — generic OTG advice. No
+  Canon-specific guide on either phrasing.
+  No honest centre: the Canon-specific leg (Camera Connect Save) has no
+  Canon-named landing folder, so stating one would invent it; the
+  remaining flow is our own live transfer-photos-to-usb-automatically.html
+  with "Canon" substituted — a duplicate, not a new gap. Own site:
+  candidate slugs canon-photos-to-usb.html,
+  save-canon-photos-to-usb.html, and transfer-canon-photos-to-usb.html
+  all 404 live (curl, this run); 0 "canon" hits in feed.xml (221 items),
+  sitemap.xml (225 urls), llms.txt, and llms-full.txt at base a96c7190.
+  Claim check in order: 0 dedicated WORKLOG rows (the 62 "canon" hits in
+  WORKLOG.md are the word "canonical" — passing text — read this run);
+  the searches.md "Not a gap" "canon" hits are "canonical URL" passing
+  text, read this run, not kills, and whole-file "canon" outside those
+  returns 0 hits — the topic as its own query was never scored until
+  now. Do not re-dispatch. Un-kill only if Canon documents a named
+  destination folder for the Camera Connect download on Android, and no
+  current guide joins the query. Query 247 stays unassigned.
+
 ## Winners and what changed
 
 Winners: "photos to usb", "photo backup to usb" (tied top),
