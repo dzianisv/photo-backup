@@ -27883,3 +27883,231 @@ unchanged (already "Back up photos & videos to a USB disk").
   the photo album exactly, and the download saves a real file into the app
   with a real Save to phone step out of it — a real file, not a cache —
   with the quality-selection limit stated rather than hidden.
+### 220. "Save DJI photos to USB from Android, no computer" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 245, Nov 28, 2026 (WL-296).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a photo already on a DJI camera or drone, downloaded on the Android phone itself
+  with DJI Mimo (Osmo) or DJI Fly (drones), saved to the phone, onto a USB drive
+  plugged into the phone, no computer — with both apps stated (Mimo for Osmo
+  Action, Pocket, Nano, 360, and Mobile; Fly for Mavic, Air, Mini, Neo, Flip,
+  and Avata; DJI GO 4 for the Mavic 2 Pro, Mavic 2 Zoom, and Mavic Pro — DJI's
+  own guides, with DJI's own docs naming the Album and Playback steps and the
+  local album for Mimo, and QuickTransfer and the Download step with its
+  select-the-storage-path for Fly), the destinations named (the file lands in
+  the phone's local album for Osmo, or at the storage path you pick for drones,
+  with DJI publishing no absolute Android path, so the article names the
+  destinations as DJI names them and never invents a path), the
+  viewing-versus-saving untangling stated (looking at a photo in Mimo or Fly
+  shows a streamed copy from the device; only Download writes a file to the
+  phone), the app-only trap stated (a photo downloaded with Avata 360's
+  Download Only lives in the DJI Fly app sandbox, which DJI says will not be
+  stored in the phone's system album, invisible to the gallery and to SnapDisk,
+  with no picker route into it), the H.265 limit stated (DJI's own drone guide
+  says only H.264 videos can be exported via smartphone and H.265 videos need
+  a computer, and the Osmo Action 5 Pro records MP4 in HEVC, which is H.265),
+  the 8K limit stated (DJI's own FAQ says downloading and editing 8K footage
+  in DJI Mimo is currently supported only on iPhone 15 Pro series and later),
+  the one-batch-at-a-time limit stated (the download is a tap each time you
+  connect; the bulk version is Mimo's Select-then-Download and Fly's
+  QuickTransfer, one tap per session; the whole-device route is the OTG
+  connection or the microSD card reader), and the originality limit stated
+  (QuickTransfer downloads "the original footage" in DJI's own words, while
+  DJI's Mimo guide makes no such statement, and a third-party drone guide
+  warns the Fly app saves low-resolution cached previews while you fly, so a
+  download tap may hand you the cached preview unless you choose the
+  original — marked third-party, not DJI's words). Our own generic flight,
+  storage-full, and transfer-automatically articles rank top on the second
+  phrasing and never open a DJI app; the generic phone-to-USB guides never
+  name the Mimo or Fly download legs; no DJI listing ranks on any phrasing.
+  The gap stands ONLY on that narrow angle: the DJI photo, downloaded from
+  the camera or drone into Mimo or Fly, saved to the phone, onto a USB drive,
+  no computer, with both apps stated, the destinations named, the
+  viewing-versus-saving untangling stated, and the app-only trap stated
+  plainly.
+- Gate evidence (verified live this run, Nov 28, 2026): DJI's own Osmo Series
+  Footage Export Guide (support.dji.com/help/content?customId=01700006849,
+  read first-hand this run, crawled 2026-11-28 15:27 UTC) — "The footage
+  records by Osmo Mobile series products are stored in the mobile phones,
+  please view them in the local album." — "Transfer to a Phone: Open the DJI
+  Mimo app and connect the phone to the camera. Tap Album or the Camera icon
+  > Playback to download footage. 1. Download one file: Tap the file to open
+  its details page, then tap the Download icon in the top-right corner to
+  download the file. 2. Download multiple files: On the thumbnail page, tap
+  Select in the top-right corner, choose the files, then tap Download in the
+  bottom-right corner." — Osmo Action Series export table: "Via DJI Mimo:
+  Supported" for Action 6, 5 Pro, 4, 3, Action 2, and Osmo Action; "Via OTG
+  connection: Supported" for Action 6, 5 Pro, 4, and 3, "Not Supported" for
+  Action 2 and Osmo Action. — Osmo Pocket Series: "Via DJI Mimo (wired
+  connection): Supported" and "(wireless connection): Supported" for Pocket
+  4P, 4, 3, 2, and Osmo Pocket; "Via OTG connection: Supported" for Pocket 4
+  series and Pocket 3. — "To quickly export multiple files, we recommend
+  using a card reader." — Computer export: "open This PC, double-click the
+  camera drive, and open DCIM > DJI 001." DJI's own Drone Photo or Video
+  Files Export Guide (support.dji.com/help/content?customId=en-us03400006743,
+  read first-hand this run, crawled 2026-11-28 15:27 UTC) — "1. QuickTransfer:
+  Connect the smartphone to the drone directly to quickly download the
+  original footage of photos or videos without consuming data." — "2.
+  Download: Connect the aircraft and the remote controller to the smartphone,
+  and download photos or videos through the app." — "Only videos in H.264
+  format can be exported via smartphone. If you have videos in H.265 format,
+  a computer is needed for exporting." — QuickTransfer: "Enable Bluetooth
+  and Wi-Fi on the smartphone. Open the DJI Fly app and select the drone for
+  connecting. ... Tap “Connect”. If connected successfully, you can view the
+  drone album, and download videos or photos at high speed." — Download:
+  "1. Connect your drone and remote controller to a smartphone. 2. Open the
+  album in DJI Fly or DJI GO 4, and select the desired videos or photos.
+  3. Tap “Download” in the bottom-right corner and select the storage path,
+  tap “OK”, and the videos or photos will be downloaded." — "The compatible
+  application of Mavic 2 Pro, Mavic 2 Zoom and Mavic Pro is DJI GO 4." —
+  Avata 360: "Download Only: Panoramic footage will be saved in the DJI Fly
+  App sandbox and will not be stored in the phone’s system album. Download &
+  Export: Panoramic footage can be saved in the sandbox of the DJI Fly app,
+  and shooting perspective videos can also be exported as flat videos to the
+  phone's album." — "DJI Avata can only export footage via computer; it does
+  not support QuickTransfer or regular downloads on mobile phones." —
+  "QuickTransfer is exclusive to phones and tablets, not computers." — DJI
+  Neo: "22 GB internal storage and does not support the insertion of a
+  storage card"; DJI Neo 2: "49 GB internal storage and does not support the
+  insertion of a storage card." DJI's own Osmo Action 6 FAQ (dji.com) —
+  "Download the DJI Mimo app by scanning the QR code shown on the camera
+  Display prompt or from an app store" — "How to export photos and videos
+  from Osmo Action 6? 1. Connect to the DJI Mimo app and download content
+  from the microSD card and built-in storage to your smartphone." —
+  "Downloading and editing 8K footage in DJI Mimo app is currently supported
+  only on iPhone 15 Pro series and later models, and support for other
+  devices is subject to future app updates." DJI's own Osmo Action 5 Pro
+  specs (dji.com/osmo-action-5-pro/specs) — "Photo Format: JPEG/RAW. Video
+  Format: MP4 (HEVC)." DJI Mimo is free on Google Play (independent
+  app-data listing: "Price: Free"; DJI's own downloads page offers Mimo for
+  Android 9.0 and above). DJI publishes no absolute Android path for either
+  landing spot, and the third-party guides disagree about it: one guide says
+  the QuickTransfer download asks you to select a destination folder such as
+  your device's Photos app, while another shows the file manager navigating
+  to DCIM, then DJI_001 — while DJI's own computer guide writes the
+  on-camera folder as DCIM, then DJI 001, with a space — three answers, no
+  agreement, which is itself the evidence there is no one path to give. No
+  screenshot-only, cache-only, cloud-only, or third-party-downloader
+  condition: DJI's own Download is a real file download into a named in-app
+  Album with a real landing in the phone's local album or at the storage path
+  you pick, and the app-only trap is documented by DJI itself and untangled
+  rather than hidden, so the gate PASSES — write the article, do not kill
+  the row.
+- Search phrasings, scored live: phrasing 1, "save DJI photos to USB from
+  Android" (lead, this run, first-hand): nationaldronecentre.com, "How to
+  Transfer Drone Photos to Your Phone (4 Ways)", which covers QuickTransfer,
+  the DJI Fly Album download, a microSD card reader, and a direct USB cable
+  and stops at the phone; syncfordji.com FAQ, which covers connecting a DJI
+  device over Wi-Fi and stops at the phone; DJI's own Osmo Mobile 6 FAQ,
+  which answers where photos are saved on Android and stops at the phone;
+  airphotography.ca, "How To Transfer Content From A DJI Drone To Your Phone
+  or Tablet", which covers QuickTransfer, the Album download, and the USB-C
+  cable and stops at the phone; and DJI's own drone export guide, which
+  documents QuickTransfer and Download and stops at the phone — no
+  DJI-photos-to-USB guide. Phrasing 2, "transfer DJI photos to USB flash
+  drive from Android phone" (lead, this run, first-hand): DJI's own Osmo
+  export guide and drone export guide, which stop at the phone; third-party
+  DJI-to-phone guides, which cover Mimo and Fly and stop at the phone; and
+  generic phone-to-USB guides, which show the OTG cable and the file manager
+  and never open a DJI app — no DJI-photos-to-USB guide exists on either
+  phrasing.
+- Honest centre (verified from DJI's own docs + the code at base 0a246cf
+  this run): a DJI photo is not on the phone until a DJI app downloads it —
+  and DJI has two apps, so the first step is the right one: Mimo for Osmo
+  cameras, Fly for drones, DJI GO 4 for the Mavic 2 Pro, Mavic 2 Zoom, and
+  Mavic Pro. The Mimo download is open DJI Mimo → connect the phone to the
+  camera → tap Album or the Camera icon, then Playback → tap the file, tap
+  the Download icon (one file) or tap Select, choose the files, tap Download
+  (several); the Fly download is open DJI Fly → open the album → select the
+  photos → tap Download, select the storage path, tap OK; QuickTransfer is
+  open DJI Fly → select the drone → tap Connect → view the drone album →
+  download at high speed. The on-disk destinations are the phone's local
+  album for Osmo and the storage path you pick for drones — so the article
+  states the destinations as named destinations plus the gallery check (a
+  saved photo that shows in the gallery is an ordinary indexed file), never
+  as a claimed absolute path (DJI publishes none), never as DCIM/Camera,
+  which is where the camera puts its own photos, and never as DCIM/DJI_001,
+  which is one third-party guide's rendering of DJI's own DCIM > DJI 001
+  on-camera folder. A share link is not a save — Mimo's and Fly's share
+  links open the photo in a browser or in the app. The download is one batch
+  at a time; DJI documents no auto-download in either app, and the bulk
+  routes are Mimo's Select-then-Download, Fly's QuickTransfer, the OTG
+  connection (Action 6/5 Pro/4/3, Pocket 4/3 only), and the microSD card
+  reader. DJI's own drone guide says only H.264 videos can be exported via
+  smartphone and H.265 videos need a computer, and the Osmo Action 5 Pro
+  records MP4 in HEVC (H.265), so the article states the H.265 limit as the
+  drone guide's tip and the Osmo guide's silence. DJI's own Avata 360 note
+  says Download Only stays in the Fly app sandbox and never reaches the
+  phone's system album — only Download & Export puts the flat videos in the
+  phone's album. DJI's own FAQ says 8K download and editing in Mimo is
+  currently supported only on iPhone 15 Pro series and later. QuickTransfer
+  downloads "the original footage" in DJI's own words, so the article makes
+  that claim only for QuickTransfer; DJI's Mimo guide makes no originality
+  statement, and a third-party guide warns the Fly app saves low-resolution
+  cached previews while you fly, so the article marks that caution
+  third-party and says to check the saved photo full-size. The default run
+  covers a saved DJI photo that shows in the gallery (no folder filter,
+  selection null,
+  app/src/main/java/dev/dzianisv/snapdisk/backup/PhotoQuery.kt:60); there
+  is NO picker route into a DJI app's storage — the picker can only point
+  at folders the system picker can reach, and another app's private storage
+  is not one of them — and the picker must not be pointed at Android/data,
+  which holds the DJI app's working data, not the photos. SnapDisk does not
+  talk to the camera or the drone at all: zero matches for "dji" in the app's
+  source, no camera API, and no INTERNET permission with which to reach one.
+- SnapDisk facts re-verified from the code at base 0a246cf (do not copy from
+  memory): Pro $9.99 once (app/src/main/java/dev/dzianisv/snapdisk/backup/
+  ProPrefs.kt:40, PRO_PRICE_LABEL "$9.99"), 5 GB free per-run cap (:43, 5L *
+  1024 * 1024 * 1024), oldest-first MediaStore DATE_TAKEN
+  (app/src/main/java/dev/dzianisv/snapdisk/backup/PhotoQuery.kt:23,
+  queryMediaStoreOldestFirst; :60, selection null, no folder filter; :90-95,
+  listTreeFiles; :125-129, isMediaName; :131-134, IMAGE_EXTENSIONS, which
+  keeps .jpg, .jpeg, .dng, and .raw; :135-137, VIDEO_EXTENSIONS, which keeps
+  .mp4), size verification after copy (app/src/main/java/dev/dzianisv/
+  snapdisk/backup/BackupEngine.kt:48, CopyResult.Copied only after verify;
+  :106, size match), Pause/Stop in the notification
+  (app/src/main/java/dev/dzianisv/snapdisk/service/BackupService.kt),
+  FAT32 files >=4 GiB skipped with their reason
+  (app/src/main/java/dev/dzianisv/snapdisk/service/BackupService.kt:428-433),
+  no INTERNET permission (0 occurrences in the manifest), no all-files
+  access (no MANAGE_EXTERNAL_STORAGE anywhere), media-read permissions
+  READ_MEDIA_IMAGES and READ_MEDIA_VIDEO (app/src/main/AndroidManifest.xml:7-8),
+  picker is the system folder picker
+  (app/src/main/java/dev/dzianisv/snapdisk/MainActivity.kt:62,71,
+  ActivityResultContracts.OpenDocumentTree, no initial-folder hint).
+  "SnapDisk copies, it never deletes" present — the only files it ever
+  deletes are its own half-finished .part files. No VaultDrive price is
+  stated in this article — only the comparison-article link text once. Read
+  time 14 min from the word count (10,358 words at /750).
+- Anti-duplicate check (first, before writing — the WL-189 lesson): new slug
+  docs/dji-photos-to-usb.html verified 0 collisions in feed.xml, sitemap.xml,
+  blog index, llms.txt, and llms-full.txt before writing; "dji" returns 0
+  matches in feed.xml, sitemap.xml, blog index, llms.txt, and llms-full.txt
+  pre-write, 0 matches in searches.md (whole file, including the "Not a gap"
+  section — read, no kill), and 0 matches in WORKLOG.md pre-write; 0
+  "dji-photos-to-usb" slugs in docs/ pre-write (git ls-tree at base 0a246cf);
+  the live URL 404s (dji-photos-to-usb.html, verified this run, plus
+  save-dji-photos-to-usb.html 404); 0 "dji" hits in live feed.xml and
+  sitemap.xml (verified this run); never scored before, never killed. Query
+  245 stays assigned to this row.
+- There are no near matches from other articles that cover the DJI save legs —
+  the near matches are our own generic flight, storage-full, and
+  transfer-automatically articles — all different, already-live articles,
+  untouched — plus the other camera article (gopro-photos-to-usb.html), the
+  other NAS articles (nextcloud-photos-to-usb.html,
+  seafile-photos-to-usb.html, qnap-photos-to-usb.html) and the other cloud
+  articles (google-drive-photos-to-usb.html, dropbox-photos-to-usb.html,
+  onedrive-photos-to-usb.html, icloud-photos-to-usb.html,
+  amazon-photos-to-usb.html, mega-photos-to-usb.html,
+  pcloud-photos-to-usb.html) and the other social articles
+  (whatsapp-photos-to-usb.html, telegram-photos-to-usb.html,
+  instagram-photos-to-usb.html, facebook-photos-to-usb.html,
+  snapchat-photos-to-usb.html, tiktok-photos-videos-to-usb.html,
+  x-twitter-photos-to-usb.html, kik-photos-to-usb.html,
+  pinterest-photos-to-usb.html, messenger-photos-to-usb.html) — all
+  different, already-live articles, untouched. DJI also survives the
+  WL-265 Box kill test where Box failed: Box's own help documents no
+  Download control for photos and names no on-disk folder, while DJI's own
+  support documents the Download control verbatim, names the local album and
+  the storage path exactly, and the download saves a real file to the phone
+  with a real gallery landing — a real file, not a cache — with the H.265,
+  8K, and sandbox limits stated rather than hidden.
