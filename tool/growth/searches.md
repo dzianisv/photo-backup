@@ -28302,3 +28302,144 @@ unchanged (already "Back up photos & videos to a USB disk").
   the storage path exactly, and the download saves a real file to the phone
   with a real gallery landing — a real file, not a cache — with the H.265,
   8K, and sandbox limits stated rather than hidden.
+### 221. "Save Nikon photos to USB from Android, no computer" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 248, Nov 28, 2026 (WL-299).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a photo already on a Nikon camera, downloaded on the Android phone itself
+  with SnapBridge, saved to the phone at the folder Nikon names
+  (/DCIM/Nikon/SnapBridge, or the Specified folder you pick), onto a USB drive
+  plugged into the phone, no computer — with the size question stated (a
+  selected download offers Original format; auto download gives JPEG or HEIF
+  at 2 megapixels, some cameras 8), the destinations named (Nikon names the
+  folder exactly in its own help), the viewing-versus-saving untangling stated
+  (looking at a photo in SnapBridge shows a streamed copy from the camera;
+  only Download writes a file to the phone), the app-only trap stated (a photo
+  downloaded into SnapBridge but never saved to the phone's album lives in the
+  app's private storage, invisible to the gallery and to SnapDisk, with no
+  picker route into it — the Specified-folder setting is the fix), the RAW
+  limit stated (auto download never carries NEF/NRW, TIFF or video; a selected
+  download offers Original format for a NEF at its original size; the picker
+  route does not keep .nef, .nrw or .tiff), the video limits stated (videos
+  over 4 GB are not available for download; videos cannot be downloaded from
+  cameras without Wi-Fi; NEV and ProRes RAW videos are not available, only
+  their MP4 proxies), the TIFF limit stated (TIFF pictures are not available
+  for download at all), the 100-at-a-time limit stated (a maximum of 100
+  pictures can be downloaded at a time in the selected-download route), and the
+  Image Space limit stated (linking SnapBridge to Nikon Image Space is no
+  longer available, the storage service having been discontinued). Our own
+  generic transfer-automatically article ranks top on the second phrasing and
+  never opens SnapBridge; the generic phone-to-USB guides never name the
+  SnapBridge download legs; no Nikon listing ranks on any phrasing.
+  The gap stands ONLY on that narrow angle: the Nikon photo, downloaded from
+  the camera into SnapBridge, saved to the phone at /DCIM/Nikon/SnapBridge or
+  the folder you pick, onto a USB drive, no computer, with the size question
+  stated, the 2-megapixel auto-download limit marked as it is, and the RAW and
+  video limits stated plainly.
+- Gate evidence (verified live this run, Nov 28, 2026): Nikon's own SnapBridge
+  online help (nikonimglib.com/snbr/onlinehelp/en/overview_1.html, read
+  first-hand this run, crawled 2026-11-28 21:32 UTC) — App Options: "Destination
+  — Choose the destination for pictures downloaded from the camera." — Related
+  link: "Choosing a Download Destination (Android Only)". Nikon's own
+  "Choosing a Download Destination (Android Only)" page
+  (nikonimglib.com/snbr/onlinehelp/en/choose_save_destination_29.html, read
+  first-hand this run, crawled 2026-11-28 21:32 UTC) — "To choose where pictures
+  downloaded from the camera are stored, select [App options] > [Destination]
+  in the app menu." — "Note: This feature is only available on the Android
+  version." — "If you select [Internal memory (/DCIM/Nikon/SnapBridge)],
+  pictures will be stored in the internal memory of the smart device. If you
+  select [Specified folder], you can choose a folder in your smart device or
+  create a new folder to use as the destination." Nikon's own D3500 Online
+  Manual (onlinemanual.nikonimglib.com/d3500/en/13_connections_01.html, read
+  first-hand this run, crawled 2026-11-28 21:32 UTC) — "What SnapBridge Can Do
+  for You — Use the SnapBridge app to: Download pictures as they are taken or
+  select earlier photos for download." Nikon's own "Downloading Pictures as
+  They Are Taken" help page
+  (nikonimglib.com/snbr/onlinehelp/en/downloading_pictures_as_they_are_taken_10.html,
+  read first-hand this run, crawled 2026-11-28 21:33 UTC) — "Auto download is
+  available with JPEG and HEIF pictures only. Auto download of NEF/NRW (RAW)
+  pictures, TIFF pictures, and videos is not supported." — "Pictures copied
+  from the camera via auto download are imported at a size of 2 megapixels.
+  Some cameras also offer a size option of 8 megapixels for auto download." —
+  "In the case of pictures created at image quality settings of NEF/NRW (RAW) +
+  JPEG or NEF (RAW) + HEIF, only the JPEG or HEIF copy will be downloaded." —
+  "Auto download is not available when the camera and smart device are
+  connected via Wi-Fi AP mode." Nikon's own "Downloading Selected Pictures"
+  help page
+  (nikonimglib.com/snbr/onlinehelp/en/downloading_selected_pictures_11.html,
+  read first-hand this run, crawled 2026-11-28 21:34 UTC) — "TIFF pictures on
+  the camera are not available for download." — "Videos over 4 GB in size are
+  not available for download." — "Videos cannot be downloaded from
+  SnapBridge-compatible cameras that are not Wi-Fi equipped." — "Depending on
+  the camera, NEF/NRW (RAW) pictures may not be available for download." —
+  "NEF/NRW (RAW) files are large and take time to download. A confirmation
+  dialog may be displayed if [Original format] is selected to download multiple
+  NEF/NRW (RAW) pictures at their original sizes." — "A maximum of 100 pictures
+  can be downloaded at a time." — "Tap [Download pictures] in the tab... Tap
+  the picture you wish to transfer to the smart device... Tap [Download]. You
+  will be prompted to choose a download size; tap a size to begin download." —
+  "Videos are downloaded at their original size." — "NEV and ProRes RAW videos
+  are not available for download. You can only download MP4 videos (proxy
+  videos) recorded with NEV or ProRes RAW videos for playback on the camera."
+  Nikon's own Z-series wireless article (nikonusa.com, "Z Series Wireless
+  Connectivity Options") — "Once the devices are paired, you can download
+  images, review images on the media card in the camera or even remotely control
+  the camera and shoot." — "Using a media card reader to download the files
+  from the card is, by far, the quickest and easiest way to get the files out
+  of the camera and onto a computer." Nikon's own camera manuals describe the
+  on-card folders as a three-digit number plus NIKON (for example 100NIKON)
+  inside DCIM. Nikon's own manual wording on price (Z50 online manual): "The
+  SnapBridge app is available free of charge from the Apple App Store® and on
+  Google Play™." Nikon's own Play listing notes: "Linking SnapBridge to NIKON
+  IMAGE SPACE is no longer available, as the storage service has been
+  discontinued." Supported cameras on Nikon's own Play listing (October 2026):
+  ZR, Z9, Z8, Z7II, Z7, Z6III, Z6II, Z6, Z5II, Z5, Zf, Zfc, Z50II, Z50, Z30,
+  D6, D850, D780, D500, D7500, D5600, D3500, D3400, COOLPIX P1100, P1000, P950,
+  A1000, A900, A300, B700, B500, B600, W300, W150, W100, KeyMission 80. Nikon
+  names the on-phone landing folder exactly — /DCIM/Nikon/SnapBridge — and the
+  download is a real file download with a size choice, so the gate passes and
+  the row is written, not killed. This is the opposite of the Canon kill
+  (WL-298, Query 247): Canon documented the download step but named no folder
+  anywhere on its own pages, while Nikon names the folder in its own help.
+- Gap verified with two phrasings (lead, this run, first-hand): phrasing 1,
+  "save Nikon photos to USB from Android" — the SnapBridge listing on Google
+  Play, a third-party SnapBridge beginner's guide, Nikon's own D3500 online
+  manual, and Nikon's own Z-series wireless articles — all stop at the phone,
+  no Nikon-photos-to-USB guide; phrasing 2, "transfer Nikon photos to USB
+  flash drive from Android phone" — our own generic
+  transfer-photos-to-usb-automatically article, a generic phone-to-external-
+  storage guide, a sync app's homepage, and generic phone-to-USB videos and
+  guides that never open SnapBridge — no Nikon result at all on this phrasing,
+  and no Nikon-photos-to-USB guide on either phrasing.
+- Anti-duplicate check (first, before writing — the WL-189 lesson): new slug
+  docs/nikon-photos-to-usb.html verified 0 collisions in feed.xml, sitemap.xml,
+  blog index, llms.txt, and llms-full.txt before writing; "nikon" returns 0
+  matches in feed.xml, sitemap.xml, blog index, llms.txt, and llms-full.txt
+  pre-write, 0 matches in searches.md (whole file, including the "Not a gap"
+  section — read, no kill), and 0 matches in WORKLOG.md pre-write; 0
+  "nikon-photos-to-usb" slugs in docs/ pre-write (git ls-tree at base 216087ec);
+  the live URL 404s (nikon-photos-to-usb.html, verified this run); 0 "nikon"
+  hits in live feed.xml and sitemap.xml (verified this run); never scored
+  before, never killed. Query 248 stays assigned to this row.
+- There are no near matches from other articles that cover the Nikon save legs —
+  the near matches are our own generic flight, storage-full, and
+  transfer-automatically articles — all different, already-live articles,
+  untouched — plus the other camera articles (gopro-photos-to-usb.html,
+  dji-photos-to-usb.html), the other NAS articles (nextcloud-photos-to-usb.html,
+  seafile-photos-to-usb.html, qnap-photos-to-usb.html) and the other cloud
+  articles (google-drive-photos-to-usb.html, dropbox-photos-to-usb.html,
+  onedrive-photos-to-usb.html, icloud-photos-to-usb.html,
+  amazon-photos-to-usb.html, mega-photos-to-usb.html,
+  pcloud-photos-to-usb.html) and the other social articles
+  (whatsapp-photos-to-usb.html, telegram-photos-to-usb.html,
+  instagram-photos-to-usb.html, facebook-photos-to-usb.html,
+  snapchat-photos-to-usb.html, tiktok-photos-videos-to-usb.html,
+  x-twitter-photos-to-usb.html, kik-photos-to-usb.html,
+  pinterest-photos-to-usb.html, messenger-photos-to-usb.html) — all
+  different, already-live articles, untouched. Nikon also survives the
+  WL-265 Box kill test where Box failed: Box's own help documents no
+  Download control for photos and names no on-disk folder, while Nikon's own
+  support documents the Download control verbatim, names the on-phone folder
+  exactly (/DCIM/Nikon/SnapBridge), and the download saves a real file to the
+  phone with a real gallery landing — a real file, not a cache — with the
+  2-megapixel auto-download limit, the RAW and video limits, and the
+  100-at-a-time cap stated rather than hidden.
