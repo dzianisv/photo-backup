@@ -21637,6 +21637,81 @@ demand is read off competitor install velocity instead (see
   destination folder for the FreeFlight 6 Gallery download on Android,
   and no current guide joins the query. Query 259 stays unassigned.
 
+- "save Skydio drone photos to USB from Android" /
+  "transfer Skydio photos to USB flash drive Android app download folder" (briefed as
+  Query 260, Nov 28, 2026): NOT a gap — KILLED Nov 28, 2026 (WL-311).
+  Gate FAIL: Skydio's own sources document the download step — Skydio 2/2+
+  "Save to Phone" from the app's Media tab — but name no destination
+  folder for the download on the phone.
+  Gate evidence (verified live this run, Nov 28, 2026): Skydio's own
+  support page "Viewing and saving Skydio 2/2+ media"
+  (support.skydio.com, read first-hand this run, crawled 2026-11-29
+  07:27 UTC), "To save one or more photos and videos directly to your
+  mobile device's photo album, long-press on a file to enter selection
+  mode and select all the media you wish to copy, then select Save to
+  Phone." — the download step is real. But the landing is only "your
+  mobile device's photo album" — no folder path (no DCIM/…, no
+  Pictures/…, no Download/…) is named anywhere on the page, and the
+  page's only other folder mention is the warning "Do not alter the
+  drone's SD media card folder structure", which is about the drone's
+  card, not the phone. The Skydio 2 User Guide (manuals.plus mirror of
+  Skydio's own manual, read first-hand this run, crawled 2026-11-29
+  07:28 UTC), "Viewing and Saving Media" p. 24, says the same: "To
+  save one or more photos and videos directly to your mobile device's
+  camera roll, long-press on a file to enter selection mode and select
+  all the media you wish to copy, then select 'Save to Phone'." The
+  Skydio 2/2+ Enterprise Operator Manual (support.skydio.com, read
+  this run) repeats it word for word: "To save media directly to your
+  mobile device's photo album: … Select Save to Phone". The newer
+  enterprise drones do not save the gate either: the only folders
+  Skydio names for X10 are on the drone's media card — "This folder
+  will be saved on the Media card under DCIM > [Custom Folder Name]"
+  and "media will be saved in DCIM > 100XSKYDO" (support.skydio.com,
+  "How to transfer media from Skydio X10", read this run) — for the
+  computer-offload route, not the phone; the X2D Operator Manual's
+  post-flight section offers only "To transfer your media to your
+  computer". No storage-path picker is documented anywhere in Skydio's
+  own sources. DJI passed this same gate (WL-296) with a named "local
+  album" PLUS a "select the storage path" picker; Skydio names the
+  album/camera roll but no picker and no folder — this is the Canon
+  WL-298 / Fujifilm WL-301 / Panasonic WL-302 / OM System WL-303 /
+  Pentax WL-304 / Leica WL-306 / Hasselblad WL-307 / Autel WL-309 /
+  Parrot WL-310 failure shape, and the task's gate is disjunctive: no
+  named folder, KILL. (Skydio discontinued its consumer camera-drone
+  business in Aug 2023; the sources above are Skydio's own still-
+  published support pages and manuals — no third-party folder claim
+  was used.)
+  Search phrasings, scored live: phrasing 1, "save Skydio drone
+  photos to USB from Android phone no computer" (lead, this run,
+  first-hand): Skydio's own Operator Manual + support page,
+  manuals.plus Skydio 2+ manual, our own generic transfer article,
+  droneblog SD-card guide. No Skydio-specific guide. Phrasing 2,
+  "transfer Skydio photos to USB flash drive Android app download
+  folder" (lead, this run, first-hand): Skydio's own support page,
+  X10D/X2D Operator Manuals (computer offload only), generic YouTube
+  USB-OTG guide. No Skydio-specific guide joins the query on either
+  phrasing. Phrasing 3, "Skydio app Save to Phone where are photos
+  saved Android folder DCIM" (lead, this run, first-hand): Skydio
+  support page, manuals.plus/manualslib manuals, generic Android
+  folder guides, X10 pages naming only media-card folders. Still no
+  Skydio-specific guide joins the query.
+  No honest centre: the Skydio-specific leg (Skydio app "Save to
+  Phone") has no Skydio-named landing folder, so stating one would
+  invent it; the remaining flow is our own live
+  transfer-photos-to-usb-automatically.html with "Skydio" substituted —
+  a duplicate, not a new gap. Own site: candidate slugs
+  skydio-photos-to-usb.html, save-skydio-photos-to-usb.html,
+  transfer-skydio-photos-to-usb.html all 404 live (curl, this run);
+  0 "skydio" hits in feed.xml (225 items) and sitemap.xml (229 urls)
+  live (curl, this run).
+  Claim check in order: 0 "skydio" mentions in WORKLOG.md (17,915
+  lines, re-verified this run at base 1d52b8f1); 0 "skydio" mentions in
+  searches.md (29,401 lines, including the "Not a gap" section from line
+  5871, re-verified this run) — the topic as its own query was never scored
+  until now. Do not re-dispatch. Un-kill only if Skydio documents a named
+  destination folder for the Skydio app "Save to Phone" download on Android,
+  and no current guide joins the query. Query 260 stays unassigned.
+
 ## Winners and what changed
 
 Winners: "photos to usb", "photo backup to usb" (tied top),
