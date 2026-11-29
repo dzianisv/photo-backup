@@ -1595,5 +1595,12 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <description>A Proton Mail photo isn't on your phone until you download it. Tap the download icon — the decrypted file lands in Downloads. Then back it up to USB.</description>
     </item>
+    <item>
+      <title>Save Asustor NAS photos to USB from Android — SnapDisk</title>
+      <link>https://dzianisv.github.io/photo-backup/asustor-photos-to-usb.html</link>
+      <guid>https://dzianisv.github.io/photo-backup/asustor-photos-to-usb.html</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>An Asustor photo isn't on your phone until you download it. In AiData, tap Download — it lands in the default download folder. Then back it up to USB.</description>
+    </item>
 </channel>
 </rss>
