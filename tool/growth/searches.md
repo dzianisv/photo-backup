@@ -21521,6 +21521,61 @@ demand is read off competitor install velocity instead (see
   destination folder for the Phocus Mobile import on Android, and no
   current guide joins the query. Query 256 stays unassigned.
 
+- "save Autel drone photos to USB from Android" /
+  "transfer Autel EVO photos to USB drive Android app download folder" (briefed as
+  Query 258, Nov 28, 2026): NOT a gap — KILLED Nov 28, 2026 (WL-309).
+  Gate FAIL: Autel's own sources document the download step — EVO Nano+/Lite
+  manual Quick transfer via the Autel Sky app — but name no destination
+  folder for the download on the phone.
+  Gate evidence (verified live this run, Nov 28, 2026): EVO Nano+ User Manual
+  §4.3.1 Quick transfer (manua.ls mirror of the Autel manual, read first-hand
+  this run, crawled 2026-11-29 05:28 UTC), "The photo and video can be
+  directly downloaded from EVO Nano aircraft to the mobile device at a
+  transmission rate up to 20MB/s through Autel Sky App." — the download step
+  is real. But the same manual's §4.2.1 (manualslib mirror, read this run)
+  names only an in-app landing: "User can view and edit photos and videos
+  in the album. The album includes SD card, internal memory, and device
+  storage (Autel Sky) options. Photos and videos can be downloaded to local
+  album." The EVO Lite manual §4.2.1 says the same word for word
+  (manuals.plus mirror, read first-hand this run, crawled 2026-11-29 05:30
+  UTC): "Photos and videos can be downloaded to local album." "Local album"
+  is an album inside the Autel Sky app, not a named on-phone folder — no
+  folder path (no DCIM/…, no Pictures/…, no Download/…) is named anywhere
+  in Autel's own sources, and no storage-path picker is documented.
+  Autel's own site FAQ (autelrobotics.com EVO Nano Series page, read this
+  run) repeats the same quick-transfer steps — "After pairing, open the
+  album, select the required materials and then click the download icon to
+  realize high-speed download." — with no folder either. DJI passed this
+  same gate (WL-296) with a named "local album" PLUS a "select the storage
+  path" picker; Autel names the album but no picker and no folder — this is
+  the Canon WL-298 / Fujifilm WL-301 / Panasonic WL-302 / OM System WL-303 /
+  Pentax WL-304 / Leica WL-306 / Hasselblad WL-307 failure shape, and the
+  task's gate is disjunctive: no named folder, KILL.
+  Search phrasings, scored live: phrasing 1, "save Autel drone photos to USB
+  flash drive from Android phone no computer" (lead, supervisor this run,
+  first-hand): OUR OWN transfer-photos-to-usb-automatically.html leads —
+  SnapDisk one-tap background copy, 5 GB free cap, Pro $9.99 once; a generic
+  drone-to-phone guide; generic USB guides. No Autel-specific guide.
+  Phrasing 2, "transfer Autel EVO photos to USB drive Android app download
+  folder" (lead, supervisor this run, first-hand): Autel's own EVO Nano+
+  manual documents a download step via Autel Sky app quick transfer; no
+  Autel-specific guide joins the query on either phrasing.
+  No honest centre: the Autel-specific leg (Autel Sky quick transfer) has
+  no Autel-named landing folder, so stating one would invent it; the
+  remaining flow is our own live transfer-photos-to-usb-automatically.html
+  with "Autel" substituted — a duplicate, not a new gap. Own site:
+  candidate slugs autel-photos-to-usb.html,
+  save-autel-photos-to-usb.html, transfer-autel-photos-to-usb.html all 404
+  live (curl, supervisor this run); 0 "autel" hits in feed.xml (225 items)
+  and sitemap.xml (229 urls) at base ad4341e.
+  Claim check in order: 0 "autel" mentions in WORKLOG.md (17,915
+  lines, re-verified this run at base ad4341e); 0 "autel" mentions in
+  searches.md (29,285 lines, including the "Not a gap" section from line
+  5871, re-verified this run) — the topic as its own query was never scored
+  until now. Do not re-dispatch. Un-kill only if Autel documents a named
+  destination folder for the Autel Sky quick-transfer download on Android,
+  and no current guide joins the query. Query 258 stays unassigned.
+
 ## Winners and what changed
 
 Winners: "photos to usb", "photo backup to usb" (tied top),
