@@ -21919,6 +21919,87 @@ demand is read off competitor install velocity instead (see
   folder for the Zoho Mail app attachment download on Android, and no
   current guide joins the query. Query 266 stays unassigned.
 
+- "save UGREEN NAS photos to USB from Android" /
+  "download photos from UGREEN NAS app Android folder USB drive" (briefed as
+  Query 269, Nov 29, 2026): NOT a gap — KILLED Nov 29, 2026 (WL-320).
+  Gate FAIL: UGREEN's own sources document no download or save step from
+  the NAS to the phone at all — the only photo flow they document runs the
+  other way, phone photos up to the NAS — and they name no on-phone
+  destination for a download. No step and no folder: the Synology WL-267
+  failure shape, one step earlier than the TerraMaster WL-315 shape (which
+  at least had the download verb).
+  Gate evidence (verified live this run, Nov 29, 2026): UGREEN's own NAS
+  Photos guide (ai.ugreen.com/blogs/knowledge/ugreen-nas-photos, read
+  first-hand this run, crawled 2026-11-29 16:35 UTC): the function table
+  says "Phone photo backup | Copies selected photos and videos from an
+  iPhone or Android phone to the NAS", and the only phone flow is "In the
+  UGREEN NAS mobile app, open Photos > Settings > Photo Backup > Start
+  Now" — phone to NAS. The word "save" occurs zero times in the whole
+  page, and every "download" match is an AI-model download, a Google
+  Takeout archive download, or iCloud "Download and Keep Originals" —
+  none is a NAS-to-phone step, and no on-phone destination is named
+  anywhere on the page. UGREEN's own Play listing, UGREEN NAS
+  (com.ugreen.pro, updated Oct 28, 2026, read first-hand this run, crawled
+  2026-11-29 16:36 UTC): the Files section lists filter, search,
+  categorization, one-click sharing, permissions, and protocols; the
+  Photos section lists viewing a timeline, albums, and display sources.
+  The only "download" in the listing is App Center "download desired
+  applications" — apps onto the NAS, not photos to the phone. No
+  download-to-phone step, no destination. UGREEN's own Support Center
+  (nas.ugreen.com/pages/service, read first-hand this run, crawled
+  2026-11-29 16:36 UTC) is a ticket, live chat, hotline, and email contact
+  page with a contact FAQ — no file-download help article and no download
+  step. UGREEN's own NAS Apps & Software page
+  (ai.ugreen.com/pages/solution-software) describes "Downloads" as the
+  NAS-side download-center tool (HTTP, FTP, BT/PT, transmission engine) —
+  downloads to the NAS, not to the phone. The DXP2800/DXP4800 user manual
+  (ManualsLib mirror of UGREEN's manual) says only "You can transfer files
+  using the File Manager, which is a powerful tool for efficiently managing
+  all files on your device. It offers convenient functions for file sharing
+  and uploading." — no download-to-phone step, no on-phone destination.
+  The closest third-party wording, UGFile Station (App Store listing,
+  "not affiliated with UGREEN Group Limited", "Made by the UGREEN
+  community"): "Download files from your NAS to your iPhone" and "Save
+  photos and videos straight to your Photos library" — third-party,
+  iOS-only, not UGREEN's own source, so it does not pass the gate. A Play
+  user review says only "it stopped letting things download when the app
+  is inactive" — a user report, no step, no destination.
+  Search phrasings, scored live: phrasing 1, "save UGREEN NAS photos to
+  USB from Android" (lead, this run, first-hand): UGREEN's own NAS Photos
+  guide and DH4300 Plus product pages (phone-to-NAS backup), an Instagram
+  reel — no UGREEN-NAS-photos-to-USB guide. Phrasing 2, "download photos
+  from UGREEN NAS app Android folder USB drive" (lead, this run,
+  first-hand): the same Photos guide, the DH4300 Plus page, the DXP6800
+  Pro manual mirror, the How-To Geek DH2300 review — no guide. Phrasing 3,
+  "UGREEN NAS Photos download photo to phone Android support save" (lead,
+  this run, first-hand): the DH4300 Plus page, the Photos guide again,
+  social posts — no guide. Phrasing 4, "site:ugreen.com NAS app download
+  files to phone Android" (lead, this run, first-hand): the DXP4800 Plus
+  page, the app-download page, the NAS apps guide, the DH2300 page — no
+  guide, and no UGREEN-documented download step on any phrasing.
+  No honest centre: the UGREEN-specific leg has no vendor-documented save
+  step at all, so the remaining flow is our own live
+  transfer-photos-to-usb-automatically.html with "UGREEN" substituted — a
+  duplicate, not a new gap. Own site: candidate slug
+  ugreen-nas-photos-to-usb.html 404 live (curl, this run); 0 "ugreen" hits
+  in live feed.xml (230 items) and sitemap.xml (234 urls) (curl, this run).
+  Claim check in order: 0 dedicated "ugreen" rows in WORKLOG.md — the
+  only hit is the WL-319 row's own queue text ("Queued next: UGREEN NAS
+  (never scored, 0 mentions in WORKLOG/searches.md)"); 0 "ugreen" hits in
+  the searches.md "Not a gap" section (lines 5871–21920, read this run) —
+  the single searches.md hit is the WL-319 Query 268 entry's queue text
+  at line 30329, not a kill; live slug 404. NOT a re-dispatch: Synology is
+  KILLED (WL-267, Query 214 — no download step, no folder — never
+  re-dispatch); TerraMaster is KILLED (WL-315, Query 264 — download verb,
+  no folder); QNAP is a LIVE article (WL-289, slug qnap-photos-to-usb.html);
+  Asustor is a LIVE article (WL-314, Query 263); WD My Cloud is a LIVE
+  article (WL-319, Query 268, slug wd-my-cloud-photos-to-usb.html) —
+  UGREEN is the fourth NAS in the series, and it fails the gate at the
+  first half — no download step documented at all. Do not re-dispatch.
+  Un-kill only if UGREEN documents a download/save step from the NAS to
+  the phone on Android AND names the on-phone destination, and no current
+  guide joins the query. Query 269 stays unassigned.
+
 ## Winners and what changed
 
 Winners: "photos to usb", "photo backup to usb" (tied top),
