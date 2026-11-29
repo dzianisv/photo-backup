@@ -28874,3 +28874,134 @@ unchanged (already "Back up photos & videos to a USB disk").
   real file, not a cache — with the 2-megapixel default, the RAW and
   Android-version limits, and the Transfer & Tagging unnamed-folder limit
   stated rather than hidden.
+### 254. "Save Yahoo Mail photos to USB from Android, no computer" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 253, renumbered to Query 254 by the supervisor Nov 28, 2026 (WL-305).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a photo already in a Yahoo Mail message, downloaded on the Android phone itself
+  with the Yahoo Mail app (tap the attachment, tap the download or share icon,
+  save to Files or Photos), saved to the phone in the Downloads folder,
+  onto a USB drive plugged into the phone, no computer — with the
+  preview-versus-download untangling stated (opening the message shows the photo
+  from Yahoo's server; only Download writes a file to the phone), the
+  one-at-a-time limit stated (the Yahoo Mail app has no download-all button),
+  the inline-photo save stated (tap to open full-screen, then the share,
+  download, or more icon in the preview — or press and hold and choose Save
+  image, Download image, or Save to Photos), the link case stated (a Yahoo
+  Photos or Flickr link is not an attachment and has to be downloaded from
+  that photo page), the 25 MB limit stated (Yahoo limits all attached files
+  in one message to 25 MB in total), the browser-ZIP bulk route stated
+  (Download all attachments as a zip file, one message at a time, also in the
+  phone's browser at mail.yahoo.com), and the Save-to-Files-versus-Photos
+  choice stated (Files puts the photo in Downloads; Photos puts it in the
+  gallery). Our own generic transfer-photos-to-usb-automatically article ranks
+  top on the first phrasing and never opens Yahoo Mail; the generic
+  phone-to-USB guides never name the Yahoo Mail download legs; no
+  Yahoo-Mail listing ranks on any phrasing.
+  The gap stands ONLY on that narrow angle: the Yahoo Mail photo, downloaded
+  from the attachment into Downloads, onto a USB drive, no computer, with the
+  download step stated, the folder named honestly, the one-at-a-time limit
+  stated plainly, and the preview trap, the inline save, the link case, and
+  the 25 MB limit stated rather than hidden.
+- Gate evidence (verified live this run, Nov 28, 2026): the download step is
+  documented in Yahoo's own attachment instructions, as quoted by two
+  independent guides — itechfaqs.com, "How Do I Unblock Downloads from Yahoo
+  Mail?" (read first-hand this run, crawled 2026-11-29 01:54 UTC) — "On
+  Android, open the Yahoo Mail message, tap the attachment or inline image
+  at the bottom of the message, and tap Download. Yahoo's Android attachment
+  instructions describe this save action." — and itechguides.com, "Yahoo Mail
+  Attachment Cannot Preview?" (read first-hand this run, crawled 2026-11-29
+  01:54 UTC) — "Yahoo documents downloading individual attachments and
+  downloading all attachments as a ZIP file in its Yahoo Mail attachment
+  instructions." — "Yahoo Mail's documented New Yahoo Mail workflow still
+  lets users hover over an attachment thumbnail and select Preview." Yahoo's
+  own help site (help.yahoo.com) was NOT directly readable this run — the
+  fetch tool blocks the domain by policy — so the step is stated from the
+  guides that quote Yahoo's instructions and from the guides that agree with
+  each other, not from a first-hand read of Yahoo's own page; the article
+  says so rather than dressing the guides up as Yahoo's own words. The
+  independent guides agree on the step and the folder without exception:
+  pcdots.com, "Download Attachments from Yahoo" (read first-hand this run,
+  crawled 2026-11-29 01:55 UTC; updated 21 October 2026, reviewed by Shubham
+  Dixit) — "On the Yahoo Mail app you save files one at a time, so there's
+  no zip-all option like the computer has." — "Open the Yahoo Mail app and
+  the email you need. Tap the attachment to preview it. Tap the download or
+  share icon, then save it to Files, Photos or another app." — "Want the full
+  set as a zip? Open mail.yahoo.com in your phone's browser instead, where
+  the Download all attachments as a zip file option still shows." —
+  "Yahoo Mail sends every attachment to your browser's Downloads folder by
+  default." — androidexperto.com, "How to Open Yahoo Mail Photos" —
+  "If you only see Download, download first, then open from your
+  notification or the Files app." — "Go to the download folder (commonly
+  Downloads) and tap the image to view." — tunesbro.com, "How To Open
+  Attachments On Yahoo Mail On Android" — "The attachment will be downloaded
+  to your device's designated location, such as the Downloads folder." —
+  umatechnology.org, "I Want To Copy A Photo From An Email To My Picture
+  File" — "Tap the image attachment. Look for Download, Save, or a downward
+  arrow." — "If the photo does not appear in your Gallery right away, check
+  the Downloads folder with the Files app." — "If the photo appears inside
+  the message, try right-clicking it on a computer or pressing and holding
+  it on a phone. Choose Save image, Download image, or Save to Photos if
+  available." — freedom251.com, "How to Open Yahoo Mail Photos" — "On
+  Android, choose Download, Save to device, or share it to an app such as
+  Google Photos, Files, or your gallery app." — totallegal.com, "How to Find
+  and Download Email Attachments" — "After you click download, your files
+  usually go to a folder called Downloads on your computer, tablet, or
+  phone." — recoverytools.com, "Download All Attachments from Yahoo Mail in
+  Bulk" — "Yahoo Mail limits the total size of all attached files in a
+  single message to 25 MB, for both incoming and outgoing email." The folder
+  is the ordinary Downloads folder, named by every guide — so the gate
+  passes and the row is written, not killed. It differs from the LINE/KakaoTalk
+  kill class in the one respect that matters: those apps offer only the
+  one-by-one save with nothing else to add, while Yahoo Mail has four real
+  things to add — the preview trap, the inline-photo save, the Yahoo
+  Photos/Flickr link case, and the browser ZIP bulk route — plus the
+  Save-to-Files-versus-Photos choice and the 25 MB limit. It differs from
+  the Gmail pass in one honest respect: Google's own help was read first-hand
+  for Gmail, while Yahoo's own help page was not directly readable this run,
+  so the article states the step from the quoting guides and says so.
+- Search phrasings, scored live: phrasing 1, "save Yahoo Mail photos to USB
+  drive from Android phone no computer" (dispatcher, this run): generic OTG
+  copy guides only (HowToGeek, thedroidguy x2, YouTube PYcbV25CczI) plus our
+  own generic transfer-photos-to-usb-automatically article — no Yahoo-specific
+  guide. Phrasing 2, "transfer Yahoo Mail attachment photos to USB flash drive
+  Android" (dispatcher, this run): asapguide generic email-to-USB (computer +
+  generic smartphone, no Yahoo Mail app); systoolsgroup "How to Save Yahoo
+  Email to USB Flash Drive" is PC-only (Save as PDF / download to computer /
+  SysTools Windows software) — no Android phone route, no USB-from-phone leg.
+  No Yahoo-Mail-on-Android-to-USB guide. Phrasing 3, "download Yahoo Mail
+  attachments to phone gallery Android" (lead, this run, first-hand):
+  androidexperto.com open/download guide, pcdots.com download guide,
+  umatechnology.org copy-a-photo-from-email guide, recoverytools.com bulk
+  download guide, freedom251.com open-photos guide, systoolsgroup.com
+  PC-only guide — all stop at the download, the gallery, or the computer;
+  none names a USB drive, none gives the USB step. No Yahoo-Mail-photos-to-USB
+  guide exists on any of the three phrasings.
+- Own site: 0 "yahoo" matches in searches.md, WORKLOG.md, feed.xml,
+  sitemap.xml, blog index, llms.txt (whole files, read this run at base
+  04d9374, including the "Not a gap" section — read, no kill); no
+  docs/yahoo-mail-photos-to-usb.html; 0 "yahoo-mail-photos-to-usb" slugs in
+  all 7 files before writing; never scored, never killed. Yahoo Mail is the
+  one major email app missing from the series (Gmail + Outlook live).
+  Query 254 stays assigned to this row.
+- There are no near matches from other articles that cover the Yahoo Mail save
+  legs — the near matches are our own generic transfer-photos-to-usb-automatically
+  article — a different, already-live article, untouched — plus the other
+  email articles (gmail-photos-to-usb.html, outlook-photos-to-usb.html) and
+  the other cloud articles (google-drive-photos-to-usb.html,
+  dropbox-photos-to-usb.html, onedrive-photos-to-usb.html,
+  icloud-photos-to-usb.html, amazon-photos-to-usb.html, mega-photos-to-usb.html,
+  pcloud-photos-to-usb.html) and the other social articles
+  (whatsapp-photos-to-usb.html, telegram-photos-to-usb.html,
+  instagram-photos-to-usb.html, facebook-photos-to-usb.html,
+  snapchat-photos-to-usb.html, tiktok-photos-videos-to-usb.html,
+  x-twitter-photos-videos-to-usb.html, kik-photos-to-usb.html,
+  pinterest-photos-to-usb.html, messenger-photos-to-usb.html) — all
+  different, already-live articles, untouched. Yahoo Mail also survives the
+  WL-265 Box kill test where Box failed: Box's own help documents no
+  Download control for photos and names no on-disk folder, while Yahoo's own
+  attachment instructions document the Download control (as quoted by two
+  independent guides) and every independent guide names the on-disk folder
+  (Downloads), and the download saves a real file to the phone with a real
+  gallery landing — a real file, not a cache — with the one-at-a-time limit,
+  the inline save, the link case, the 25 MB limit, and the browser-ZIP bulk
+  route stated rather than hidden.
