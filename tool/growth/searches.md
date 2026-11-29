@@ -21320,6 +21320,72 @@ demand is read off competitor install velocity instead (see
   OM System documents a named destination folder for the OI.Share import on Android, and
   no current guide joins the query. Query 252 stays unassigned.
 
+- "save Pentax photos to USB from Android" /
+  "transfer Pentax photos to USB flash drive from Android phone" (briefed as
+  Query 253, Nov 28, 2026): NOT a gap — KILLED Nov 28, 2026 (WL-304).
+  Gate FAIL: Ricoh Imaging's own sources document the download step — wireless
+  (Image Sync) — but name no destination folder for the download on the phone.
+  Gate evidence (verified live this run, Nov 28, 2026): Ricoh Imaging's own
+  Image Sync page (ricoh-imaging.co.jp, read first-hand this run, crawled
+  2026-11-29 01:51 UTC), "Image Sync is an application that, when combined
+  with supported cameras enables remote capture, image view, copying image to
+  a mobile device, uploads to social media, and other functionality." — and
+  "1. Image View and Transfer: This lets you view on, and copy to your mobile
+  device images you have taken on your camera." No folder is named anywhere on
+  the page (full 682-line read this run): the landing is "your mobile device".
+  Ricoh Imaging's own Functional Explanation for Image Sync
+  (ricoh-imaging.co.jp, read first-hand this run, crawled 2026-11-29 01:52
+  UTC), "Images saved in your camera can be viewed, and transferred to your
+  mobile device." — "Transferred images are displayed as 'Transfer
+  Completed'" — no folder; the only destination named is "Device image mode"
+  / "please check images on your gallery of your mobile device" — an app
+  gallery, not a folder. Ricoh Imaging's own US app page
+  (us.ricoh-imaging.com, read first-hand this run, crawled 2026-11-29 01:51
+  UTC), "Image Sync is an application that, when combined with supported
+  cameras enables remote capture, image view, copying images to a mobile
+  device, uploads to social media, and other functionality." — no folder.
+  The only folder Ricoh names anywhere on these pages is the "Image Sync
+  folder" created when installing Image Sync — and it is named only for
+  camera memo files saved there to be transferred TO a G900SE camera ("To
+  transfer the camera memo information, create the information before hand
+  and save the file in the folder under Image Sync app"), not as the landing
+  for photos transferred FROM the camera; treating it as the photo
+  destination would invent the link. The only other folder names in this
+  area ("PENTX", 100_1018…) are folders on the camera's memory card, not on
+  the phone. Sony passed this same gate (WL-300) because Sony named the
+  destinations ("Creators' App" or "CA_IMAGES", and the "Imaging Edge
+  Mobile" folder); Ricoh Imaging names none — this is the Canon WL-298 /
+  Fujifilm WL-301 / Panasonic WL-302 / OM System WL-303 failure shape, and
+  the task's gate is disjunctive: no named folder, KILL.
+  Search phrasings, scored live: phrasing 1, "save Pentax photos to USB from
+  Android" (lead, this run, first-hand): youtube.com OTG file-manager guide
+  (generic); OUR OWN transfer-photos-to-usb-automatically.html — SnapDisk
+  one-tap background copy, 5 GB free cap, Pro $9.99 once; OUR OWN
+  sd-card-photos-to-usb.html; youtube.com second OTG tutorial (generic);
+  eyefi.com forum thread (generic OTG); thedroidguy.com, "How To Copy Files
+  From Android To A USB Drive (2026)" (updated 7 days ago, generic
+  file-manager / Files by Google). No Pentax-specific guide. Phrasing 2,
+  "transfer Pentax photos to USB flash drive from Android phone" (lead, this
+  run, first-hand): youtube.com OTG guides (generic, same two videos);
+  eyefi.com forum threads (generic OTG); thedroidguy.com generic OTG guides
+  (same two articles). No Pentax-specific guide on either phrasing; our own
+  transfer article does not even surface in phrasing 2's top results.
+  No honest centre: the Pentax-specific leg (Image Sync import) has no
+  Ricoh-named landing folder, so stating one would invent it; the remaining
+  flow is our own live transfer-photos-to-usb-automatically.html with
+  "Pentax" substituted — a duplicate, not a new gap. Own site: candidate
+  slugs pentax-photos-to-usb.html, save-pentax-photos-to-usb.html,
+  transfer-pentax-photos-to-usb.html, and pentax-camera-photos-to-usb.html
+  all 404 live (curl, this run); 0 "pentax" hits in feed.xml (223 items),
+  sitemap.xml (227 urls), llms.txt, and llms-full.txt at base 04d9374e.
+  Claim check in order: 0 "pentax" mentions in WORKLOG.md (17,893 lines,
+  read this run at base 04d9374e); 0 "pentax" mentions in searches.md
+  (28,810 lines, including the "Not a gap" section from line 5871, read this
+  run) — the topic as its own query was never scored until now. Do not
+  re-dispatch. Un-kill only if Ricoh Imaging documents a named destination
+  folder for the Image Sync download on Android, and no current guide joins
+  the query. Query 253 stays unassigned.
+
 ## Winners and what changed
 
 Winners: "photos to usb", "photo backup to usb" (tied top),
