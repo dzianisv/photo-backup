@@ -29474,3 +29474,105 @@ unchanged (already "Back up photos & videos to a USB disk").
   cache — with the two buttons told apart, the raw formats and the picker gap
   stated, the batch exclusions, the uninstall warning, and the
   no-direct-drive fact stated rather than hidden.
+### 261. "Back up OPPO Private Safe photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 261 (WL-312).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a Private Safe photo, moved out inside the vault with Set as Public, back in
+  the gallery, onto a USB drive plugged into the phone, no computer — with the
+  vault boundary stated (SnapDisk in the personal profile cannot see the
+  encrypted vault), the label variance stated (Set as Public in OPPO's
+  ColorOS 5 steps; Move out on newer versions), the gallery landing stated
+  honestly (OPPO names no folder — the gallery check is the proof), the
+  USB-inside-the-vault fact stated as unverified, the password trap stated
+  (no OPPO-side reset — a forgotten password with no recovery method means a
+  factory reset that erases every file in Private Safe), the HeyTap Cloud
+  backup stated (ColorOS 7.1+, free storage removed, paid), and the 30-day
+  Recently deleted recovery stated (ColorOS team). Our own
+  oppo-photos-to-usb.html ranks top on the USB phrasings and never mentions
+  Private Safe; the generic OTG guides never mention Private Safe; the
+  move-out guides stop at the gallery.
+  The gap stands ONLY on that narrow angle: the Private Safe photo, moved out
+  of the vault with Set as Public, onto a USB drive, no computer, with the
+  vault boundary, the label variance, the gallery landing, the unverified
+  USB-inside-vault fact, the password trap, the paid HeyTap backup, and the
+  30-day recovery stated rather than hidden.
+- Gate evidence (verified live this run, Nov 29, 2026): the move-out step is
+  documented by Coldkeep's "OPPO Private Safe: how to use it and get back in"
+  (coldkeep.app, read first-hand this run, crawled 2026-11-29 08:27 UTC),
+  citing OPPO — "To unhide a file, select it in Private Safe and tap Set as
+  Public. That's the label in OPPO's ColorOS 5 steps; newer versions may word
+  it differently." — "OPPO says it doesn't store your password, and without a
+  recovery method the only way back is a factory reset that erases every file
+  in Private Safe." — "OPPO's help pages also call it File Safe, and describe
+  it as a special encrypted space whose files don't show in other apps like
+  Photos." — "OPPO says Private Safe can back up to HeyTap Cloud (OPPO Cloud)
+  on ColorOS 7.1 and later, and that you need to buy HeyTap Cloud storage for
+  it, because the free storage option was removed." — and techradarto's
+  ColorOS Safe Center guide (read first-hand this run) — "Select the file you
+  want to remove, and then click 'Set as Public' or 'Delete.'" — and
+  androidexperto's unhide guide (read first-hand this run) — "Tap Move out /
+  Remove from Private Safe." — "Confirm where to place them." — "Open the main
+  Gallery to verify." — and HideBerry (read first-hand this run), quoting the
+  ColorOS team — "files deleted from Private Safe can be recovered within 30
+  days: open Private Safe, tap Recently deleted, long-press the files and tap
+  Restore." The landing is the gallery: Coldkeep — "Use Set as Public on
+  everything you want to keep, then check it opens in your gallery." — and
+  androidexperto — "Move the media files from the hidden folder to a normal
+  one, such as DCIM or Pictures." No source names a folder the moved-out
+  photos land in, so the article states the gallery check, not a path.
+  The dobr.app guide ("Lock a folder on Android: the built-in private
+  folders", dobr.app/guides/private-folder-android/, read first-hand this run,
+  crawled 2026-11-29 08:28 UTC) does NOT join the job and does NOT cover the
+  move-out: its Private Safe section is three steps — open Settings, set a
+  privacy password, add files — with no Set as Public or Move out step for
+  Private Safe (its move-out steps belong to Files by Google's Safe folder)
+  and no USB, OTG, or flash-drive mention anywhere on the page. This corrects
+  the WORKLOG.md WL-231-row claim (line 648) that OPPO Private Safe was
+  killed as a "hidden-photo-store class kill" because "dobr.app's guide covers
+  move-out for Private Safe" — the page was read first-hand this run and
+  covers setup only; the kill does not apply to the joined job, and the gap
+  stands. The Samsung Secure Folder kill shape does not apply either: Secure
+  Folder died because dedicated OTG guides cover the joined job; here the
+  OTG guides (Coolmuster, MobiKin, our own oppo-photos-to-usb.html) never
+  mention Private Safe.
+- Search phrasings, scored live: phrasing 1, "OPPO Private Safe move out
+  photos Set as Public" (lead, this run, first-hand): Coldkeep, techradarto,
+  itigic, OPPO's own privacy page, the manua.ls OPPO A95 manual, umatechnology,
+  mobikin — move-out and hide guides only, none takes the USB step. Phrasing 2,
+  "back up OPPO Private Safe photos to USB OTG" (supervisor brief, verified
+  live this run): our own oppo-photos-to-usb.html, a Facebook OTG infographic,
+  our own WL-228 Private Space article, Coolmuster, MobiKin — generic OTG
+  guides that never mention Private Safe, plus our own articles that cover
+  the personal library (oppo) and a different vault (Private Space). Phrasing 3,
+  "move photos out of OPPO Private Safe to USB flash drive" (lead, this run,
+  first-hand): the same Facebook infographic, our own oppo article, Coldkeep,
+  Coolmuster, androidexperto — move-out guides that stop at the gallery, OTG
+  guides that never mention the vault. No Private-Safe-photos-to-USB guide
+  exists on any of the three phrasings.
+- Own site: 0 "private safe" matches in searches.md (whole file, read this run
+  at base 06b613e9, including the "Not a gap" section from line 5871 — read, no
+  kill); WORKLOG.md mentions are candidate listings ("Untested candidates: OPPO
+  Private Safe", lines 609, 623, 659, 671) plus the line-648 kill claim, checked
+  and WRONG on first-hand evidence above — the dobr.app page covers setup only.
+  No "Query 261" in searches.md. No docs/oppo-private-safe-photos-to-usb.html;
+  0 "oppo-private-safe" slugs in feed.xml (225 items), sitemap.xml (229 urls),
+  blog index, llms.txt, llms-full.txt before writing; live URL 404
+  (oppo-private-safe-photos-to-usb.html, verified this run); never scored,
+  never killed. OPPO Private Safe is the one major hidden-photo store missing
+  from the series (Private Space + Locked Folder + Secure Folder + Safe folder
+  live or killed on evidence).
+  Query 261 stays assigned to this row.
+- There are no near matches from other articles that cover the Private Safe
+  move-out legs — the near matches are our own oppo-photos-to-usb.html — a
+  different, already-live article, untouched — plus the other vault article
+  (private-space-photos-to-usb.html, WL-228) and the other phone articles
+  (xiaomi-photos-to-usb.html, oneplus-photos-to-usb.html, realme-photos-to-usb.html,
+  samsung-galaxy-photos-to-usb.html, huawei-photos-to-usb.html) — all different,
+  already-live articles, untouched. OPPO Private Safe also survives the
+  WL-265 Box kill test where Box failed: Box's own help documents no Download
+  control for photos and names no on-disk folder, while OPPO's own pages,
+  cited by Coldkeep, document both the Set as Public control and the gallery
+  landing, and the move-out saves a real file to the phone with a real gallery
+  landing — a real file, not a cache — with the two labels told apart, the
+  password trap, the paid HeyTap backup, and the 30-day recovery stated, and
+  the unverified USB-inside-vault fact stated rather than hidden.
