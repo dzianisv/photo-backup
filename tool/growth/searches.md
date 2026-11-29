@@ -22123,6 +22123,103 @@ demand is read off competitor install velocity instead (see
   location prompt), and no current guide joins the query. Query 272 stays
   unassigned.
 
+- "save Brave photos to USB from Android" /
+  "Brave Android download image save folder Downloads" (briefed as
+  Query 273, Nov 29, 2026): NOT a gap — KILLED Nov 29, 2026 (WL-324).
+  Gate FAIL: Brave's own sources cover only half of the honest centre —
+  a page-download step exists in one staff answer, but no image-download
+  step for saving a photo in Brave for Android, and no on-phone
+  destination folder for a Brave Android download anywhere in Brave's
+  own documentation. The TerraMaster WL-315 shape (download verb, no
+  folder), one step weaker in that the verb here is for a page, not an
+  image — and weaker than Edge WL-323 in one respect: Brave's own Help
+  Center has no downloads article at all, so there is not even a
+  desktop-only page to mistake for Android.
+  Gate evidence (verified live this run, Nov 29, 2026): Brave's own Help
+  Center has no article on downloading files or images: a
+  site:support.brave.com search for downloads returns no results, and
+  the "Browsing basics" section
+  (support.brave.com/hc/en-us/sections/360002523931-Browsing-basics,
+  read first-hand this run, crawled 2026-11-29 20:29 UTC) lists 13
+  articles — Web Apps, Default Browser, search engine, features,
+  extensions, reset settings, keyboard shortcuts, print, Lookalike
+  URLs, Copy clean link, remove ads/pop-ups/malware, DRM — no download
+  article, no image-download step, no folder. The "Quickstart guide:
+  New to Brave? Start here!"
+  (support.brave.com/hc/ar/articles/360035410812-Quickstart-guide-New-to-Brave-Start-here,
+  read first-hand this run, crawled 2026-11-29 20:29 UTC) covers
+  installing Brave on desktop and mobile only — "The mobile browser on
+  Android/iOS can be downloaded from the Google Play store and Apple App
+  store, respectively" — nothing about downloading images. The only
+  Brave-staff statement on Android downloads, Brave support Mattches in
+  "Save to PDF via share/print menu doesn't print/save images"
+  (community.brave.com/t/save-to-pdf-via-share-print-menu-doesnt-print-save-images/223070,
+  Mobile Support, March 25, 2021, read first-hand this run, crawled
+  2026-11-29 20:29 UTC): "You can go to `Settings --> Downloads` and
+  view where your downloads are being saved. Further, is it necessary
+  to save the site as PDF for your purposes, or are you simply trying
+  to view full web pages offline? If so, you can simply open the main
+  menu and click the "down arrow" icon, which downloads the page
+  you're on to your device directly." — it names a settings page, not
+  a folder; the download step is for a PAGE, not an image; and the
+  thread itself shows the folder unnamed: the user "searched entire
+  internal storage on the MM3, no saved PDFS from brave anywhere,
+  certainly not the download folder" and staff never named a folder in
+  reply. The other pictures thread,
+  community.brave.com/t/unable-to-interact-with-pictures/144089 (read
+  first-hand this run, crawled 2026-11-29 20:33 UTC), is iOS — a
+  community reply with no staff badge in the fetched text: "On my iPad,
+  I'm able to visit google images (for example), long-press on an image
+  and see context menu options appear." — not Android, not a folder.
+  The closest third-party wording, BrowserHow's "Manage Download
+  Settings in Brave on Android" ("On Android devices, the default
+  download location is typically /storage/emulated/0/Download/, which
+  can be opened from your phone's file manager") is third-party, so it
+  does not pass the gate — and BrowserHow itself says "Brave app
+  doesn't let you pick a custom download folder".
+  Search phrasings, scored live: phrasing 1, "Brave Android download
+  images save to phone support.brave.com" (lead, this run, first-hand):
+  BrowserHow's third-party download-settings guide, the Brave Community
+  PDF thread, the Play listing, and a desktop-only itsfoss guide — no
+  Brave-documented image-download step, no joined guide. Phrasing 2,
+  "site:support.brave.com download images Android Brave browser" (lead,
+  this run, first-hand): only the Quickstart guide and the Premium
+  category — no download article, no joined guide. Phrasing 3, "Brave
+  Help Center "Downloads" Android "download location"" (lead, this run,
+  first-hand): third-party multi-browser folder changers (pcmobitech,
+  sekin, makeuseof, w3reference) — no Brave doc, no joined guide.
+  Phrasing 4, "community.brave.com "download image" Android long press
+  save" (lead, this run, first-hand): zero community.brave.com results
+  — third-party generic save-image guides only, no joined guide.
+  Phrasing 5, "site:support.brave.com Brave downloads "Download
+  location" OR "downloaded files" Android" (lead, this run,
+  first-hand): No results found.
+  No honest centre: Brave documents no image-save step and names no
+  folder, so the remaining flow is our own live
+  transfer-photos-to-usb-automatically.html with "Brave" substituted — a
+  duplicate, not a new gap. Own site: candidate slug
+  brave-photos-to-usb.html 404 live (supervisor-verified this run, HTTP
+  404); 0 "brave" hits in live feed.xml (232 items) and sitemap.xml (236
+  urls) (gh API, this run). Claim check in order: 0 dedicated "brave"
+  rows in WORKLOG.md — the only hit is the "Only the Brave" phone
+  slogan in an unrelated row (supervisor-verified this run); 0 "brave"
+  hits in searches.md (whole file, 30,837 lines, read this run at base
+  616569df) — no Brave kill; live slug 404. NOT a re-dispatch: Chrome is
+  a LIVE article (WL-321, slug chrome-photos-to-usb.html); Firefox is a
+  LIVE article (WL-322, slug firefox-photos-to-usb.html); Edge is KILLED
+  (WL-323, Query 272 — no step, no folder); Synology is KILLED (WL-267,
+  Query 214 — no download step, no folder — never re-dispatch);
+  TerraMaster is KILLED (WL-315, Query 264 — download verb, no folder);
+  AOL is KILLED (WL-316, Query 265); Zoho is KILLED (WL-317, Query
+  266); UGREEN is KILLED (WL-320, Query 269). Brave is the fourth
+  browser in the series, and it fails the gate on the folder half —
+  Brave documents a page-download step but names no on-phone folder,
+  and documents no image-download step at all. Do not re-dispatch.
+  Un-kill only if Brave documents the image-download step in Brave for
+  Android AND names the on-phone destination folder (or a user-facing
+  location prompt), and no current guide joins the query. Query 273 stays
+  unassigned.
+
 ## Winners and what changed
 
 Winners: "photos to usb", "photo backup to usb" (tied top),
