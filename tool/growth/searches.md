@@ -30545,3 +30545,170 @@ unchanged (already "Back up photos & videos to a USB disk").
   UGREEN NAS Query 269 (WL-320, merged Nov 29).
 - Queued next: Firefox (never scored, 0 WORKLOG rows, 0 slug, only
   passing-text "Firefox" hits in the Fire-tablet kill entry).
+### 271. "Save Firefox photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 271 (WL-322).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a Firefox photo on Android, long-pressed and downloaded into the Downloads
+  folder, onto a USB drive plugged into the phone, no computer — with the
+  download step stated (Mozilla's own help: tap and hold, then tap Save
+  image), the destination named honestly (the Downloads folder in the Files
+  app — Mozilla names no filesystem path for it, stated as such, never
+  invented), the one-at-a-time limit stated (Firefox on Android has no
+  download-all for the images on a page), the WebP trap stated (Firefox saves
+  the file as served, possibly WebP, possibly resized), the thumbnail trap
+  stated (a thumbnail saves the small preview — open the full-size image
+  first), the share-sheet trap stated (Share image hands the image to another
+  app, it writes no file to Downloads), the download-location trap stated
+  (the "Default download location" setting third-party guides describe is an
+  open feature request on Mozilla's own tracker, not a live phone setting),
+  the private-tab trap stated (a private-tab download will not show in
+  Firefox's Downloads list even though the file is in Downloads), the
+  downloadfile.jpg trap stated (Firefox sometimes saves a photo under the
+  generic name instead of its real one — check by date, not by name), the
+  Firefox-Focus trap stated (Focus is not Firefox, and keeps no Downloads
+  list to check a save against), and the ZIP trap stated (a download that
+  arrives as a ZIP needs unzipping first — SnapDisk copies photos, not ZIPs).
+- Gate: PASS, from Mozilla's own help, bug tracker, and support forum, all
+  read first-hand this run (Nov 29, 2026). The step and the destination come
+  from Mozilla's own sources — not from a review, and not from a third-party
+  guide — and the article says so, and states the destination as Mozilla
+  names it rather than dressing the folder up as a filesystem path. One
+  sourcing split, stated in the article: the image-download section of
+  Mozilla's help article gives the step without naming the folder — the
+  folder name comes from Mozilla's PDF help article and its support forum,
+  as quoted in the gate evidence.
+- Gate evidence, download step (Mozilla's own help article, "Downloads in
+  Firefox for Android", support.mozilla.org/en-US/kb/downloads-firefox-
+  android, last updated 10/13/26, read first-hand this run, crawled
+  2026-11-29 18:28 UTC): "To download an image: 1. Tap and hold on the image
+  you want to download. 2. Select [Save image]. 3. When the download is
+  finished, the *Download completed* message appears. Tap the Open button to
+  view the image." The menu label "Save image" is verbatim from Mozilla's
+  own bug tracker (bugzilla.mozilla.org, bug 1812802, RESOLVED FIXED, read
+  first-hand this run): "Long-pressing any image on a webpage brings up a
+  context menu that includes 'Save image', 'Share image', 'Copy image', and
+  'Copy image location' options." The same article documents the Downloads
+  list (three dots, Downloads) and the "Manage downloads with another app"
+  setting.
+- Gate evidence, destination (Mozilla's own help + support forum, read
+  first-hand this run, crawled 2026-11-29 18:28 UTC): Mozilla's "Download
+  and save" help category page, summarising the "Save web pages as PDF in
+  Firefox for Android" article — "Firefox for Android lets you save web
+  pages as PDF files to conveniently access them later from your Downloads
+  folder." Mozilla's support forum agrees for images, in plain words
+  (support.mozilla.org/en-US/questions/1294686): "Firefox for Android
+  downloads images (and everything else) to the Downloads folder on your
+  Android device. It is currently not possible to select a different
+  download location." CAVEAT in the article: Mozilla names no filesystem
+  path for that folder — no /storage/emulated/0/Download — so the article
+  states the destination as the Downloads folder in the Files app, and never
+  invents a path. A second honesty point rides with it: do not go looking in
+  Firefox's app-private folder (/sdcard/Android/data/org.mozilla.firefox/
+  files/Download) — old forum threads point there, but that is the
+  pre-Android-11 shape, and third-party guides report it is often empty on
+  Android 11 and later because system-managed downloads are off-loaded.
+- Gate evidence, download location (Mozilla's own tracker + forum, read
+  first-hand this run): Mozilla's help article lists a "Set your default
+  download location" section in its table of contents, but the fetched copy
+  of the article carries no content for it. Mozilla's own bug tracker still
+  lists a custom download path in Settings as an open feature request
+  (bugzilla.mozilla.org, bug 1812815, status NEW: "I can see the default
+  download location/file path" and "I can change the default download
+  location" are unmet acceptance criteria; "The default path will be
+  ~/Downloads (or whatever the device default is set to) if user does not
+  specify"). Mozilla's support forum answers agree (support.mozilla.org/
+  en-US/questions/1423897): "It is currently not possible to change the
+  download location in Firefox for Android." Third-party guides
+  (umatechnology.org, freedom251.com) nevertheless describe a live phone
+  setting — Menu, Settings, Advanced, Download Settings, "Default download
+  location" — which per Mozilla's own tracker is not shipped, so the article
+  does not promise it, and Method 2 is the desktop route, not a phone step.
+  The old about:config route (browser.download.dir) is forum lore, not
+  Mozilla's documented way, and third-party guides report it often fails on
+  newer Android versions under scoped storage — the article says so rather
+  than building on it.
+- Honest centre (verified from Mozilla's own sources + code at base
+  cea11e3e this run): the download is one photo at a time — Firefox on
+  Android has no download-all for the images on a page — so a page full of
+  photos is a long evening of long-pressing, and no setting turns it into a
+  batch. The per-download location choice is not a live phone setting (see
+  gate evidence above) — and several third-party guides present it as one,
+  which per Mozilla's own tracker it is not. Firefox sometimes saves a photo
+  under the generic name downloadfile.jpg instead of its actual filename —
+  a behaviour users report on Mozilla's own forum (connect.mozilla.org,
+  Mar 2024: "If I open an image in Firefox on Android, long press the
+  image, then tap 'Save image', the image is always saved as
+  'downloadfile.jpg' instead of its actual filename") — a user report, not
+  Mozilla-documented, and the article marks it as such and tells the reader
+  to check by date, not by name. A private-tab download will not show in
+  Firefox's Downloads list even though the file is in Downloads — Mozilla's
+  own help, "Private Browsing on Firefox for Android": "Downloads
+  (downloaded files will still be saved to your device, but they will not
+  appear in Firefox's download history)." Firefox Focus is not Firefox: it
+  is built to erase the session, no download manager is documented for it,
+  and it keeps no Downloads list to check a save against — so the article
+  gives it its own method and sends the reader to full Firefox. A photo
+  that offers no Save image option is probably a background image, a canvas
+  element, or behind JavaScript that blocks copying — Mozilla's own support
+  forum: the context menu appears "except when this image cannot bring
+  context menu even on desktop Firefox," for example when "the image is
+  declared as background image, or javascript is preventing you to copy the
+  content of the page." The default run covers a downloaded Firefox photo
+  that shows in the gallery — MediaStore read, no folder filter
+  (app/src/main/java/dev/dzianisv/snapdisk/backup/PhotoQuery.kt:38-60,
+  selection null :60, DATE_TAKEN with DATE_MODIFIED fallback :56-58) —
+  stated WL-246 form, conditional, not asserted outright. Unlike WD,
+  Firefox DOES name a folder — Downloads — so there IS a From-picker route
+  for just the downloaded photos (listTreeFiles :90, walkTree :97,
+  isMediaName :125, extensions incl .webp :131), and the article offers it.
+  Pro $9.99 once (ProPrefs.kt:40), 5 GB free per run (:43), no INTERNET (0
+  in manifest), minSdk 24 (app/build.gradle.kts:12), applicationId
+  dev.dzianisv.snapdisk (:11). No install count for SnapDisk (none exists);
+  no VaultDrive price in the article (comparison link only). Screen-off
+  continuation under battery saver UNVERIFIED — no WakeLock code in the repo
+  (0 WAKE_LOCK matches, verified this run) — stated in TL;DR + "What to
+  avoid" (WL-182 form); no end-to-end Firefox-download backup test exists,
+  marked Untested.
+- Evidence: gap verified with four phrasings — phrasing 1, "Firefox Android
+  save image long press download folder support.mozilla.org" (lead, this
+  run, first-hand): Mozilla's own help article "Downloads in Firefox for
+  Android" (the answer), Bugzilla 1812802 (the Save image menu, RESOLVED
+  FIXED), and Mozilla forum threads — no Firefox-photos-to-USB guide;
+  phrasing 2, site:support.mozilla.org Firefox Android download files
+  Downloads folder (lead, this run, first-hand): the same help article
+  (Android tab) and Mozilla forum answers (the Downloads folder, no
+  location choice) — the download step and the folder live in Mozilla's own
+  help and forum, not in any guide; phrasing 3, "save photos from Firefox
+  to USB drive Android" (lead, this run, first-hand): a generic save-any-
+  image guide (freedom251 — hedges Downloads-or-Pictures, no USB join),
+  a Mozilla forum thread, and generic phone-to-USB guides (Wondershare,
+  thedroidguy, EyeFi — all assuming the photos are already on the phone)
+  plus our own no-otg article — no Firefox-browser-on-Android-to-USB
+  guide; phrasing 4, "Firefox Android downloaded images go to Downloads
+  folder not gallery" (lead, this run, first-hand): the Mozilla forum
+  answer is the top result, with third-party guides agreeing the download
+  lands in Downloads — no joined guide. No Firefox-photos-to-USB guide
+  exists on any phrasing. Own site: 0 dedicated "firefox" rows in
+  WORKLOG.md (whole file, 17,983 lines, read this run at base cea11e3e —
+  the 4 "firefox" hits are passing text inside other rows: the WL-321 row's
+  queue text x2, the JXL row's "Firefox 158" decode mention, the Yezz row's
+  "Firefox OS phones under Foxy"); 0 "firefox-photos-to-usb" slugs in
+  feed.xml (231 items), sitemap.xml (235 urls), blog index, llms.txt,
+  llms-full.txt, searches.md, WORKLOG.md before writing (the feed.xml
+  single "firefox" hit is the Yezz article's Firefox OS passing text;
+  sitemap 0 hits); live URL 404 (firefox-photos-to-usb.html, verified this
+  run via browser.open, HTTP 404); no docs/firefox-photos-to-usb.html.
+  Never scored, never killed. Firefox is the second browser in the series
+  (Chrome LIVE, WL-321). NOT a re-dispatch: Chrome LIVE (WL-321, slug
+  chrome-photos-to-usb.html); Chromebook LIVE (WL-171, a ChromeOS device,
+  not the Firefox browser); X/Twitter, Telegram, WhatsApp, TikTok,
+  Snapchat, Instagram, Facebook, WeChat, Viber, Messenger, Kik, Threema,
+  Reddit, Pinterest, Flickr LIVE; Signal/Discord/LINE/KakaoTalk/LinkedIn/
+  Threads killed. The searches.md "Not a gap" section's "firefox" hits
+  (lines 21022, 21024) are passing text inside the Fire-tablet kill entry,
+  read this run — not a Firefox kill. Query 271 stays assigned to this row.
+- Counts now (once merged): 232 articles, 231 scored queries; recent kills:
+  UGREEN NAS Query 269 (WL-320, merged Nov 29).
+- Queued next: none briefed this run — the browser series (Chrome WL-321,
+  Firefox WL-322) is complete; the next gap comes from the supervisor's
+  brief.
