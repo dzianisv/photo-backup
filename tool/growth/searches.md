@@ -22000,6 +22000,129 @@ demand is read off competitor install velocity instead (see
   the phone on Android AND names the on-phone destination, and no current
   guide joins the query. Query 269 stays unassigned.
 
+- "save Microsoft Edge photos to USB from Android" /
+  "Microsoft Edge Android download image save folder Downloads" (briefed as
+  Query 272, Nov 29, 2026): NOT a gap — KILLED Nov 29, 2026 (WL-323).
+  Gate FAIL: Microsoft's own sources name NEITHER half of the honest
+  centre — no download step for saving an image in Edge for Android, and
+  no on-phone destination folder for an Edge Android download. The
+  Synology WL-267 failure shape (no step, no folder), one step earlier
+  than the TerraMaster WL-315 shape (which at least had the download
+  verb) — and worse than UGREEN WL-320 in one respect: Microsoft's own
+  forum threads show the destination is actively contested, with users
+  reporting the app-private folder Edge actually uses.
+  Gate evidence (verified live this run, Nov 29, 2026): Microsoft's own
+  "Microsoft Edge app help" page
+  (support.microsoft.com/en-us/edge/microsoft-edge-app-help, read
+  first-hand this run, crawled 2026-11-29 19:32 UTC): the Android section
+  documents ad blocking, news feed, battery, search engine, pop-ups,
+  browsing history, home page, and error messages — the word "download"
+  occurs zero times in the whole page. No image-download step, no folder.
+  Microsoft's own "Microsoft Edge for mobile FAQs"
+  (support.microsoft.com/en-us/edge/microsoft-edge-for-mobile-faqs, read
+  first-hand this run, crawled 2026-11-29 19:32 UTC): the only "download"
+  matches are in the SmartScreen safety section — "We automatically block
+  websites and content downloads that are reported to be malicious" — no
+  download step, no folder, anywhere on the page. Microsoft's own "Find
+  where your browser is saving downloads"
+  (support.microsoft.com/en-us/edge/find-where-your-browser-is-saving-downloads,
+  read first-hand this run, crawled 2026-11-29 19:31 UTC) is desktop-only:
+  "For example, in the new Microsoft Edge, select Settings and more >
+  Settings > Downloads. The file path for your downloaded files (for
+  example, C:\Users\[your name]\Downloads) is listed under Location." —
+  no Android section, no Android path. The only Microsoft-staff statement
+  on the Android folder, Microsoft Community Support Specialist Derrick
+  Qian (learn.microsoft.com/en-us/answers/questions/2376630/how-do-i-change-the-download-location,
+  read first-hand this run, crawled 2026-11-29 19:30 UTC): "Unfortunately,
+  edge for Android does not currently support modifying the download
+  path." — it names no folder. Microsoft's own policy docs confirm the
+  gap: DownloadDirectory
+  (learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/DownloadDirectory)
+  — "Android: Not supported" — and PromptForDownloadLocation
+  (learn.microsoft.com/en-us/deployedge/microsoft-edge-browser-policies/promptfordownloadlocation,
+  read first-hand this run, crawled 2026-11-29 19:31 UTC) is an admin
+  policy, not a user-facing Edge setting: "If you enable this policy, the
+  user is asked where to save each file before downloading; if you don't
+  configure it, files are saved automatically to the default location,
+  without asking the user." — it names no default location on Android,
+  and "Applies to a profile that is signed in with a Microsoft account:
+  No". Microsoft's own forum threads show the folder is contested, not
+  named: "Downloaded files in Microsoft Edge for Android in not seen in
+  gallery or documents. They are downloaded deep in Android system
+  folder. How can i change the Download folder to my choice?"
+  (learn.microsoft.com/en-us/answers/questions/2380204, read first-hand
+  this run, crawled 2026-11-29 19:33 UTC), with users reporting the
+  app-private folder — "can you remove that download folder with long
+  path (in my case /Android/data/com.microsoft.emmx/files/Download)" —
+  and the Android 11 thread
+  (learn.microsoft.com/en-us/answers/questions/2364637): "as I do not have
+  access to the folders located in 'sd / android / ...' where Edge saves
+  the downloaded files, they are inaccessible." A 2021 support-agent
+  answer ("I'm Dyari... Once you download a file, it will prompt where to
+  download it") conflicts with Qian's later staff answer and carries no
+  verifiable staff badge in the fetched text, so it is not relied on. The
+  closest third-party wording, CitizenSide ("long-press the link or image
+  and select 'Download' from the context menu... By default, downloaded
+  files are saved to the device's Downloads folder. However, you can
+  change the download location... go to the browser's settings, select
+  'Site permissions,' and then choose 'Downloads'") is third-party, so it
+  does not pass the gate — and its folder-change route is contradicted by
+  Microsoft's own staff answer above. Edge Drop (phone to PC via
+  OneDrive) is cloud transfer, not a USB step, and is not presented as
+  one.
+  Search phrasings, scored live: phrasing 1, "save photos from Microsoft
+  Edge to USB drive Android" (supervisor's phrasing, re-run first-hand
+  this run): Edge Drop phone-to-PC transfer (cloud, not USB) plus generic
+  OTG guides — no joined guide. Phrasing 2, "Microsoft Edge Android
+  download image save folder Downloads" (supervisor's phrasing, re-run
+  first-hand this run): third-party multi-browser folder changers
+  (CitizenSide, pcmobitech, umatechnology), Microsoft's own
+  DownloadDirectory policy doc (Android: Not supported), and the locked
+  Microsoft Answers thread — no joined guide. Phrasing 3, "Microsoft
+  Edge Android download image long press save support.microsoft.com"
+  (lead, this run, first-hand): CitizenSide's third-party step,
+  copyprogramming, everydaytech, browserhow (offline pages in the Hub
+  Downloads list — saved pages, not image files), and the Microsoft Q&A
+  staff answer above — no Microsoft-documented image-download step, no
+  joined guide. Phrasing 4, "Microsoft Edge Android save image download
+  image site:support.microsoft.com OR site:learn.microsoft.com" (lead,
+  this run, first-hand): the locked Android 11 download-location threads,
+  the Edge mobile FAQs, the Edge app help page — no download step on any
+  Microsoft page, no joined guide.
+  No honest centre: Microsoft documents no save step and names no folder,
+  so the remaining flow is our own live
+  transfer-photos-to-usb-automatically.html with "Edge" substituted — a
+  duplicate, not a new gap. Own site: candidate slug
+  edge-photos-to-usb.html 404 live (browser.open, this run, HTTP 404); 0
+  "microsoft edge" hits in live feed.xml (232 items) and sitemap.xml (236
+  urls) (gh API, this run); the feed.xml 2 "edge" hits are M5 Edge phone
+  model lists in the Leagoo and broken-screen articles. Claim check in
+  order: 0 dedicated "microsoft edge" rows in WORKLOG.md — 0 "microsoft
+  edge" hits in the whole file (17,994 lines, read this run at base
+  a13fabcf); the 21 "edge" hits are passing text (17 are the "knowledge"
+  substring inside other words, plus the verizon/lenovo knowledge-base
+  URLs, the Motorola Edge phone, and "Our edge vs VaultDrive"); 0
+  "microsoft edge" and 0 "edge browser" hits in searches.md (whole file,
+  30,714 lines, read this run) — the "Not a gap" section (lines
+  5871–22001) "edge" hits are passing text inside other entries (Motorola
+  Edge phones, lenovo knowledgebase URL, Pages edge 503 x2, Sony "Imaging
+  Edge" entries, UGREEN kill entry's knowledge URL) — no Edge kill; live
+  slug 404. NOT a re-dispatch: Chrome is a LIVE article (WL-321, slug
+  chrome-photos-to-usb.html); Firefox is a LIVE article (WL-322, slug
+  firefox-photos-to-usb.html); Chromebook is a LIVE article (WL-171, a
+  ChromeOS device, not the Edge browser); Motorola Edge is a PHONE, a
+  different topic; Synology is KILLED (WL-267, Query 214 — no download
+  step, no folder — never re-dispatch); TerraMaster is KILLED (WL-315,
+  Query 264 — download verb, no folder); AOL is KILLED (WL-316, Query
+  265); Zoho is KILLED (WL-317, Query 266); UGREEN is KILLED (WL-320,
+  Query 269). Edge is the third browser in the series, and it fails the
+  gate on both halves — no Microsoft-documented step and no
+  Microsoft-named folder. Do not re-dispatch.
+  Un-kill only if Microsoft documents the image-download step in Edge for
+  Android AND names the on-phone destination folder (or a user-facing
+  location prompt), and no current guide joins the query. Query 272 stays
+  unassigned.
+
 ## Winners and what changed
 
 Winners: "photos to usb", "photo backup to usb" (tied top),
