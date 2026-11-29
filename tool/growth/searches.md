@@ -21785,6 +21785,76 @@ demand is read off competitor install velocity instead (see
   for the TNAS Mobile download on Android, and no current guide joins the
   query. Query 264 stays unassigned.
 
+- "save AOL Mail photos to USB from Android" /
+  "transfer AOL Mail attachment photos to USB drive Android" (briefed as
+  Query 265, Nov 29, 2026): NOT a gap — KILLED Nov 29, 2026 (WL-316).
+  Gate FAIL: AOL's own sources document a download-ish step but name no
+  on-phone destination folder for the download.
+  Gate evidence (verified live this run, Nov 29, 2026): AOL's own support
+  channel, AOL App for Android on aol.uservoice.com (read first-hand this
+  run, crawled 2026-11-29 12:29 UTC) — staff reply on how to save an
+  attachment: "Open the email containing the attachment. Click the
+  attachment image or file name. Follow your browser's prompts to save, or
+  open from its default saved location (it varies for each browser)." — a
+  browser route; the location explicitly varies by browser; no folder is
+  named. No help.aol.com article about downloading attachments on Android
+  surfaced in search (a site:help.aol.com query returned no AOL help
+  article on attachments; a direct fetch of help.aol.com is blocked by
+  policy in this environment). AOL's own Desktop Gold help, quoted on
+  AOL's uservoice (help.aol.com/articles/aol-desktop-importing-your-personal-information):
+  "To download a file attached to an email and change its name, click on
+  the attachment file name above the Download button inside the email
+  window, then type the name in the 'File name' field and click Save." —
+  desktop, no folder named. The AOL app's Play listing
+  (com.aol.mobile.aolapp) says only "Preview attachments in one tab" —
+  preview, no download folder. The closest third-party wording,
+  Techetips' "Are AOL emails stored locally on Android?", says the
+  attachments an app fetches sit in app cache under
+  /data/data/[app package]/, protected storage "you can't browse it with
+  a regular file manager without root access", and that only files "you
+  explicitly save" land in user-visible folders — third-party generic
+  advice (it covers Gmail, Outlook, any app), not AOL's own words. The
+  Advik AOL Backup Tool is Windows PC software; the Nucleus and
+  pcdots.com manual methods are computer webmail ("downloaded to your
+  computer... usually in the download folder"). No source — AOL's own or
+  third-party — names the on-phone folder an AOL app attachment download
+  lands in. This is the in-app-cache-only / third-party-downloader
+  failure shape: Signal WL-237 / Synology WL-267 / Skydio WL-311 — and
+  the task's gate is disjunctive: no named folder, KILL.
+  Search phrasings, scored live: phrasing 1, "save AOL Mail photos to USB
+  flash drive from Android phone no computer" (supervisor, this run):
+  generic OTG guides only (howtogeek, thedroidguy, tomsguide, YouTube) +
+  asapguide generic email-to-USB (computer + generic smartphone, never
+  names AOL Mail). Phrasing 2, "transfer AOL Mail attachment photos to USB
+  drive Android" (supervisor, this run): asapguide generic again, Advik
+  AOL Backup Tool (Windows PC software, not Android),
+  thedroidguy/eyefi/YouTube generic. Phrasing 3, "AOL Mail app Android
+  download attachment photos save to phone" + "AOL Mail download
+  attachments help.aol.com Android where saved Downloads folder" (lead,
+  this run, first-hand): Techetips cache analysis, mobilestalk/itechfaqs
+  PDF-fix guides (browser/computer Downloads), Nucleus/pcdots.com computer
+  webmail methods, the Advik Windows tool, and AOL's own uservoice staff
+  reply (browser route, location varies) — still no folder named, still
+  no AOL-Mail-specific guide to USB from Android joins the query on any
+  phrasing.
+  No honest centre: the AOL-specific leg (AOL app attachment download)
+  has no AOL-named landing folder, so stating one would invent it; the
+  remaining flow is our own live transfer-photos-to-usb-automatically.html
+  with "AOL Mail" substituted — a duplicate, not a new gap. Own site:
+  candidate slug aol-mail-photos-to-usb.html 404 live (curl, this run);
+  0 "aol" hits in live feed.xml (228 items) and sitemap.xml (232 urls),
+  blog index and llms.txt (curl, this run).
+  Claim check in order: 0 "aol" hits in WORKLOG.md (17,949 lines,
+  re-verified this run at base 655b4af3); 0 "aol" hits in searches.md
+  (29,915 lines, including the "Not a gap" section lines 5871–21787,
+  read this run); live slug 404. NOT a re-dispatch: Gmail/Outlook/Yahoo/
+  Proton Mail are LIVE articles; Signal KILLED (WL-237, no native save);
+  Samsung Cloud KILLED (Query 236, no download flow); Samsung Galaxy
+  LIVE (WL-40, Query 10); Discord KILLED (Nov 25, download-then-copy
+  class). Do not re-dispatch. Un-kill only if AOL documents a named
+  destination folder for the AOL app attachment download on Android, and
+  no current guide joins the query. Query 265 stays unassigned.
+
 ## Winners and what changed
 
 Winners: "photos to usb", "photo backup to usb" (tied top),
