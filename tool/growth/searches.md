@@ -21711,6 +21711,79 @@ demand is read off competitor install velocity instead (see
   until now. Do not re-dispatch. Un-kill only if Skydio documents a named
   destination folder for the Skydio app "Save to Phone" download on Android,
   and no current guide joins the query. Query 260 stays unassigned.
+- "save TerraMaster NAS photos to USB from Android" /
+  "transfer TerraMaster photos to USB flash drive Android app download folder" (briefed as
+  Query 264, Nov 29, 2026): NOT a gap — KILLED Nov 29, 2026 (WL-315).
+  Gate FAIL: TerraMaster's own sources document the download step — TNAS Mobile
+  "upload or download files" — but name no destination folder for the download
+  on the phone.
+  Gate evidence (verified live this run, Nov 29, 2026): TerraMaster's own blog
+  "TNAS Mobile frees you from the shackles of your computer"
+  (terra-master.com/en-gb/blogs/page/tnas_mobile, read first-hand this run,
+  crawled 2026-11-29 11:26 UTC), "With TNAS Mobile, you can access TNAS locally
+  and remotely on your mobile device, back up photos and videos in your mobile
+  to TNAS, browse office files or PDF documents, upload or download files,
+  browse and play multimedia resources, and you can even use TNAS Mobile to
+  initialize your TNAS." — the download step is real. But no folder is named
+  anywhere on the page. TerraMaster's own TNAS Mobile 3 blog
+  (terra-master.com/en-gb/blogs/page/tnas-mobile-3, read first-hand this run,
+  crawled 2026-11-29 11:27 UTC), "Whether uploading, downloading, or performing
+  backup recovery, every task is effortless." — again, no folder. TerraMaster's
+  own help, Photos (help.terra-master.com/docs/TOS7/application/photos, read
+  first-hand this run, crawled 2026-11-29 11:26 UTC): "Photos provides
+  comprehensive photo library management functions, allowing you to search,
+  upload, download, delete, share, and favorite photos" and "You can also use
+  TNAS Mobile to back up photos from your mobile phone to your personal
+  "/home/Photos" folder." — the only folders TerraMaster names are on the NAS:
+  /home/Photos (Personal Space), /Volume1/Photos (Public Space),
+  /home/Photos/YYYYMMDD for uploads. The TNAS Mobile Play listing
+  (com.terramaster.plus) says the app supports "instant file uploads,
+  downloads, automated backups" — no folder. The closest third-party wording,
+  Android Police's F4-423 review, says only "files have to be saved to phone
+  storage before manually uploading through the TNAS mobile app" — "phone
+  storage", no folder named. No source — TerraMaster's own or third-party —
+  names the on-phone folder a TNAS Mobile download lands in, and no
+  storage-path picker is documented anywhere in TerraMaster's own sources.
+  Asustor passed this same gate (WL-314) with a named default download folder
+  plus a Download to control; TerraMaster has the download verb but no folder —
+  this is the Synology WL-267 / Canon WL-298 / Fujifilm WL-301 / Panasonic
+  WL-302 / OM System WL-303 / Pentax WL-304 / Leica WL-306 / Hasselblad WL-307 /
+  Autel WL-309 / Parrot WL-310 / Skydio WL-311 failure shape, and the task's
+  gate is disjunctive: no named folder, KILL.
+  Search phrasings, scored live: phrasing 1, "save TerraMaster NAS photos to
+  USB from Android phone no computer" (supervisor, this run): TerraMaster's
+  own TNAS Mobile blog, the Photos help page, the forum's private-cloud guide
+  (backup direction only, /home/[username]/Photos), the Play listing, our own
+  generic transfer article, generic OTG guides. No TerraMaster-specific guide.
+  Phrasing 2, "transfer TerraMaster photos to USB flash drive Android download
+  folder" (supervisor, this run): TNAS Mobile 3 pages, the U8-522-9400
+  write-up (web File Explorer download — "If you want to download files, just
+  simply click "Download" to finish" — a computer/web route, no phone folder),
+  generic USB guides. No TerraMaster-specific guide joins the query on either
+  phrasing. Phrasing 3, "TNAS Mobile download photos Download folder saved to
+  phone local storage" (lead, this run, first-hand): the same TerraMaster blog,
+  help and Play results, plus the forum guide and reviews — still no folder
+  named, still no joined guide.
+  No honest centre: the TerraMaster-specific leg (TNAS Mobile download) has no
+  TerraMaster-named landing folder, so stating one would invent it; the
+  remaining flow is our own live transfer-photos-to-usb-automatically.html
+  with "TerraMaster" substituted — a duplicate, not a new gap. Own site:
+  candidate slug terramaster-photos-to-usb.html 404 live (curl, this run);
+  0 "terramaster" hits in live feed.xml (228 items) and sitemap.xml (232 urls)
+  (curl, this run).
+  Claim check in order: 0 dedicated "terramaster" rows in WORKLOG.md — the
+  only 2 hits are the WL-314 row's own queue text ("TerraMaster is queued next
+  after this row — not dispatched in this run"); 0 "terramaster" hits in the
+  searches.md "Not a gap" section (lines 5871–21715, read this run) — the
+  single searches.md hit is the WL-314 Query 263 entry's queue text, not a
+  kill; live slug 404. NOT a re-dispatch: Synology is KILLED (WL-267, Query
+  214 — no download step, no folder — never re-dispatch); QNAP is a LIVE
+  article (WL-289, slug qnap-photos-to-usb.html); Asustor is a LIVE article
+  (WL-314, Query 263, slug asustor-photos-to-usb.html) — TerraMaster is the
+  third NAS in the series, and it fails the gate Asustor passed. Do not
+  re-dispatch. Un-kill only if TerraMaster documents a named destination folder
+  for the TNAS Mobile download on Android, and no current guide joins the
+  query. Query 264 stays unassigned.
 
 ## Winners and what changed
 
