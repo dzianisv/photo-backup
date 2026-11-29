@@ -21265,6 +21265,61 @@ demand is read off competitor install velocity instead (see
   named destination folder for the LUMIX Sync / LUMIX Lab import on Android, and no current
   guide joins the query. Query 251 stays unassigned.
 
+- "save OM System / Olympus photos to USB from Android" /
+  "transfer OM System / Olympus photos to USB flash drive from Android phone" (briefed as
+  Query 252, Nov 28, 2026): NOT a gap — KILLED Nov 28, 2026 (WL-303).
+  Gate FAIL: OM System's own sources document the import/transfer step — wireless
+  (OI.Share / OM Image Share) — but name no destination folder for the import on the phone.
+  Gate evidence (verified live this run, Nov 28, 2026): OM System's own OI.Share Q&A
+  (support.jp.omsystem.com, read first-hand this run, crawled 2026-11-29 01:29 UTC),
+  "How do I transfer images or videos from my OM SYSTEM / OLYMPUS digital camera to an
+  Android smartphone or tablet?" — "tap Import Photos in the OI.Share menu" … "tap [save]
+  at the top of the screen to start transferring the images from the camera to the
+  smartphone." No folder is named anywhere on the page (full 91-line read this run): the
+  only destination named is "You can view the transferred still images and videos in the
+  Album on your Android smartphone / tablet." — an app album, not a folder. OM System's
+  own OM-3 manual (learning.omsystem.com, read first-hand this run, crawled 2026-11-29
+  01:29 UTC), "Transferring images to a smartphone" — "Tap [Import Photos] in OM Image
+  Share on the smartphone." / "Select the pictures you want to transfer and tap the Save
+  button." — no folder. OM System's own OI.Share product page (software.omsystem.com,
+  read first-hand this run, crawled 2026-11-29 01:30 UTC), "Image Import" — "With
+  OI.Share, you can view photos stored on the camera and import them to your smartphone."
+  — no folder. The only folder names OM System documents anywhere in the OI.Share Q&A
+  ("100OMSYS", "100OLYMP") are folders on the camera's SD card, not on the phone (Q&A
+  index, read first-hand this run, crawled 2026-11-29 01:31 UTC). Sony passed this same
+  gate (WL-300) because Sony named the destinations ("Creators' App" or "CA_IMAGES", and
+  the "Imaging Edge Mobile" folder); OM System names none — this is the Canon WL-298 /
+  Fujifilm WL-301 / Panasonic WL-302 failure shape, and the task's gate is disjunctive:
+  no named folder, KILL.
+  Search phrasings, scored live: phrasing 1, "save OM System Olympus photos to USB from
+  Android" (lead, this run, first-hand): cloudtether.app, "Best OM Image Share Alternative
+  (2026)" (14 days ago) — OI.Share puts pictures on the phone, CloudTether delivers to
+  cloud/galleries/FTP over USB, OM System untested by them; OUR OWN
+  transfer-photos-to-usb-automatically.html — SnapDisk one-tap background copy, 5 GB free
+  cap, Pro $9.99 once; OM System's own OM-1 manual PDF (storage.googleapis.com); OM
+  System's own learning manual, "Transferring images to a smartphone" — Import Photos,
+  Save button, no folder, no phone-to-USB-drive flow; youtube.com OTG file-manager guide
+  (generic). No OM-System-specific USB guide. Phrasing 2, "transfer OM System Olympus
+  photos to USB flash drive from Android phone" (lead, this run, first-hand): youtube.com
+  OTG guides (generic); OUR OWN transfer-photos-to-usb-automatically.html leads the
+  SnapDisk flow; groovypost.com, "How to Transfer Photos from Android to a USB Drive"
+  (generic file-manager / PC drag-and-drop); askfilo.com generic OTG guide (DCIM/Camera,
+  generic). No OM-System-specific guide on either phrasing.
+  No honest centre: the OM-System-specific leg (OI.Share import) has no OM-System-named
+  landing folder, so stating one would invent it; the remaining flow is our own live
+  transfer-photos-to-usb-automatically.html with "OM System" substituted — a duplicate,
+  not a new gap. Own site: candidate slugs om-system-photos-to-usb.html,
+  olympus-photos-to-usb.html, save-om-system-photos-to-usb.html, and
+  transfer-om-system-photos-to-usb.html all 404 live (curl, this run); 0 "om-system" /
+  "olympus" hits in feed.xml (223 items), sitemap.xml (227 urls), llms.txt, and
+  llms-full.txt at base 79ddc658.
+  Claim check in order: 0 "om-system" / "olympus" mentions in WORKLOG.md (17,893 lines,
+  read this run at base 79ddc658); 0 "om-system" / "olympus" mentions in searches.md
+  (28,755 lines, including the "Not a gap" section from line 5871, read this run) — the
+  topic as its own query was never scored until now. Do not re-dispatch. Un-kill only if
+  OM System documents a named destination folder for the OI.Share import on Android, and
+  no current guide joins the query. Query 252 stays unassigned.
+
 ## Winners and what changed
 
 Winners: "photos to usb", "photo backup to usb" (tied top),
