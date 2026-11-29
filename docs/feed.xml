@@ -1616,5 +1616,12 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <description>A WD My Cloud photo isn't on your phone until you save it. In the My Cloud OS 5 app, tap Save to Camera Roll — it lands in the Photo Gallery.</description>
     </item>
+    <item>
+      <title>Save Chrome photos to USB from Android — SnapDisk</title>
+      <link>https://dzianisv.github.io/photo-backup/chrome-photos-to-usb.html</link>
+      <guid>https://dzianisv.github.io/photo-backup/chrome-photos-to-usb.html</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A photo in Chrome isn't on your phone until you download it. Long-press it, tap Download image — it lands in Downloads. Then back it up to USB.</description>
+    </item>
 </channel>
 </rss>

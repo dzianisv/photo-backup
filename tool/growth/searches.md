@@ -30408,3 +30408,140 @@ unchanged (already "Back up photos & videos to a USB disk").
 - Counts now (once merged): 230 articles, 229 scored queries; recent kills:
   TerraMaster Query 264, AOL Query 265, Zoho Query 266 (all merged Nov 29).
 - Queued next: UGREEN NAS (never scored, 0 mentions in WORKLOG/searches.md).
+### 270. "Save Chrome photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 270 (WL-321).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a Chrome photo on Android, long-pressed and downloaded into the Downloads
+  folder, onto a USB drive plugged into the phone, no computer — with the
+  download step stated (Google's own Chrome Help: touch and hold, then tap
+  Download link or Download image), the destination named honestly (the
+  Downloads folder in the Files app — Google names no filesystem path for it,
+  stated as such, never invented), the one-at-a-time limit stated (Chrome on
+  Android has no download-all for the images on a page), the WebP trap
+  stated (Chrome saves the file as served, possibly WebP, possibly resized),
+  the thumbnail trap stated (a thumbnail saves the small preview — open the
+  full-size image first), the share-sheet trap stated (Share hands the image
+  to another app, it writes no file to Downloads), the desktop-settings trap
+  stated (the per-download location prompt is documented by Google for
+  desktop Chrome only — the Android tab has no such section), the Google-app
+  trap stated (the Google app is not Chrome, and its saves land where Google
+  never names), and the ZIP trap stated (a download that arrives as a ZIP
+  needs unzipping first — SnapDisk copies photos, not ZIPs).
+- Gate: PASS, from Google's own Chrome Help and Android Help, all read
+  first-hand this run (Nov 29, 2026). The step and the destination come from
+  Google's own help pages — not from a forum, not from a review, and not from
+  a third-party guide — and the article says so, and states the destination
+  as Google names it rather than dressing the folder up as a filesystem path.
+- Gate evidence, download step (Google's own Chrome Help, "Download a file",
+  support.google.com/chrome/answer/95759, Android tab, read first-hand this
+  run, crawled 2026-11-29 17:31 UTC): "To save a file or image on your
+  computer or device, download it. The file will be saved in your default
+  download location." The Android steps: "1. On your Android phone or tablet,
+  open the Chrome app. 2. Go to the site where you want to download a file.
+  3. Touch and hold what you want to download, then tap Download link or
+  Download image. - On some video and audio files, tap Download." The same
+  page documents the Downloads list (More, Downloads) with Pause, Cancel,
+  Share, Delete, and Rename for the file. The desktop (Computer) tab of the
+  same page carries a "Change download locations" section — "You can choose a
+  location on your computer where downloads should be saved by default or
+  pick a specific destination for each download" — and the Android tab has no
+  such section, so the per-download location prompt is documented by Google
+  for desktop only.
+- Gate evidence, destination (Google's own Android Help, "Find & delete files
+  on Android", support.google.com/android/answer/2781972 — the page Chrome's
+  own help links to as "Learn more about managing downloaded files", read
+  first-hand this run, crawled 2026-11-29 17:32 UTC): "When you connect your
+  device to a computer by USB cable, open the computer's 'Downloads' folder
+  to find the files that are on your device." Chrome's own help agrees on the
+  same page: "To find all the files that you've downloaded to your device,
+  open the Files app." CAVEAT in the article: Google names no filesystem
+  path for that folder — no /storage/emulated/0/Download — so the article
+  states the destination as the Downloads folder in the Files app, and never
+  invents a path. A second honesty point rides with it: do not go looking in
+  Chrome's app-private folder (/storage/emulated/0/Android/data/
+  com.android.chrome/files/Download) — community threads show that folder
+  holds incomplete download fragments, not finished downloads.
+- Honest centre (verified from Google's own help + code at base 206f067a this
+  run): the download is one photo at a time — Chrome on Android has no
+  download-all for the images on a page — so a page full of photos is a long
+  evening of long-pressing, and no setting turns it into a batch. The
+  per-download location prompt is documented by Google for desktop Chrome
+  only ("Change download locations", Computer tab); the Android tab has no
+  such section — and several third-party guides present the desktop setting
+  (More, Settings, Downloads, "Ask where to save each file before
+  downloading") as if it applied on Android, which per Google's own help it
+  does not. Some Chrome Android versions show an "Ask where to save files"
+  toggle in the Downloads settings screen, according to user screenshots and
+  community reports, but Google's own help does not document it for Android,
+  so the article does not promise it. The Google app is not Chrome: saving
+  from the Google app or the search widget is a different app's save, and
+  user reports from 2018–2019 say those saves land in /document/###,
+  reachable only from the Files app, or do not show up at all — a user
+  report, not Google-documented, and the article marks it as such. A
+  Chromebook is a different device with its own live article (WL-171,
+  chromebook-photos-to-usb.html) — a laptop running ChromeOS, where the
+  browser can save straight to a drive. Third-party guides agree the
+  download lands in Downloads and does not automatically appear in Gallery
+  (fixtools: "Downloaded files from Chrome land in the Downloads folder
+  rather than automatically appearing in Gallery or Google Photos"), so the
+  article gives the Files-app check and the From-picker route for the photos
+  that do not show in the gallery. The .nomedia correction: a .nomedia file
+  does NOT hide the Downloads folder — Android's media provider deliberately
+  ignores .nomedia in its standard top-level folders, and Download is one of
+  them — so the article corrects the guides that claim otherwise, rather
+  than repeating them. The default run covers a downloaded Chrome photo that
+  shows in the gallery — MediaStore read, no folder filter
+  (app/src/main/java/dev/dzianisv/snapdisk/backup/PhotoQuery.kt:23-36,
+  selection null :60, DATE_TAKEN with DATE_MODIFIED fallback :56-58) —
+  stated WL-246 form, conditional, not asserted outright. Unlike WD, Chrome
+  DOES name a folder — Downloads — so there IS a From-picker route for just
+  the downloaded photos (listTreeFiles :90-96, walkTree :97, isMediaName
+  :110, extensions incl .webp :131-134), and the article offers it. Pro
+  $9.99 once (ProPrefs.kt:40), 5 GB free per run (:43), no INTERNET (0 in
+  manifest), minSdk 24 (app/build.gradle.kts:12), applicationId
+  dev.dzianisv.snapdisk (:11). No install count for SnapDisk (none exists);
+  no VaultDrive price in the article (comparison link only). Screen-off
+  continuation under battery saver UNVERIFIED — no WakeLock code in the repo
+  (0 WAKE_LOCK matches, verified this run) — stated in TL;DR + "What to
+  avoid" (WL-182 form); no end-to-end Chrome-download backup test exists,
+  marked Untested.
+- Evidence: gap verified with four phrasings — phrasing 1, "Chrome Android
+  download image long press Download image support Google" (lead, this run,
+  first-hand): Google's own Chrome Help "Download a file" (the answer), the
+  HowToGeek guide ("To download an image, simply long-press on the image
+  until the menu pops up. From the menu, tap 'Download Image.'"), and social
+  posts — no Chrome-photos-to-USB guide; phrasing 2, site:support.google.com
+  chrome Android download files Downloads folder (lead, this run,
+  first-hand): the same help page (Android tab) and Chrome community threads
+  (download location, temporary files in the app-private folder, save to
+  Gallery) — the download step lives in Google's own help articles, not in
+  any guide; phrasing 3, "save photos from Chrome to USB drive Android"
+  (lead, this run, first-hand): Google Photos guides (the wrong app —
+  photos.google.com / the Google Photos app, not Chrome), desktop-Chrome
+  "Ask where to save each file" guides (the wrong platform — More, Settings,
+  Downloads on a computer), and generic phone-to-USB guides that assume the
+  photos are already on the phone — no Chrome-browser-on-Android-to-USB
+  guide; phrasing 4, "Chrome Android downloaded images go to Downloads
+  folder not gallery" (lead, this run, first-hand): third-party guides
+  agreeing the download lands in Downloads and does not automatically appear
+  in Gallery (fixtools, techwiser, androidexperto, eathealthy365) — no
+  joined guide. No Chrome-photos-to-USB guide exists on any phrasing. Own
+  site: 0 "Chrome" rows in WORKLOG.md (whole file, 17,972 lines, read this
+  run at base 206f067a — the 8 "chrome" hits are incidental mentions inside
+  other rows, e.g. the Reddit row's Chrome extensions and the JXL row's
+  Chrome 155 decode); 0 "chrome-photos-to-usb" slugs in feed.xml (230
+  items), sitemap.xml (234 urls), blog index, llms.txt, llms-full.txt,
+  searches.md, WORKLOG.md before writing; live URL 404
+  (chrome-photos-to-usb.html, verified this run via browser.open, HTTP 404);
+  no docs/chrome-photos-to-usb.html. Never scored, never killed. Chrome is
+  the first browser in the series (Firefox queued next). NOT a re-dispatch:
+  Chromebook LIVE (WL-171, slug chromebook-photos-to-usb.html — a ChromeOS
+  device, not the Chrome browser on Android); screenshots LIVE; SD card LIVE
+  (WL-169); X/Twitter LIVE (WL-256, slug x-twitter-photos-to-usb.html); the
+  Synology kill (WL-267, Query 214 — no download step, no folder) is the
+  shape this row differs from: Google documents the step and names the
+  Downloads folder. Query 270 stays assigned to this row.
+- Counts now (once merged): 231 articles, 230 scored queries; recent kills:
+  UGREEN NAS Query 269 (WL-320, merged Nov 29).
+- Queued next: Firefox (never scored, 0 WORKLOG rows, 0 slug, only
+  passing-text "Firefox" hits in the Fire-tablet kill entry).
