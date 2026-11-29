@@ -21210,6 +21210,61 @@ demand is read off competitor install velocity instead (see
   Camera Importer download on Android, and no current guide joins the
   query. Query 250 stays unassigned.
 
+- "save Panasonic LUMIX photos to USB from Android" /
+  "transfer Panasonic LUMIX photos to USB flash drive from Android phone" (briefed as
+  Query 251, Nov 28, 2026): NOT a gap — KILLED Nov 28, 2026 (WL-302).
+  Gate FAIL: Panasonic's own sources document the import/transfer step — wireless
+  (LUMIX Sync / LUMIX Lab) — but name no destination folder for the import on the phone.
+  Gate evidence (verified live this run, Nov 28, 2026): Panasonic's own LUMIX Sync
+  support page (av.jpn.support.panasonic.com, DC-GH5M2, read first-hand this run,
+  crawled 2026-11-29 00:33 UTC), "Import Images" — "You can transfer images to the
+  smartphone by selecting images saved in the camera or every time an image is recorded
+  to the camera." — and "Use the smartphone to save the images saved to the card in the
+  camera to the smartphone." No folder is named anywhere on the page: browser.find for
+  "folder" and "DCIM" returns 0 hits; the only destination named is "the smartphone",
+  and "Images saved to the smartphone can be viewed using 'Gallery' or 'Photos' app in
+  the smartphone." — an app, not a folder. The same wording holds across models
+  (DC-BGH1, DC-GH6, DC-S9, DC-S1R/DC-S1, crawled 8–15 days ago). Panasonic's own
+  LUMIX Lab support page (av.jpn.support.panasonic.com, read first-hand this run,
+  crawled 2026-11-29 00:33 UTC), "Importing images from a camera" — "Transfer images
+  from a card in the camera to the LUMIX Lab gallery." — an app gallery, not a folder;
+  browser.find for "folder" returns 0 hits. Panasonic's older Image App help
+  (av.jpn.support.panasonic.com, crawled 26 days ago) is the same shape — "The digital
+  camera's still pictures and videos can be saved to the smartphone." / "Save in
+  smartphone." — no folder. Sony passed this same gate (WL-300) because Sony named the
+  destinations ("Creators' App" or "CA_IMAGES", and the "Imaging Edge Mobile" folder);
+  Panasonic names none — this is the Canon WL-298 / Fujifilm WL-301 failure shape, and
+  the task's gate is disjunctive: no named folder, KILL.
+  Search phrasings, scored live: phrasing 1, "save Panasonic LUMIX photos to USB from
+  Android" (lead, this run, first-hand): OUR OWN transfer-photos-to-usb-automatically.html
+  leads — SnapDisk one-tap background copy, 5 GB free cap, Pro $9.99 once; cloudtether.app,
+  "Best Panasonic LUMIX Sync Alternative (2026)" (14 days ago) — LUMIX Sync/Lab puts
+  pictures on the phone, CloudTether delivers to cloud/galleries/FTP over USB, Lumix
+  untested by them; youtube.com OTG file-manager guide; Photos to USB: OTG Backup
+  (Play); Panasonic's own Image App help — "Save in smartphone", no folder, no
+  phone-to-USB-drive flow. No LUMIX-specific guide. Phrasing 2, "transfer Panasonic
+  LUMIX photos to USB flash drive from Android phone" (lead, this run, first-hand): OUR
+  OWN transfer-photos-to-usb-automatically.html leads; howtogeek.com USB-flash-drive-with-
+  Android guide (generic file-manager Move); youtube.com OTG guides (generic);
+  thedroidguy.com, "How To Backup Phone Photos To External Storage (2026)" (updated 2
+  days ago) — Files-app OTG copy, DCIM/Camera, generic; Photos to USB: OTG Backup (Play)
+  — generic one-tap gallery copy. No LUMIX-specific guide on either phrasing.
+  No honest centre: the LUMIX-specific leg (LUMIX Sync / LUMIX Lab import) has no
+  Panasonic-named landing folder, so stating one would invent it; the remaining flow is
+  our own live transfer-photos-to-usb-automatically.html with "LUMIX" substituted — a
+  duplicate, not a new gap. Own site: candidate slugs panasonic-lumix-photos-to-usb.html,
+  panasonic-photos-to-usb.html, lumix-photos-to-usb.html, and
+  save-panasonic-lumix-photos-to-usb.html all 404 live (curl, this run); 0 "lumix" hits in
+  feed.xml (223 items), sitemap.xml (227 urls), llms.txt, and llms-full.txt at base 5583914c.
+  Claim check in order: 0 "lumix" mentions in WORKLOG.md (17,893 lines, read this run at
+  base 5583914c); 0 "lumix" mentions in searches.md (28,700 lines, including the "Not a gap"
+  section from line 5871, read this run) — the topic as its own query was never scored until
+  now; the only Panasonic camera-adjacent row is WL-92 Panasonic Toughbook (Query 60), a
+  rugged phone/tablet, a different device — read and distinguished, same as the Sony Xperia
+  phone vs Sony camera precedent. Do not re-dispatch. Un-kill only if Panasonic documents a
+  named destination folder for the LUMIX Sync / LUMIX Lab import on Android, and no current
+  guide joins the query. Query 251 stays unassigned.
+
 ## Winners and what changed
 
 Winners: "photos to usb", "photo backup to usb" (tied top),
