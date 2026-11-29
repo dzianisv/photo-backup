@@ -30196,3 +30196,134 @@ unchanged (already "Back up photos & videos to a USB disk").
   inline-image trap, the Drive-share trap, the 25 MB limit, the no-IMAP
   rule, and the version split stated, and the code-not-help-page caveat
   stated rather than hidden.
+### 268. "Save WD My Cloud photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 268 (WL-319).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a WD My Cloud photo, saved from the My Cloud OS 5 mobile app on an Android
+  phone into the Photo Gallery, onto a USB drive plugged into the phone, no
+  computer — with the save step stated (WD's own support: the per-photo Save
+  to Camera Roll control, documented four ways over), the destination named
+  honestly (the Photo Gallery on Android — WD names no filesystem path for it,
+  stated as such, never invented), the one-at-a-time limit stated (multi-file
+  download to the mobile device is not supported), the rename stated (every
+  download gets a randomly generated file name), the unsupported-type trap
+  stated (documents and audio have no Save To option), the share-link trap
+  stated (Share sends a view-only link, not the photo), the My Cloud Home
+  trap stated (a different product with a different app, not OS 5), and the
+  NAS-side USB route stated as the different job it is (a drive plugged into
+  the NAS, not the phone).
+- Gate: PASS, from WD's own support pages, all read first-hand this run
+  (Nov 29, 2026). The step and the destination come from Western Digital's
+  own knowledge base — not from a forum, not from a review, and not from a
+  third-party guide — and the article says so, and states the destination as
+  WD names it rather than dressing the gallery up as a folder path.
+- Gate evidence, download step (WD's own support, Answer ID 29992, "How to
+  Download Files Using the Mobile App on My Cloud OS 5", support-en.wd.com,
+  read first-hand this run, crawled 2026-11-29 15:35 UTC): the per-photo
+  Save to Camera Roll control is documented four ways over — Photo View
+  (open the app, tap the photo icon, select a photo, tap Save to Camera
+  Roll); Select and Organize (tap SELECT AND ORGANIZE, select a photo, tap
+  Save to Camera Roll); Folder View 3-dot menu (tap the folder icon, go to
+  the content, tap the three dots, tap Save to Camera Roll); Folder View
+  press-and-hold (press and hold a file name, tap More, tap Save to Camera
+  Roll). The app shows a "Saving to Camera Roll" notification while it
+  writes and a "Saved to Camera Roll" notification when it lands. WD's own
+  manage-files page (Answer ID 29969, read first-hand this run, crawled
+  2026-11-29 15:39 UTC) documents the same control again — tap the dots
+  next to the image or the video, tap Save to Camera Roll — and states the
+  limits in the same breath: "Download folders are not supported" and
+  "Downloads of multiple files are not supported on the mobile app."
+- Gate evidence, destination (WD's own support, Answer ID 29992): "Saving to
+  a location other than the Camera Roll on iOS and Photo Gallery on the
+  Android is not supported" — so on Android the saved photo goes to the Photo
+  Gallery, and no other location is supported. CAVEAT in the article: WD
+  names no filesystem path for that destination — no folder like Downloads
+  or DCIM — so the article states the destination as WD names it, the Photo
+  Gallery (the phone's gallery, the media library the gallery app and
+  SnapDisk both read), and never invents a path. A second WD fact rides
+  with it: "Content downloaded to mobile devices will be renamed to a
+  randomly generated file name" — so the saved photo will not carry the name
+  it had on the NAS, and the article tells the reader to check the drive
+  copy by count and by date, not by file name.
+- Honest centre (verified from WD's own support + code at base 20e8c140 this
+  run): the save is one photo at a time — "Multi-file download to the mobile
+  device is not supported" (Answer ID 29992) — so a NAS full of photos is a
+  long evening of tapping, and no setting turns it into a batch. The web app
+  allows up to 100 files per download — "There is a 100 file download limit
+  for My Cloud OS 5 and My Cloud Home Web App" (Answer ID 29969) — but that
+  is the web app, and its download-folder sentence names Windows and macOS
+  only ("The file will download to the Download folder on your Windows or
+  macOS"), so it is not a phone job and the article marks the web route a
+  fallback with an unnamed phone landing spot, decided by the gallery check.
+  The NAS-side USB route is WD's own index entry — "Answer ID 29504: Steps
+  to Setup USB Backups on My Cloud OS 5" — a drive plugged into the NAS,
+  named as the alternative, not the phone job, with no steps (not read
+  first-hand beyond the title). The share trap is WD's own share page
+  (Answer ID 30001, read first-hand this run): a view-only link lets others
+  "view and download content without making changes" — a link is not a file.
+  The auto-backup trap is WD's own Play listing (My Cloud OS 5, com.wdc.gza,
+  updated Jul 2, 2026): "Set up automatic backups to save content from your
+  multiple devices on your private My Cloud NAS" — the backup direction,
+  phone photos up to the NAS, not the restore direction. The Home trap is
+  WD's own community: "The My Cloud Home line is not the same as the My
+  Cloud line. The My Cloud Home has a different operating system, different
+  features and different options. The My Cloud Home does not use OS5." The
+  "Open in" workaround is a user report from WD's own community, not a
+  WD-documented step, and the article marks it as such. The default run
+  covers a saved WD My Cloud photo that shows in the gallery — MediaStore
+  read, no folder filter (app/src/main/java/dev/dzianisv/snapdisk/backup/PhotoQuery.kt:23-36,
+  selection null :60, DATE_TAKEN with DATE_MODIFIED fallback :56-58) —
+  stated WL-246 form, conditional, not asserted outright. There is NO
+  From-picker route for just the saved photos, because WD names no
+  filesystem folder the save lands in — the destination is the Photo Gallery,
+  not a folder — so the picker has no folder to point at, and the article
+  says so rather than claiming a test that never ran. Pro $9.99 once
+  (ProPrefs.kt:40), 5 GB free per run (:43), no INTERNET (0 in manifest),
+  minSdk 24 (app/build.gradle.kts:12), applicationId dev.dzianisv.snapdisk
+  (:11). No install count for SnapDisk (none exists); no VaultDrive price in
+  the article (comparison link only). Screen-off continuation under battery
+  saver UNVERIFIED — no WakeLock code in the repo (0 WAKE_LOCK matches,
+  verified this run) — stated in TL;DR + "What to avoid" (WL-182 form); no
+  end-to-end WD My Cloud backup test exists, marked Untested.
+- Evidence: gap verified with four phrasings — phrasing 1, "save WD My Cloud
+  photos to USB from Android" (lead, this run, first-hand): the My Cloud Home
+  user manual (the wrong box), an Android Central forum thread about copying
+  a My Cloud photo to a USB stick attached to a tablet (file-manager plugins
+  that never see the NAS), a WD community thread about copying from the NAS
+  to a USB disk attached to the NAS (every route needs a PC, SSH, or the
+  NAS's own USB Backups app), and a Woot product listing — no
+  WD-My-Cloud-photos-to-USB guide; phrasing 2, "download photos from My Cloud
+  app Android folder" (lead, this run, first-hand): a third-party guide
+  (darwinsdata — mobile app Download menu, "saved to your device's local
+  storage," no folder named), our own Huawei Cloud article, a Samsung Cloud
+  guide, and WD community threads — no guide, and the closest WD result is
+  a community post saying the OS 5 app "generally has the ability to
+  download a file to the local mobile device" with no folder named; phrasing
+  3, "My Cloud OS 5 app download photo to Android device Downloads folder WD
+  support" (lead, this run, first-hand): WD community threads, the Play
+  listing (back up, access, share — no download step, no folder), and the
+  OS 5 firmware release notes — the download step lives in WD's own support
+  articles, not in any guide; phrasing 4, site:support.wd.com My Cloud OS 5
+  mobile app download (lead, this run, first-hand): WD's own OS 5 guide
+  index, which lists the download article (Answer ID 29992) and the
+  manage-files article (Answer ID 29969) — both read first-hand this run —
+  and no joined guide. No WD-My-Cloud-photos-to-USB guide exists on any
+  phrasing. Own site: 0 "WD My Cloud" / "Western Digital" rows in WORKLOG.md
+  (whole file, 17,960 lines, read this run at base 20e8c140 — no row); 0
+  "Western Digital" / "WD My Cloud" matches in searches.md (whole file,
+  30,198 lines, read this run at base 20e8c140) — including the "Not a gap"
+  section (lines 5871–21715), read, no kill; the only "My Cloud" hits in
+  that section are inside the vivo Cloud kill entry (WL-273, line 6301, "My
+  Cloud Drive" — vivo's own cloud drive, a DIFFERENT product, not WD); no
+  docs/wd-my-cloud-photos-to-usb.html; 0 "wd-my-cloud-photos-to-usb" slugs in
+  feed.xml (229 items), sitemap.xml (233 urls), blog index, llms.txt,
+  llms-full.txt, searches.md, WORKLOG.md before writing; live URL 404
+  (wd-my-cloud-photos-to-usb.html, verified this run via browser.open, HTTP
+  404). Never scored, never killed. WD My Cloud is the third NAS in the
+  series (QNAP live, Asustor live). NOT a re-dispatch: Synology KILLED
+  (WL-267, Query 214 — no download step, no folder); TerraMaster KILLED
+  (WL-315, Query 264); vivo Cloud KILLED (WL-273 — no download control, no
+  folder). Query 268 stays assigned to this row.
+- Counts now (once merged): 230 articles, 229 scored queries; recent kills:
+  TerraMaster Query 264, AOL Query 265, Zoho Query 266 (all merged Nov 29).
+- Queued next: UGREEN NAS (never scored, 0 mentions in WORKLOG/searches.md).
