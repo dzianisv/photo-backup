@@ -29140,3 +29140,146 @@ unchanged (already "Back up photos & videos to a USB disk").
   gallery landing — a real file, not a cache — with the one-at-a-time limit,
   the inline save, the link case, the 25 MB limit, and the browser-ZIP bulk
   route stated rather than hidden.
+### 257. "Save Insta360 photos to USB from Android, no computer" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 257 (WL-308).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  an Insta360 photo already shot on the camera, downloaded or exported on the
+  Android phone itself with the Insta360 app (tap Export to save it to the
+  phone's system album, or tap Download to save it to the Insta360 app's local
+  album), saved to the phone in the system album, onto a USB drive plugged into
+  the phone, no computer — with the two buttons told apart (Export is the
+  system album, Download is the app's local album, and a download only reaches
+  the gallery for media with in-camera stabilization), the raw folder named
+  honestly (Android, data, com.arashivision.insta360akiko, files, Insta360OneR,
+  galleryOriginal — with the middle folder varying by camera model), the raw
+  360 formats stated (.insp photos, .insv videos with a .lrv proxy, wide-angle
+  .mp4), the picker extension gap stated (.insp, .insv, and .lrv are not in
+  SnapDisk's picker list, so the raw files need Export first or a manual copy),
+  the batch-export exclusions stated (360 videos, Flow Series media, 6K
+  Widescreen (Cinematic mode) media, and 8K media export one at a time, and a
+  360 video exports at 1080p or 4K only), the uninstall warning stated
+  (uninstalling the app deletes the files saved only in its local album), and
+  the camera-cannot-plug-into-a-drive fact stated (Insta360's own manual says
+  the camera does not support direct connection to external hard drives). Our
+  own generic transfer-photos-to-usb-automatically article ranks top on the
+  first phrasing and never opens the Insta360 app; the generic phone-to-USB
+  guides never name the Insta360 export legs; no Insta360 listing ranks on any
+  phrasing.
+  The gap stands ONLY on that narrow angle: the Insta360 photo, exported from
+  the app into the phone's system album, onto a USB drive, no computer, with
+  the two buttons told apart, the folder named honestly, the raw formats and
+  the picker gap stated plainly, and the batch exclusions, the uninstall
+  warning, and the no-direct-drive fact stated rather than hidden.
+- Gate evidence (verified live this run, Nov 28, 2026, all first-hand reads of
+  Insta360's own online manual, onlinemanual.insta360.com): the download step
+  is documented on the Ace series transfer page (read first-hand this run,
+  crawled 2026-11-29 04:31 UTC) — "Tap the Export icon to save the files to
+  your phone's system album." — "Tap the Download icon to save the files to
+  the Insta360 app's local album." — and on the Insta360 app export guide
+  (read first-hand this run, crawled 2026-11-29 04:31 UTC) — "You can download
+  photos and videos from the camera to the Insta360 app for offline viewing
+  and editing. Exporting photos and videos saves them from the Insta360 app
+  to your phone's local album for long-term storage and sharing." — "Open the
+  Insta360 app > tap "Album" at the bottom to enter the "Album" page > tap and
+  hold the video or photo you want to download to the Insta360 app > tap
+  "Download (App)"." — "Open the Insta360 app > tap "Album" at the bottom to
+  enter the "Album" page > tap and hold the media you want to export > tap
+  "Export to Phone" > select "Save settings" > change the settings as needed,
+  and tap "Export to Phone"." The on-phone folder is named on the same pages:
+  the app export guide (read first-hand this run, crawled 2026-11-29 04:31
+  UTC) — "You can locate the Insta360 app's raw media folder by opening your
+  phone's File Manager / Files > selecting Internal Storage or Phone Storage
+  (do not select SD Card) > finding and entering the Android folder > tapping
+  "data" > "com.arashivision.insta360akiko" > "files" > "Insta360OneR" >
+  "galleryOriginal"." — "Only videos (shot in the Video Mode) with the
+  in-camera stabilization applied for wide-angle cameras will be
+  simultaneously saved to the Insta360 Download folder in your phone's
+  album." — "Check the "All Items / Recents / All Photos" folder or look for
+  downloaded media files in the "Insta360Download" folder." The X series
+  file-transfer page (read first-hand this run, crawled 2026-11-29 04:34 UTC)
+  names the same folder with the camera model in place of the folder name —
+  "Follow the path "Android" > "data" > "com.arashivision.insta360akiko" >
+  "files" > "Insta360+Camera Model" > "galleryOriginal" to find the "Insta360
+  App" album folder." — and warns — "Uninstalling the Insta360 app or logging
+  in on a different phone will cause files previously saved in the Insta360
+  app's Album page to disappear. It is recommended to export important media
+  to your phone's system album or back it up to a cloud drive." The raw
+  formats are named on Insta360's own Studio help (read first-hand this run,
+  crawled 2026-11-29 04:36 UTC) — "360 videos: .insv for the master file, and
+  .lrv for the proxy file" — "Wide-angle videos: .mp4" — "360/wide-angle
+  photos: .insp" — and on the X6 manual (read first-hand this run, crawled
+  2026-11-29 04:42 UTC) — "You can then copy the raw footage in .insv (360
+  video) or .insp (360 photo) format directly to your local computer drive."
+  The no-direct-drive fact is Insta360's own Ace series FAQ (read first-hand
+  this run, crawled 2026-11-29 04:31 UTC) — "Can the camera connect directly
+  to an external hard drive? No, the camera does not support direct
+  connection to external hard drives." The cable-to-phone route is Insta360's
+  own Luna Ultra manual (read first-hand this run, crawled 2026-11-29 04:38
+  UTC) — "Connect the camera to your phone using a USB-C cable." — "A
+  connection mode menu will pop up on the camera screen; select File
+  Transfer." — "Locate the camera storage in your phone's file manager, then
+  copy the desired files to your phone." The access restriction is Insta360's
+  own FAQ (read first-hand this run, crawled 2026-11-29 04:31 UTC) — "If you
+  still cannot access the folder using the above methods, it means your
+  phone's system strictly restricts access to that directory. We recommend
+  exporting media from the Insta360 app for use, or connecting the camera to
+  a computer to obtain the original media files." So the gate passes and the
+  row is written, not killed. It differs from the Canon kill (WL-298, Query
+  247) in the one respect that matters: Canon documented the download step but
+  named no folder anywhere on its own pages, while Insta360 names the on-phone
+  folder exactly (galleryOriginal, plus the Insta360Download folder and the
+  system album) and the download step itself. It differs from the Sony pass
+  (WL-300, Query 249) in one honest respect: Sony names folder names only with
+  no absolute path, while Insta360 names an absolute Android path — but the
+  middle folder varies by camera model, and the raw folder may be
+  access-restricted on some phones, so the article states both the path and
+  the restriction rather than presenting one model's folder as universal.
+- Search phrasings, scored live: phrasing 1, "save Insta360 photos to USB
+  from Android phone no computer" (lead, this run, first-hand):
+  pocketcamdaily.com Luna Ultra transfer guide (to a computer or a phone,
+  stops at the phone — no USB-drive leg from the phone) plus our own generic
+  transfer-photos-to-usb-automatically article — no Insta360-specific guide;
+  Quick Reader accessory pages (a storage accessory, not a backup guide); a
+  YouTube video "Transfer files from the Insta360 X6 to a USB Drive using your
+  phone" (DVN4kYXXp4c) that copies files to a USB drive by hand in the
+  phone's MyFiles app — the closest existing result, and still a manual copy,
+  not a joined guide. Phrasing 2, "transfer Insta360 camera photos to USB
+  flash drive Android" (lead, this run, first-hand): the same Luna Ultra
+  guide, Insta360's own Ace series transfer page (documents the Export and
+  Download buttons, stops at the phone), a card-reader product page, the same
+  X6 YouTube video, and the GO 3S user manual (camera-to-phone and
+  camera-to-computer, never names a USB drive plugged into the phone) — no
+  Insta360-photos-to-USB guide. Phrasing 3, "Insta360 app download export
+  photos phone album Android galleryOriginal" (lead, this run, first-hand):
+  Insta360's own app export guide, X series file-transfer page, X4 Air
+  transfer guide, EVO and Air export FAQs, GO Ultra file-transfer page — all
+  stop at the phone; none names a USB drive, none gives the USB step. No
+  Insta360-photos-to-USB guide exists on any of the three phrasings.
+- Own site: 0 "insta360" matches in searches.md, WORKLOG.md, feed.xml,
+  sitemap.xml, blog index, llms.txt (whole files, read this run at base
+  92596907, including the "Not a gap" section — read, no kill); no
+  docs/insta360-photos-to-usb.html; 0 "insta360-photos-to-usb" slugs in all 7
+  files before writing; live URL 404 (insta360-photos-to-usb.html, verified
+  this run); never scored, never killed. Insta360 is the one major action
+  camera missing from the series (GoPro + DJI + Nikon + Sony live).
+  Query 257 stays assigned to this row.
+- There are no near matches from other articles that cover the Insta360 export
+  legs — the near matches are our own generic transfer-photos-to-usb-automatically
+  article — a different, already-live article, untouched — plus the other
+  camera articles (gopro-photos-to-usb.html, dji-photos-to-usb.html,
+  nikon-photos-to-usb.html, sony-camera-photos-to-usb.html) and the other
+  phone articles (gmail-photos-to-usb.html, whatsapp-photos-to-usb.html,
+  telegram-photos-to-usb.html, instagram-photos-to-usb.html,
+  facebook-photos-to-usb.html, snapchat-photos-to-usb.html,
+  tiktok-photos-videos-to-usb.html, x-twitter-photos-videos-to-usb.html,
+  kik-photos-to-usb.html, pinterest-photos-to-usb.html,
+  messenger-photos-to-usb.html) — all different, already-live articles,
+  untouched. Insta360 also survives the WL-265 Box kill test where Box failed:
+  Box's own help documents no Download control for photos and names no
+  on-disk folder, while Insta360's own manual documents both the Download and
+  the Export controls and names the on-disk folder exactly (galleryOriginal,
+  plus the Insta360Download folder and the system album), and the export saves
+  a real file to the phone with a real gallery landing — a real file, not a
+  cache — with the two buttons told apart, the raw formats and the picker gap
+  stated, the batch exclusions, the uninstall warning, and the
+  no-direct-drive fact stated rather than hidden.
