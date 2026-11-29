@@ -21855,6 +21855,70 @@ demand is read off competitor install velocity instead (see
   destination folder for the AOL app attachment download on Android, and
   no current guide joins the query. Query 265 stays unassigned.
 
+- "save Zoho Mail photos to USB from Android" /
+  "transfer Zoho Mail attachment photos to USB drive Android" (briefed as
+  Query 266, Nov 29, 2026): NOT a gap — KILLED Nov 29, 2026 (WL-317).
+  Gate FAIL: Zoho's own sources document a download-ish step but name no
+  on-phone destination folder for the download.
+  Gate evidence (verified live this run, Nov 29, 2026): Zoho's own help,
+  Manage Attachments on zoho.com/mail/help/saving-viewing-attachments.html
+  (read first-hand this run, last updated September 3, 2026): "You have the
+  option to download the attachments to your device. When you have multiple
+  attachments in an email, you can select either a few or all the
+  attachments using the respective checkboxes, and Download as Zip. The
+  selected attachments will be downloaded as a zip file. You can later
+  extract the files individually to the desired destination folder." —
+  desktop-oriented (drag-and-drop to Cliq, Add to Zoho WorkDrive cloud);
+  no Android on-phone folder is named. Zoho's own blog, "Unleashed: Zoho
+  Mail App for iOS and Android Phones" on blog.zoho.com (read first-hand
+  this run, crawled 2026-11-29 13:28 UTC): "Every attachment you view is
+  conveniently saved in the Files module. Access them even when you are
+  offline." — an in-app Files module, not a named on-phone folder a file
+  manager can find. Zoho Mail's "What's New" notes "Compress and download
+  attachments as ZIP file ... download them as a ZIP file to your desktop"
+  — desktop again. No Zoho source — help, blog, or the app's Play listing
+  (com.zoho.mail, "Work Offline", no download folder named) — names the
+  on-phone folder a Zoho Mail Android attachment download lands in. The
+  closest third-party wording, howtochangeguide's "Where to Find Your
+  Downloaded Files on Android", says files an email app downloads "will
+  save to your Downloads folder" — generic Android advice, not Zoho's own
+  words and not Zoho-specific. Zoho community threads are about browser /
+  desktop downloads ("when I download an attachment it will automatically
+  download the file to my Downloads folder" — browser webmail; "dumps the
+  download somewhere (I've no idea where) on my PC"). This is the
+  in-app-cache-only / cloud-only failure shape: Signal WL-237 / Synology
+  WL-267 / AOL WL-316 — and the task's gate is disjunctive: no named
+  folder, KILL.
+  Search phrasings, scored live: phrasing 1, "save Zoho Mail photos to USB
+  flash drive from Android phone no computer" (supervisor, this run):
+  generic OTG guides only (thedroidguy, thegadgetians, YouTube, Facebook
+  reel) + our own transfer-photos-to-usb-automatically.html — no
+  Zoho-specific guide. Phrasing 2, "Zoho Mail app Android download
+  attachment photos save to phone where saved Downloads folder" (lead,
+  this run, first-hand): Zoho's own help again, Zoho community threads
+  (browser/desktop downloads), generic Android Downloads-folder advice —
+  still no folder named, still no Zoho-Mail-specific guide to USB from
+  Android joins the query on any phrasing.
+  No honest centre: the Zoho-specific leg (Zoho Mail app attachment
+  download) has no Zoho-named landing folder, so stating one would invent
+  it; the remaining flow is our own live
+  transfer-photos-to-usb-automatically.html with "Zoho Mail" substituted —
+  a duplicate, not a new gap. Own site: candidate slug
+  zoho-mail-photos-to-usb.html 404 live (curl, this run); 0 "zoho" hits in
+  live feed.xml (228 items) and sitemap.xml (232 urls), blog index and
+  llms.txt (curl, this run).
+  Claim check in order: 0 "zoho" hits in WORKLOG.md (17,949 lines,
+  re-verified this run at base 8a16a403); 0 "zoho" hits in searches.md
+  (29,985 lines, including the "Not a gap" section lines 5871–21856,
+  read this run); live slug 404. NOT a re-dispatch: Gmail/Outlook/Yahoo/
+  Proton Mail are LIVE articles; AOL KILLED (WL-316, Query 265, no named
+  folder); Synology KILLED (WL-267, Query 214 — no download step, no
+  folder — never re-dispatch); TerraMaster KILLED (WL-315, Query 264);
+  Tutanota is queued next after this row — not dispatched in this run. Do
+  not re-dispatch. Un-kill only if Zoho documents a named destination
+  folder for the Zoho Mail app attachment download on Android, and no
+  current guide joins the query. Query 266 stays unassigned.
+
 ## Winners and what changed
 
 Winners: "photos to usb", "photo backup to usb" (tied top),
