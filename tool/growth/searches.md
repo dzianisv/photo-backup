@@ -31048,3 +31048,185 @@ unchanged (already "Back up photos & videos to a USB disk").
 - Queued next: none briefed this run — the browser series (Chrome WL-321,
   Firefox WL-322) is complete; the next gap comes from the supervisor's
   brief.
+### 275. "Save Samsung Internet photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 275 (WL-326).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a Samsung Internet photo on Android, long-pressed and downloaded into the
+  Downloads folder, onto a USB drive plugged into the phone, no computer — with
+  the download step stated (Samsung's own support page: tap the file name or
+  download link, then tap Download — and Samsung's own Tips post: long-press
+  an image, "Save all the images on this page"), the destination named honestly
+  (the Downloads category in My Files — Samsung names no filesystem path for
+  it, stated as such, never invented), the batch save stated (Samsung Internet
+  is the one browser in this series with a save-all-images step — long-press,
+  "Save all the images on this page", pick the ones you want, tap Download),
+  the SD-card trap stated (the "Save downloaded files to" setting Samsung's
+  own SD-card guide documents offers only internal storage or an SD card —
+  no USB choice, and no SD card slot on every Galaxy model), the thumbnail trap
+  stated (a thumbnail saves the small preview — open the full-size image
+  first), the share-sheet trap stated (sharing hands the image to another app,
+  it writes no file to Downloads), the Secret-mode trap stated (Samsung
+  documents no separate download location for Secret mode — check a
+  Secret-mode download in My Files, then Downloads, like any other — and
+  Secret mode keeps no browsing history to retrace), the WebP trap stated
+  (Samsung Internet saves the file as served, possibly WebP, possibly resized),
+  the site-block trap stated (Samsung's own support page: "Some websites may
+  limit downloads due to their security settings"), and the ZIP trap stated
+  (a download that arrives as a ZIP needs unzipping first — SnapDisk copies
+  photos, not ZIPs).
+- Gate: PASS, from Samsung's own support pages and Samsung's own Members
+  Community, all read first-hand this run (Nov 29, 2026). The step and the
+  destination come from Samsung's own sources — not from a review, and not
+  from a third-party guide — and the article says so, and states the
+  destination as Samsung names it rather than dressing the folder up as a
+  filesystem path. One sourcing split, stated in the article: the download
+  step for a photo offered as a file comes from Samsung's own support page
+  (tap the file name or download link, then tap Download), while the
+  long-press form comes from Samsung's own community — the Tips post for
+  "Save all the images on this page", and Samsung's own customer support for
+  the single-photo "Save image" label, as quoted in the gate evidence.
+- Gate evidence, download step (Samsung's own support page, "Manage and
+  organize files saved on your Samsung Galaxy device",
+  samsung.com/ca/support/mobile-devices/manage-and-organize-files-saved-on-
+  your-samsung-galaxy-device/, last update Aug 15, 2026, read first-hand this
+  run, crawled 2026-11-29 22:28 UTC): "If a website offers a file you want to
+  save, such as a document or image, you can download it using the Samsung
+  Internet app or another web browser. Once the download is complete, the file
+  will be saved on your device and can be found in the My Files app." The
+  example below uses the Samsung Internet app: "Step 1. Tap the Internet app.
+  Step 2. Open the website that offers the file you want to save, then tap the
+  file name or the download link. Step 3. When a confirmation message appears,
+  tap Download. Step 4. Swipe downward from the top left corner of the screen
+  to open the Notification panel. Step 5. In the notification panel, you can
+  view the download progress. When it is complete, tap the notification to open
+  the file." The long-press form is Samsung's own Members Community Tips post
+  ("Samsung Internet Browser | Tips and Tricks", community.samsung.com, read
+  first-hand this run, crawled 2026-11-29 22:29 UTC): "Save all images on a
+  webpage with a single click ... Just long press on an image and select 'Save
+  all the images on this page'. You can also select the number of images to be
+  downloaded and your download will start immediately on clicking the
+  'Download' option." Samsung's own customer support, answering on the same
+  community (r2.community.samsung.com, Samsung Internet 17.0 thread), names
+  the single-photo option: "Save image feature is already available. Long
+  press on any image and try 'Save image' or 'Save all images on this page'."
+  Provenance note: that reply was read in the search results this run — the
+  fetched thread page rendered only the original post, so the reply quote
+  rests on the search snippet, and the article leans on the first-hand Tips
+  post for the long-press gesture itself. Third-party guides agree on the
+  menu labels ("Download image" or "Save image", macmyths, itechguides) but
+  do not pass the gate and are not relied on.
+- Gate evidence, destination (Samsung's own support page, same page, read
+  first-hand this run, crawled 2026-11-29 22:28 UTC): "Once a file has been
+  downloaded, the easiest way to find it is through the My Files app.
+  Downloads are stored in the Downloads category, and you can also use the
+  Search feature if you know the file name." Steps: "Step 1. Tap the My Files
+  app on your device to open it. Step 2. Select Downloads." The same page:
+  "In the My Files app, you can create a new folder in Internal storage,
+  which is where files are saved on your device." Samsung's own regional
+  pages repeat it ("How to find and manage files on your Samsung Galaxy
+  device", samsung.com/ie and /ph, last update Jan 06, 2026): "Downloaded
+  content is stored in the Downloads category." CAVEAT in the article:
+  Samsung names no filesystem path for that folder — no
+  /storage/emulated/0/Download — so the article states the destination as the
+  Downloads category in My Files, and never invents a path. The "Internal
+  storage > Download" path third-party guides quote (macmyths, itechguides,
+  guidingtech) is third-party, not Samsung's, and the article marks it as
+  such. A second honesty point rides with it: do not go looking in Samsung
+  Internet's app-private folder — older community reports from the Android 8
+  era describe downloads that seemed to sit in a provider cache instead of
+  the gallery, and that is an old-Android shape, not where a finished
+  download lives now.
+- Gate evidence, download location (Samsung's own SD-card guide, "How to use
+  SD card with your Samsung phone",
+  samsung.com/uk/support/mobile-devices/using-an-sd-card/, updated 14th July,
+  2026, read first-hand this run, crawled 2026-11-29 22:29 UTC): "Setting
+  internet downloads to save to an SD card automatically — 1 Open the
+  Internet app, 2 Tap the menu icon (Three lines), 3 Tap Settings, 4 Tap Sites
+  and downloads, 5 Tap Save downloaded files to, 6 Tap SD card." The setting
+  is real — but it offers only internal storage or an SD card, no USB choice,
+  and the same page says "Not all phone models support the use of SD cards"
+  and "SD card support varies by model" — so the article does not promise a
+  save-straight-to-USB step, and Method 2 is the SD-card setting as the
+  option it is, not a USB route. Third-party guides (eztoolset citing
+  Samsung's own SD-card guide) describe the same setting — the setting is
+  Samsung's, the USB implication is the guides', not Samsung's.
+- Honest centre (verified from Samsung's own sources + code at base
+  86bfdf96 this run): the download is one photo at a time by default —
+  Samsung Internet is the one browser in this series with a save-all-images
+  step, and it still downloads the images as served, so a thumbnail saves
+  small and the list will include icons and logos — pick the photos you want.
+  The SD-card setting is a real Samsung setting with no USB destination, and
+  several third-party guides present it as the save-directly-to-USB route,
+  which per Samsung's own guide it is not. A photo downloaded to an SD card
+  lands on the card, not in internal Downloads — check the card first before
+  concluding a download failed. Secret mode is Samsung Internet's private
+  mode, not a different browser, and Samsung documents no separate download
+  location for it — a Secret-mode download is checked in My Files, then
+  Downloads, like any other, and there is no browsing history to retrace it
+  from. A downloaded photo may sit in Downloads without showing in the
+  gallery — older community reports describe exactly this on Galaxy phones —
+  so the My Files check, not the gallery, proves the download worked. The
+  default run covers a downloaded Samsung Internet photo that shows in the
+  gallery — MediaStore read, no folder filter
+  (app/src/main/java/dev/dzianisv/snapdisk/backup/PhotoQuery.kt:38-60,
+  selection null :60, DATE_TAKEN with DATE_MODIFIED fallback :56-58) —
+  stated WL-246 form, conditional, not asserted outright. Unlike the NAS
+  cases, Samsung Internet DOES name a folder — Downloads — so there IS a
+  From-picker route for just the downloaded photos (listTreeFiles :90,
+  walkTree :97, isMediaName :125, extensions incl .webp :131), and the
+  article offers it. Pro $9.99 once (ProPrefs.kt:40), 5 GB free per run
+  (:43), no INTERNET (0 in manifest), minSdk 24 (app/build.gradle.kts:12),
+  applicationId dev.dzianisv.snapdisk (:11). No install count for SnapDisk
+  (none exists); no VaultDrive price in the article (comparison link only).
+  Screen-off continuation under battery saver UNVERIFIED — no WakeLock code
+  in the repo (0 WAKE_LOCK matches, verified this run) — stated in TL;DR +
+  "What to avoid" (WL-182 form); no end-to-end Samsung-Internet-download
+  backup test exists, marked Untested.
+- Evidence: gap verified with four phrasings — phrasing 1, "Samsung Internet
+  save image long press download folder" (lead, this run, first-hand):
+  third-party save-any-image guides (macmyths — long-press, "Download image
+  (or Save image)", "My Files > Internal storage > Download"; nerdytechblog;
+  laptops251; gadgetsranked; umatechnology) plus Samsung's own community Tips
+  post (the long-press step) — no Samsung-Internet-photos-to-USB guide;
+  phrasing 2, site:samsung.com Samsung Internet download image Downloads
+  folder (lead, this run, first-hand): Samsung's own CA support page (the
+  download step and the Downloads category) and Samsung's own IE/PH support
+  pages plus Samsung community copies — the download step and the folder live
+  in Samsung's own support pages, not in any guide; phrasing 3, "save photos
+  from Samsung Internet to USB drive Android" (lead, this run, first-hand):
+  third-party save-and-move guides (itechfaqs, itechguides — long-press,
+  "Download image" or "Save image", then My Files > Downloads, then manual
+  copy to USB), our own Samsung Galaxy whole-library article, a Samsung
+  community photo-transfer thread, and sammobile — no Samsung-Internet-
+  browser-on-Android-to-USB guide; phrasing 4, "Samsung Internet downloaded
+  images go to Downloads folder not gallery" (lead, this run, first-hand):
+  third-party download-location guides (itechfaqs, gbtimes,
+  howtochangeguide, guidingtech, nerdytechblog — all agreeing the download
+  lands in Downloads) — no joined guide. No Samsung-Internet-photos-to-USB
+  guide exists on any phrasing. Own site: 0 dedicated "samsung internet"
+  rows in WORKLOG.md (whole file, 17,994 lines, read this run at base
+  86bfdf96 — the 108 "samsung" hits are passing text inside other rows: the
+  Samsung Galaxy articles WL-40/WL-113, Samsung Cloud and Smart Switch
+  mentions, Samsung community threads cited as sources); 0 "samsung
+  internet" matches in searches.md (whole file, 31,050 lines, read this run
+  at base 86bfdf96 — including the "Not a gap" section, lines 5871–22338,
+  read, no kill); 0 "samsung-internet-photos-to-usb" slugs in feed.xml (232
+  items), sitemap.xml (236 urls), blog index, llms.txt, llms-full.txt,
+  searches.md, WORKLOG.md before writing; live URL 404
+  (samsung-internet-photos-to-usb.html, verified this run via browser.open,
+  HTTP 404); no docs/samsung-internet-photos-to-usb.html. Never scored,
+  never killed. Samsung Internet is the sixth browser in the series (Chrome
+  LIVE, WL-321; Firefox LIVE, WL-322; Edge KILLED, WL-323; Brave KILLED,
+  WL-324; Opera KILLED, WL-325). NOT a re-dispatch: Samsung Galaxy LIVE
+  (WL-40, slug samsung-galaxy-photos-to-usb.html — whole-library backup, not
+  the browser download); Samsung Galaxy XCover LIVE (WL-113); Chromebook
+  LIVE (WL-171, a ChromeOS device, not the Samsung Internet browser);
+  X/Twitter, Telegram, WhatsApp, TikTok, Snapchat, Instagram, Facebook,
+  WeChat, Viber, Messenger, Kik, Threema, Reddit, Pinterest, Flickr LIVE;
+  Signal/Discord/LINE/KakaoTalk/LinkedIn/Threads killed. Query 275 stays
+  assigned to this row.
+- Counts now (once merged): 233 articles, 232 scored queries; recent kills:
+  Opera Query 274 (WL-325, merged Nov 29).
+- Queued next: none briefed this run — the browser series (Chrome WL-321,
+  Firefox WL-322, Samsung Internet WL-326) is complete; the next gap comes
+  from the supervisor's brief.
