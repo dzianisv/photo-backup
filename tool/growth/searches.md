@@ -21576,6 +21576,67 @@ demand is read off competitor install velocity instead (see
   destination folder for the Autel Sky quick-transfer download on Android,
   and no current guide joins the query. Query 258 stays unassigned.
 
+- "save Parrot drone photos to USB from Android" /
+  "transfer Parrot ANAFI photos to USB flash drive Android app download folder" (briefed as
+  Query 259, Nov 28, 2026): NOT a gap — KILLED Nov 28, 2026 (WL-310).
+  Gate FAIL: Parrot's own sources document the download step — ANAFI
+  FreeFlight 6 Gallery downloads microSD media "to your device" — but name
+  no destination folder for the download on the phone.
+  Gate evidence (verified live this run, Nov 28, 2026): ANAFI User Manual,
+  FreeFlight 6 Gallery section (manua.ls mirror of the Parrot manual, read
+  first-hand this run, crawled 2026-11-29 06:30 UTC), "Tap any green media
+  download box to transfer the corresponding media to your device." —
+  the download step is real. But the same section names only an in-app
+  landing: "Access the media you have downloaded to your device by
+  tapping the "Local" box, at the top of the interface." The ANAFI USA
+  User Guide v6.7.4 (manualshelf mirror, read this run) says the same word
+  for word, and so does the ANAFI Thermal User Guide v3.6 (manualsfile
+  mirror, read this run): "Access the media you have downloaded to your
+  device by tapping the "Local" box, at the top of the interface." The
+  "Local" box is a view inside the FreeFlight 6 app, not a named on-phone
+  folder — no folder path (no DCIM/…, no Pictures/…, no Download/…) is
+  named anywhere in Parrot's own sources for the phone download, and no
+  storage-path picker is documented. The only folder Parrot names,
+  DCIM/100MEDIA, is on the drone's microSD card, for the drone-to-computer
+  route: "copy your media from the DCIM/100MEDIA directory to your
+  computer's hard drive" — not the phone. Bebop 2 / FreeFlight Pro is the
+  same shape: the manual says only "Download your photos and videos onto
+  your smartphone", with no folder; the AR.Drone 2.0 manual's USB
+  recording records video to a USB drive connected to the DRONE, not the
+  phone — not the phone-to-USB route. DJI passed this same gate (WL-296)
+  with a named "local album" PLUS a "select the storage path" picker;
+  Parrot names the in-app box but no picker and no folder — this is the
+  Canon WL-298 / Fujifilm WL-301 / Panasonic WL-302 / OM System WL-303 /
+  Pentax WL-304 / Leica WL-306 / Hasselblad WL-307 / Autel WL-309 failure
+  shape, and the task's gate is disjunctive: no named folder, KILL.
+  Search phrasings, scored live: phrasing 1, "save Parrot drone photos to
+  USB from Android phone no computer" (lead, supervisor this run,
+  first-hand): Parrot's own AR.Drone manual, a generic drone-to-phone
+  guide, our own generic transfer article, Bebop manual. No Parrot-
+  specific guide. Phrasing 2, "transfer Parrot ANAFI photos to USB flash
+  drive Android app download folder" (lead, supervisor this run,
+  first-hand): Crutchfield product pages (download to phone via
+  FreeFlight 6, microSD route), manua.ls ANAFI manual, generic
+  Android-to-USB guide. No Parrot-specific guide joins the query on
+  either phrasing. Phrasing 3, "Parrot ANAFI FreeFlight 6 download photos
+  to phone where saved folder" (lead, this run, first-hand): Crutchfield
+  product pages, manualshelf ANAFI manual p.40, cameralabs review,
+  manualmachine manual. Still no Parrot-specific guide joins the query.
+  No honest centre: the Parrot-specific leg (FreeFlight 6 Gallery
+  download) has no Parrot-named landing folder, so stating one would
+  invent it; the remaining flow is our own live
+  transfer-photos-to-usb-automatically.html with "Parrot" substituted —
+  a duplicate, not a new gap. Own site: candidate slug
+  parrot-photos-to-usb.html 404 live (curl, this run); 0 "parrot" hits in
+  feed.xml (225 items) and sitemap.xml (229 urls) live (curl, this run).
+  Claim check in order: 0 "parrot" mentions in WORKLOG.md (17,915
+  lines, re-verified this run at base eaac597); 0 "parrot" mentions in
+  searches.md (29,340 lines, including the "Not a gap" section from line
+  5871, re-verified this run) — the topic as its own query was never scored
+  until now. Do not re-dispatch. Un-kill only if Parrot documents a named
+  destination folder for the FreeFlight 6 Gallery download on Android,
+  and no current guide joins the query. Query 259 stays unassigned.
+
 ## Winners and what changed
 
 Winners: "photos to usb", "photo backup to usb" (tied top),
