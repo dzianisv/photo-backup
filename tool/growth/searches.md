@@ -22220,6 +22220,122 @@ demand is read off competitor install velocity instead (see
   location prompt), and no current guide joins the query. Query 273 stays
   unassigned.
 
+- "save Opera photos to USB from Android" /
+  "Opera Android download image save folder Downloads" (briefed as
+  Query 274, Nov 29, 2026): NOT a gap — KILLED Nov 29, 2026 (WL-325).
+  Gate FAIL: Opera's own sources name NEITHER half of the honest
+  centre for Opera for Android (the main browser) — no download step
+  for saving an image in Opera for Android, and no on-phone destination
+  folder for an Opera for Android download. The Edge WL-323 failure
+  shape (no step, no folder), one step earlier than the Brave WL-324
+  shape (which at least had a page-download step) — and worse than
+  UGREEN WL-320 in one respect: Opera's own forum threads show the
+  destination is actively contested, with users reporting downloads
+  visible only inside Opera's own Downloads page and nowhere else.
+  Gate evidence (verified live this run, Nov 29, 2026): Opera's own
+  FAQ (help.opera.com/en/faq/, read first-hand this run, crawled
+  2026-11-29 21:29 UTC): the only downloads entry, "How do I manage my
+  downloads?", is desktop-only — "To view a detailed list of your
+  downloaded files, launch the files from the browser, or restart a
+  download after your connection was interrupted, go to the Menu >
+  Downloads (Ctrl+J). On Mac, select View > Downloads." — no Android
+  section, no image step, no folder. The "Browse the web" help page
+  (help.opera.com/en/opera36/browse-the-web/) names an image context
+  menu only for desktop ("Ctrl+click an image"). Opera's own current
+  blog (blogs.opera.com/mobile/2026/11/opera-for-android-the-ultimate-mobile-browser-for-travelers/,
+  published Nov 3, 2026, updated Nov 13, 2026, read first-hand this
+  run, crawled 2026-11-29 21:29 UTC): "Download manager and media
+  player — Opera's download manager keeps everything you download in
+  one place... How to: Download a file from any site that offers one.
+  Swipe up from the bottom of the screen, or tap your profile icon, and
+  tap Downloads. Everything you have downloaded is listed there." — a
+  download manager exists, but no image-download step and no folder.
+  Opera's own Play listing (Opera: Private Web Browser,
+  com.opera.browser, read first-hand this run, crawled 2026-11-29
+  21:30 UTC): "Smart Download manager" and "Powerful Downloader &
+  Offline Pages — Opera's downloader lets you grab videos and music
+  whenever they're available." — no image step, no folder. The one
+  Opera help page that names BOTH halves is for a different app:
+  "Frequently asked questions for Opera Mini for Android"
+  (help.opera.com/en/mini/android/, read first-hand this run, crawled
+  2026-11-29 21:28 UTC): "Can I download media files? Yes. Long-press
+  the content you wish to download and select Download." and "Can I
+  change where downloads are saved? Files are downloaded to your
+  Download folder by default." — but that page documents Opera Mini, a
+  separate app with its own Play listing, not Opera for Android; the
+  page itself says only "The new Opera Mini shares a lot of its
+  appearance and functionality with Opera for Android." It is also
+  1,804 days old (last updated ~2021). It does not pass the gate for
+  the main browser. The Opera Touch download-manager page
+  (help.opera.com/en/touch/download/) is for the discontinued Opera
+  Touch and names only the in-browser Downloads page, no folder.
+  Opera's own forum threads show the folder is contested, not named:
+  "Opera for Android here seems to use the Android's download folder"
+  against "Opera's downloads I can only see on Opera's Downloads page
+  and nowhere else. If I want to open a .PDF file (that got downloaded
+  with Opera) I have to do it from Opera."
+  (forums.opera.com/topic/41404/download-folder-not-accessible/14) —
+  user reports, not Opera documentation, and contradictory. The closest
+  third-party wording, pcmobitech ("Top Android Browsers Default
+  Download Folder Location & Settings", read via search this run),
+  claims an Opera section — Settings > "File Storage" > "Download
+  folder" — but it is third-party, so it does not pass the gate; the
+  Softonic long-press image step ("if it's an image, you'll get the
+  option to save it to your device") is third-party too, and the
+  ghacks/umatechnology folder-change steps are desktop-only. My Flow
+  (phone to computer via Opera's servers) is cloud transfer, not a USB
+  step, and is not presented as one.
+  Search phrasings, scored live: phrasing 1, "save photos from Opera
+  browser to USB drive Android" (supervisor's phrasing, re-run
+  first-hand this run): Opera forum download-failure threads, generic
+  browser-save guides, Softonic's third-party long-press text, generic
+  OTG guides — no joined guide. Phrasing 2, "Opera for Android save
+  image download folder Downloads" (lead, this run, first-hand):
+  pcmobitech's third-party roundup, the Opera Mini FAQ, Opera forum
+  threads, Softonic — no joined guide, no Opera-documented image step
+  for the main browser. Phrasing 3, "Opera Android download image long
+  press save site:help.opera.com" (lead, this run, first-hand): the
+  Opera Mini FAQ, the Opera Touch download-manager page, and desktop
+  Features/FAQ pages — the only help.opera.com image step is Mini's,
+  and the only help.opera.com downloads answers for the main browser
+  are desktop. Phrasing 4, "Opera Android change download location
+  default download folder File Storage Download pcmobitech" (lead, this
+  run, first-hand): pcmobitech, androidayuda, ghacks (desktop) and
+  umatechnology (desktop) — third-party and desktop-only, no joined
+  guide.
+  No honest centre: Opera documents no image-save step and names no
+  folder for Opera for Android, so the remaining flow is our own live
+  transfer-photos-to-usb-automatically.html with "Opera" substituted —
+  a duplicate, not a new gap. Own site: candidate slug
+  opera-photos-to-usb.html 404 live (curl, this run, HTTP 404); 0
+  "opera" hits in live sitemap.xml (236 urls) (gh API, this run); the
+  feed.xml 5 "opera" hits are passing text (the preloaded Opera app in
+  the Juniper manual list; the "operating" substring in the i.safe,
+  Bittium, itel and Doro articles). Claim check in order: 0 dedicated
+  "Opera" browser rows in WORKLOG.md — the 3 "Opera" hits are
+  "Operating"/"Operating System" passing text (17,994 lines, read this
+  run at base cf47f04b); 0 "Opera" browser kill in searches.md — the
+  "Not a gap" section (lines 5871–22223) "Opera" hits are Skydio
+  "Operator Manual" passing text, and the one other "Opera" hit in the
+  file (line 25651) is a passing mention of browsers inside the iCloud
+  article row ("Safari, Firefox, Chrome, Edge, and Opera"); no
+  "### 274", no "Query 274" anywhere in the file; live slug 404. NOT a
+  re-dispatch: Chrome is a LIVE article (WL-321, slug
+  chrome-photos-to-usb.html); Firefox is a LIVE article (WL-322, slug
+  firefox-photos-to-usb.html); Edge is KILLED (WL-323, Query 272 — no
+  step, no folder); Brave is KILLED (WL-324, Query 273 — page step, no
+  folder, no image step); Synology is KILLED (WL-267, Query 214 — no
+  download step, no folder — never re-dispatch); TerraMaster is KILLED
+  (WL-315, Query 264 — download verb, no folder); AOL is KILLED
+  (WL-316, Query 265); Zoho is KILLED (WL-317, Query 266); UGREEN is
+  KILLED (WL-320, Query 269). Opera is the fifth browser in the series,
+  and it fails the gate on both halves for the main browser. Do not
+  re-dispatch.
+  Un-kill only if Opera documents the image-download step in Opera for
+  Android AND names the on-phone destination folder (or a user-facing
+  location prompt), and no current guide joins the query. Query 274
+  stays unassigned.
+
 ## Winners and what changed
 
 Winners: "photos to usb", "photo backup to usb" (tied top),
