@@ -29576,3 +29576,124 @@ unchanged (already "Back up photos & videos to a USB disk").
   landing — a real file, not a cache — with the two labels told apart, the
   password trap, the paid HeyTap backup, and the 30-day recovery stated, and
   the unverified USB-inside-vault fact stated rather than hidden.
+### 262. "Save Proton Mail photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 262 (WL-313).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a Proton Mail photo, downloaded from an attachment in the Android app into
+  Downloads, onto a USB drive plugged into the phone, no computer — with the
+  download step stated (Proton's own support: the download icon per file, the
+  download-all icon per message), the folder named honestly (Downloads, from
+  Proton's own Android security blog — a 2020 post, stated as such), the
+  preview trap stated (preview is not a download), the embedded-image trap
+  stated (embedded images live in the app's private storage, not a public
+  folder), the remote-content rule stated (never downloaded to persistent
+  storage), the Proton Drive link case stated (too big to attach — download
+  from Drive), the 50 MB incoming / 25 MB outgoing / 100-file limits stated,
+  the decryption stated (the file in Downloads is the plain photo), and the
+  auto-show image settings stated (Settings, account, Privacy and security).
+  Our own transfer-photos-to-usb-automatically.html ranks top on the USB
+  phrasings and never opens Proton Mail; the generic OTG guides never open
+  Proton Mail; the PC-only export guide runs Proton's Mail Export Tool on a
+  computer.
+  The gap stands ONLY on that narrow angle: the Proton Mail photo, downloaded
+  from the attachment into Downloads, onto a USB drive, no computer, with the
+  download step, the folder, the preview trap, the embedded-image trap, the
+  remote-content rule, the Drive-link case, the size limits, the decryption,
+  and the image settings stated rather than hidden.
+- Gate evidence (verified live this run, Nov 29, 2026): the download step is
+  documented in Proton's own support, "Encrypting attachments"
+  (proton.me/support/encrypted-attachments, read first-hand this run, crawled
+  2026-11-29 09:30 UTC) — "To decrypt and download a specific attachment,
+  click the download icon for that file. This will save that attachment to
+  your device." — "To download all of email's attachments at once, click the
+  download icon at the bottom right. This will compress all the attachments
+  into a ZIP file and download it onto your device. You can then extract the
+  files to access them." — and the preview trap in the same page — "To see a
+  preview of an encrypted attachment in your browser, click on the
+  attachment's file name. This will bring up the attachment as an in-browser
+  preview. It will not download the file to your device." The folder is named
+  in Proton's own Android security blog (read first-hand this run, published
+  2020-04-29, syndicated from protonmail.com/blog/android-client-security-model/)
+  — "Our app downloads regular attachments into the primary storage folder of
+  the device (i.e., the Downloads folder)." — with the embedded-image and
+  remote-content rules in the same post — "Embedded images are downloaded
+  similarly to regular attachments, but they are kept in the application's
+  private storage (instead of a public directory)." — "Remote content (e.g.,
+  linked images) is never downloaded to persistent storage." — and the image
+  block by default — "By default, the app blocks embedded images and remote
+  content. The user has to manually load them or disable this block in the
+  app's settings." The size limits are Proton's own support, "Attachment and
+  email size limits" (proton.me/support/attaching-multiple-documents-to-a-message,
+  read first-hand this run, crawled 2026-11-29 09:31 UTC) — "The total size
+  limit of your attachments is 50 MB for incoming emails, and 25 MB for
+  outgoing emails. The total number of files you can attach is 100. However,
+  please note that the encoding process will cause attached files to become a
+  bit larger than they are on your computer or mobile device." The decryption
+  is Proton's own support, same page — "Attachments are automatically
+  encrypted and decrypted within your Proton Mail inbox, just as your messages
+  are." The image settings are Proton's own support, "Loading images in
+  Proton Mail" (proton.me/support/protonmail-images, read first-hand this run,
+  crawled 2026-11-29 09:31 UTC) — on Android, "Tap Settings", "Select your
+  account and scroll down and tap Privacy and security", "To set images to
+  load automatically, turn on the Auto Show Remote Images and Auto Show
+  Embedded Images switches." Two honest caveats, stated in the article's TL;DR
+  and folder section: the folder statement is from Proton's 2020 Android
+  security blog post and the app has been rebuilt since ("We've completely
+  rebuilt the Proton Mail app", Proton's "Using Proton Mail on Android"
+  support page), so it is stated as Proton's own words from that post rather
+  than as a fresh first-hand test of the current app; and the download-step
+  support article is written for the web ("in your browser") while the Android
+  folder is the blog's statement. That is a real download step plus a named
+  folder, so the gate PASSES and the row is written, not killed — it differs
+  from the LINE/KakaoTalk kill class in the one respect that matters: those
+  apps offer only the one-by-one save with nothing else to add, while Proton
+  Mail has seven real things to add (the per-message download-all ZIP, the
+  embedded-image private-storage trap, the remote-content rule, the Proton
+  Drive link case, the 50/25 MB and 100-file limits, the decrypt-on-download,
+  the auto-show image settings) plus the preview trap and the dated-folder
+  caveat. It differs from the Gmail pass in one honest respect: Google's own
+  help was read first-hand for Gmail, while Proton's folder statement is a
+  2020 blog post and the download-step page is written for the web.
+- Search phrasings, scored live: phrasing 1, "save Proton Mail photos to USB
+  drive from Android phone no computer" (lead, this run, first-hand): our own
+  transfer-photos-to-usb-automatically.html, a YouTube OTG guide
+  (PYcbV25CczI), thedroidguy x2 — generic phone-to-USB copy guides that never
+  open Proton Mail — plus seedofyou.com "How to download your Proton Mail
+  data" (PC-only: "The Mail Export Tool runs on desktop operating systems,
+  not in the phone app") and an eyefi forum answer — no Proton-Mail-photos-to-
+  USB guide. Phrasing 2, "transfer Proton Mail attachment photos to USB flash
+  drive Android" (lead, this run, first-hand): asapguide generic email-to-USB
+  (computer + generic smartphone, never names Proton Mail), a YouTube OTG
+  guide, a Samsung community thread, HowToGeek, eyefi, thedroidguy, Samsung
+  support — generic OTG guides that never open Proton Mail — no Proton-Mail-
+  photos-to-USB guide. No Proton-Mail-photos-to-USB guide exists on either
+  phrasing.
+- Own site: 0 "proton" matches in searches.md (whole file, read this run at
+  base 9217a8f, including the "Not a gap" section — read, no kill); 0 "proton"
+  matches in WORKLOG.md (whole file, read this run at base 9217a8f — no row).
+  No "Query 262" in searches.md. No docs/proton-mail-photos-to-usb.html;
+  0 "proton-mail-photos-to-usb" slugs in feed.xml (226 items), sitemap.xml
+  (230 urls), blog index, llms.txt, llms-full.txt, searches.md, WORKLOG.md
+  before writing; live URLs 404 (proton-mail-photos-to-usb.html and
+  protonmail-photos-to-usb.html, verified by the supervisor this run); never
+  scored, never killed. Proton Mail is the one major email app missing from
+  the series (Gmail + Outlook + Yahoo Mail live). NOT a re-dispatch: Signal is
+  KILLED (WL-237, no native save — never re-dispatch); Nothing Phone is a LIVE
+  article (WL-58, slug nothing-phone-photos-to-usb.html — the bare
+  nothing-photos-to-usb slug 404s, do not be fooled by it).
+  Query 262 stays assigned to this row.
+- There are no near matches from other articles that cover the Proton Mail
+  download legs — the near matches are our own gmail-photos-to-usb.html,
+  outlook-photos-to-usb.html, and yahoo-mail-photos-to-usb.html — the other
+  email-app articles in the same series, all different, already-live articles,
+  untouched — plus the generic transfer-photos-to-usb-automatically.html and
+  backup-photos-to-usb.html — all different, already-live articles, untouched.
+  Proton Mail also survives the WL-265 Box kill test where Box failed: Box's
+  own help documents no Download control for photos and names no on-disk
+  folder, while Proton's own support documents the download icon and the
+  download-all icon, and Proton's own Android blog names the Downloads folder,
+  and the download saves a real decrypted file to the phone with a real
+  Downloads landing — a real file, not a cache — with the preview trap, the
+  embedded-image trap, the remote-content rule, the Drive-link case, the size
+  limits, the decryption, and the image settings stated, and the dated-folder
+  caveat stated rather than hidden.
