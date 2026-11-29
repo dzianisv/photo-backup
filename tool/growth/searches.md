@@ -21457,6 +21457,70 @@ demand is read off competitor install velocity instead (see
   for the FOTOS download on Android, and no current guide joins the query.
   Query 255 stays unassigned.
 
+- "save Hasselblad photos to USB from Android" /
+  "transfer Hasselblad photos to USB flash drive from Android phone" (briefed as
+  Query 256, Nov 28, 2026): NOT a gap — KILLED Nov 28, 2026 (WL-307).
+  Gate FAIL: Hasselblad's own sources document the download step — Phocus
+  Mobile for Android import via Wi-Fi or wired USB-C — but name no destination
+  folder for the import on the phone.
+  Gate evidence (verified live this run, Nov 28, 2026): Hasselblad's own
+  press release "HASSELBLAD BRINGS PHOCUS MOBILE TO ANDROID"
+  (master.hasselblad.com, read first-hand this run, crawled 2026-11-29
+  03:28 UTC), "Images can be quickly imported via Wi-Fi or, for supported
+  cameras, a wired USB-C connection. Once imported, images can be organised
+  using star ratings and favourites for faster image selection and review
+  before being exported in JPG, TIFF, HEIF, or 3FR RAW formats." — no
+  folder; the landing is the app itself ("imported" into Phocus Mobile,
+  organised in-app). The Google Play listing for Phocus Mobile (Hasselblad's
+  own store copy, com.hasselblad.phocus2, read first-hand this run, crawled
+  2026-11-29 03:28 UTC), "In addition to Wi-Fi camera connection, dual
+  USB-C cables are also supported to link the X2D II 100C with Phocus
+  Mobile, delivering stable and high-speed image transfer performance." —
+  no folder. support.hasselblad.com did not resolve this run (browser.open
+  fetch failed, no HTTP status), so no Hasselblad help article could be
+  read there; the press release and Play listing are Hasselblad's own
+  sources and neither names a folder. No third-party source names one
+  either: press coverage repeats the same "import" wording, and the
+  Softonic Phocus Mobile page speaks only of import, browse, and edit
+  inside the app. Sony passed this same gate (WL-300) because Sony named
+  the destinations ("Creators' App" or "CA_IMAGES", and the "Imaging Edge
+  Mobile" folder); DJI passed (WL-296) with a named "local album" plus a
+  "select the storage path" picker; Hasselblad names no folder and no
+  picker — this is the Canon WL-298 / Fujifilm WL-301 / Panasonic WL-302 /
+  OM System WL-303 / Pentax WL-304 / Leica WL-306 failure shape, and the
+  task's gate is disjunctive: no named folder, KILL.
+  Search phrasings, scored live: phrasing 1, "save Hasselblad photos to USB
+  from Android" (lead, this run, first-hand): OUR OWN
+  transfer-photos-to-usb-automatically.html leads — SnapDisk one-tap
+  background copy, 5 GB free cap, Pro $9.99 once; Hasselblad's own Phocus
+  Mobile for Android press release (import, no folder); thedroidguy.com,
+  "How To Backup Phone Photos To External Storage (2026)" (updated 2 days
+  ago, generic file-manager copy); OUR OWN sd-card-photos-to-usb.html;
+  phocus-mobile.en.softonic.com Phocus Mobile page (import/browse/edit in
+  the app, no folder). No Hasselblad-specific guide. Phrasing 2,
+  "transfer Hasselblad photos to USB flash drive from Android phone"
+  (lead, this run, first-hand): OUR OWN
+  transfer-photos-to-usb-automatically.html leads; howtogeek.com generic
+  OTG guide; thedroidguy.com generic OTG guide; youtube.com OTG guides
+  (generic, two videos); groovypost.com generic Android-to-USB guide (PC
+  drag-and-drop + OTG). No Hasselblad-specific guide on either phrasing.
+  No honest centre: the Hasselblad-specific leg (Phocus Mobile import) has
+  no Hasselblad-named landing folder, so stating one would invent it; the
+  remaining flow is our own live transfer-photos-to-usb-automatically.html
+  with "Hasselblad" substituted — a duplicate, not a new gap. Own site:
+  candidate slugs hasselblad-photos-to-usb.html,
+  save-hasselblad-photos-to-usb.html, transfer-hasselblad-photos-to-usb.html,
+  and hasselblad-camera-photos-to-usb.html all 404 live (curl, this run);
+  0 "hasselblad" hits in feed.xml (224 items), sitemap.xml (228 urls),
+  llms.txt, and llms-full.txt at base 7d94cfb.
+  Claim check in order: 0 "hasselblad" mentions in WORKLOG.md (17,904
+  lines, read this run at base 7d94cfb); 0 "hasselblad" mentions in
+  searches.md (29,078 lines, including the "Not a gap" section from line
+  5871, read this run) — the topic as its own query was never scored until
+  now. Do not re-dispatch. Un-kill only if Hasselblad documents a named
+  destination folder for the Phocus Mobile import on Android, and no
+  current guide joins the query. Query 256 stays unassigned.
+
 ## Winners and what changed
 
 Winners: "photos to usb", "photo backup to usb" (tied top),
