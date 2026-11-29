@@ -21386,6 +21386,77 @@ demand is read off competitor install velocity instead (see
   folder for the Image Sync download on Android, and no current guide joins
   the query. Query 253 stays unassigned.
 
+- "save Leica photos to USB from Android" /
+  "transfer Leica photos to USB flash drive from Android phone" (briefed as
+  Query 255, Nov 28, 2026): NOT a gap — KILLED Nov 28, 2026 (WL-306).
+  Gate FAIL: Leica's own sources document the download step — Leica FOTOS
+  transfer (JPG, DNG, Preview, MP4) — but name no destination folder for the
+  download on the phone.
+  Gate evidence (verified live this run, Nov 28, 2026): Leica's own FOTOS 2.0
+  press release (leica-camera.com, read first-hand this run, crawled
+  2026-11-26 04:05 UTC), "Image transfer: pictures in JPG format can now be
+  transferred from the camera to the mobile device at up to twice the previous
+  speed" — no folder; the landing is "the mobile device". The same release
+  names only "Optional saving to a dedicated Leica Album." — and that line
+  sits in the Postprocessing bullet, about finished pictures after
+  processing, not about the camera-to-phone download; an album is not a
+  folder, and treating it as the download landing would invent the link.
+  Leica's own FOTOS 4.0 press release (leica-camera.com, read first-hand this
+  run, crawled 2026-11-27 13:07 UTC), "The app also allows for effortless
+  downloading and viewing of videos directly from a Leica camera." — and
+  "seamlessly display the results in the Leica Gallery on their smartphone"
+  — a gallery display surface, not a folder. Leica's own Q3 camera manual
+  (p. 228, "LEICA FOTOS", read first-hand this run via the manualsdir mirror
+  of Leica's manual, crawled 2026-11-29 02:39 UTC), "File transfer" is listed
+  as a FOTOS function, and "A list of available functions and instructions
+  for their use can be found in the Leica FOTOS app." — no folder; the manual
+  defers the instructions to the app itself. The Google Play listing for
+  Leica FOTOS (Leica's own store copy, com.leica_camera.app) — "Download your
+  photos and videos from your Leica in a variety of formats (JPG, DNG,
+  Preview, and MP4)" — no folder. The only other landing words in this area
+  come from third parties, not Leica's own docs: reddotforum.com's summary
+  of Leica's 2018 announcement says "save to your camera roll" — iOS
+  language, third-party, and no Android folder; Play-store reviewers report
+  the streamed-viewing trap ("the photos go away if you disconnect the
+  camera unless you laboriously manually download each photo individually")
+  without naming a folder. Sony passed this same gate (WL-300) because Sony
+  named the destinations ("Creators' App" or "CA_IMAGES", and the "Imaging
+  Edge Mobile" folder); DJI passed (WL-296) with a named "local album" plus
+  a "select the storage path" picker; Leica names no folder and no picker —
+  this is the Canon WL-298 / Fujifilm WL-301 / Panasonic WL-302 / OM System
+  WL-303 / Pentax WL-304 failure shape, and the task's gate is disjunctive:
+  no named folder, KILL.
+  Search phrasings, scored live: phrasing 1, "save Leica photos to USB from
+  Android" (lead, this run, first-hand): OUR OWN
+  transfer-photos-to-usb-automatically.html leads — SnapDisk one-tap
+  background copy, 5 GB free cap, Pro $9.99 once; youtube.com OTG
+  file-manager guide (generic); support.google.com Google Photos community
+  thread (generic, Files by Google move); thedroidguy.com, "How To Backup
+  Phone Photos To External Storage (2026)" (updated 2 days ago, generic
+  file-manager copy); pixoneye.com generic phone-to-USB guide; groovypost.com
+  generic Android-to-USB guide (PC drag-and-drop + OTG). No Leica-specific
+  guide. Phrasing 2, "transfer Leica photos to USB flash drive from Android
+  phone" (lead, this run, first-hand): OUR OWN
+  transfer-photos-to-usb-automatically.html leads; youtube.com OTG guides
+  (generic, same two videos); howtogeek.com generic OTG guide; eyefi.com
+  forum thread (generic OTG); thedroidguy.com generic OTG guide. No
+  Leica-specific guide on either phrasing.
+  No honest centre: the Leica-specific leg (FOTOS download) has no
+  Leica-named landing folder, so stating one would invent it; the remaining
+  flow is our own live transfer-photos-to-usb-automatically.html with
+  "Leica" substituted — a duplicate, not a new gap. Own site: candidate
+  slugs leica-photos-to-usb.html, save-leica-photos-to-usb.html,
+  transfer-leica-photos-to-usb.html, and leica-camera-photos-to-usb.html
+  all 404 live (curl, this run); 0 "leica" hits in feed.xml (224 items),
+  sitemap.xml (228 urls), llms.txt, and llms-full.txt at base 43334f5.
+  Claim check in order: 0 "leica" mentions in WORKLOG.md (17,904 lines,
+  read this run at base 43334f5); 0 "leica" mentions in searches.md
+  (29,007 lines, including the "Not a gap" section from line 5871, read this
+  run) — the topic as its own query was never scored until now. Do not
+  re-dispatch. Un-kill only if Leica documents a named destination folder
+  for the FOTOS download on Android, and no current guide joins the query.
+  Query 255 stays unassigned.
+
 ## Winners and what changed
 
 Winners: "photos to usb", "photo backup to usb" (tied top),
