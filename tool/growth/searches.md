@@ -29697,3 +29697,146 @@ unchanged (already "Back up photos & videos to a USB disk").
   embedded-image trap, the remote-content rule, the Drive-link case, the size
   limits, the decryption, and the image settings stated, and the dated-folder
   caveat stated rather than hidden.
+### 263. "Save Asustor NAS photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 263 (WL-314).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  an Asustor NAS photo, downloaded in AiData in the Android app into the
+  default download folder, onto a USB drive plugged into the phone, no
+  computer — with the download step stated (Asustor's own AiData course: the
+  Download control per selection, the Download to control for a chosen
+  folder), the folder named honestly (the default download folder, changeable
+  in Settings under Download directory, visible in AiData under Downloaded —
+  Asustor publishes no absolute Android path, stated as such, never invented),
+  the AiFoto 3 trap stated (the photo app lists a download option but Asustor
+  names no folder an AiFoto download lands in, so the save runs through
+  AiData), the favourite trap stated (a favourite is an in-app offline view,
+  not a file), the share-link trap stated (a share link is not a save), the
+  folder-by-folder limit stated (a whole folder in one tap, no download-all
+  for the NAS), the NAS-reachability rule stated (asleep or off-network means
+  nothing downloads), the Run in background default stated (off by default),
+  and the SmartUpload path stated (Home/MyPhoto/SmartUpload for automatic
+  uploads).
+  Our own transfer-photos-to-usb-automatically.html does not rank on the
+  Asustor phrasings; Asustor's own datasheets and 3-2-1 page describe the
+  download without joining it to a USB drive; the generic OTG guides never
+  open AiData.
+  The gap stands ONLY on that narrow angle: the Asustor photo, downloaded in
+  AiData into the default download folder, onto a USB drive, no computer,
+  with the download step, the folder, the AiFoto 3 trap, the favourite trap,
+  the share-link trap, the folder-by-folder limit, the reachability rule, and
+  the SmartUpload path stated rather than hidden.
+- Gate evidence (verified live this run, Nov 29, 2026): the download step is
+  documented in Asustor's own AiData College course, "Using AiData"
+  (asustor.com/online/College_topic?topic=243, read first-hand this run,
+  crawled 2026-11-29 10:29 UTC, written for the Android version of AiData) —
+  "Download: Downloading selected files or folders to the default download
+  folder on phone or tablet. The default download folder can be changed in
+  Settings." — "Download to: Downloading a selected file or folder to a
+  select target folder on phone or tablet." — with the selection controls in
+  the same page — "Select all: Click to select all subfolders and files in
+  the folder simultaneously." — long-pressing, Select All, or Select on the
+  individual item menu switches the page to selection mode. The folder is
+  named in the same course — "Download directory: The default download folder
+  on a phone or tablet can be changed here." — and the Downloaded view in the
+  same course — "AiData can browse downloaded files to your phone or tablet
+  even when not connected to an ASUSTOR NAS. Click Downloaded to browse
+  downloaded files on your phone or tablet offline." — and Asustor's own
+  datasheets say the same in one line — "You can download data from your NAS
+  to any folder on your Android device or upload files from folders on your
+  Android device to your NAS." The AiFoto 3 trap is Asustor's own Photo
+  Gallery and AiFoto course (asustor.com/online/College_topic?topic=236, read
+  first-hand this run, crawled 2026-10-08 UTC) — "Add photos to album, share,
+  download and delete options are listed below. Multiple photos can also be
+  edited. Multiple photos can be shared, deleted, downloaded, tagged, rotated
+  and added to albums or favorites." — and AiFoto 3's own Play listing —
+  "Download and upload task monitoring makes controlling your transfers easy."
+  — but Asustor names no folder an AiFoto download lands in anywhere in its
+  own help, so the article routes the save through AiData, where the folder
+  is named. The SmartUpload path is the same AiFoto course — "Uploaded photos
+  will be stored in the automatically generated folder located at
+  Home/MyPhoto/SmartUpload." — agreed by AiFoto 3's own Play listing —
+  "Path: Home/MyPhoto/SmartUpload". The favourite trap is Asustor's own
+  datasheets — "Save items as favorites for quick offline browsing while on
+  the go" — a favourite, not a file. The share trap is the AiData course —
+  "Share: Sharing selected files to other mobile apps or create a Share
+  Link." — a link, not a save. The reachability rule is the AiData course —
+  "Please ensure Wi-Fi on your device is turned on. Your NAS will not appear
+  if it is not on the same network." — and "It is recommended to enable the
+  EZ-Connect service and use Cloud ID to sign in." The Run in background
+  default is the AiData course — "Run in background: When enabling this
+  option, AiData will be allowed work in the background. This option will
+  block battery optimization for AiData. This will cause continuous power
+  consumption of the device. The default setting is off. Only for Android
+  devices." The NAS-side bulk route is Asustor's own 3-2-1 backup page —
+  "Use the USB backup button on the front of your ASUSTOR NAS to back up data
+  with the press of a button. The direction and directory can be specified in
+  ADM." — a drive plugged into the NAS, not the phone, named in the article
+  as the alternative, not the phone job. Two honest caveats, stated in the
+  article's TL;DR and folder section: Asustor publishes no absolute Android
+  path for the default download folder, so it is stated as Asustor names it
+  and never invented; and the AiFoto download option is documented in the
+  Photo Gallery and AiFoto course while the folder is named only in AiData's
+  help, so the save runs through AiData. That is a real download step plus a
+  named folder, so the gate PASSES and the row is written, not killed — it
+  differs from the Synology kill in the one respect that matters: Synology's
+  own help documents no download step at all and names no folder, while
+  Asustor's own course documents the Download control, the Download to
+  control, the default download folder, the Download directory setting, and
+  the Downloaded view. It differs from the QNAP pass in one honest respect:
+  QNAP names its folder "Download Folder" in the app, while Asustor names
+  its folder "the default download folder", changeable in Settings, with no
+  absolute path published — so the article states the folder as Asustor names
+  it and offers Download to as the pick-your-own-folder route.
+- Search phrasings, scored live: phrasing 1, "save Asustor NAS photos to USB
+  drive from Android phone no computer" (lead, this run, first-hand):
+  Asustor's own datasheets (AS5002T, AS-204RS, ADM datasheet — "You can
+  download data from your NAS to any folder on your Android device"), Asustor's
+  own 3-2-1 backup page (AiData backs up and restores data to and from the
+  phone; AiFoto 3 auto-uploads phone photos to the NAS; the USB One Touch
+  Backup button backs the NAS up to a drive plugged into the NAS), and
+  third-party NAS reviews (hwbusters Nimbustor, Lockerstor — AiFoto 3 backs
+  up the phone library, AiData browses shared folders) — Asustor describing
+  the download, never joining it to a USB drive plugged into the phone — no
+  Asustor-photos-to-USB guide. Phrasing 2, "transfer Asustor AiFoto photos to
+  USB flash drive Android download to phone" (supervisor, this run): only
+  generic OTG guides (YouTube, askfilo, Facebook reel, thedroidguy, eyefi,
+  Dr.Fone) — generic phone-to-USB copy guides that never open AiData — no
+  Asustor-specific guide. Supporting reads this run, first-hand: "Asustor
+  AiData Android download files from NAS to phone folder" returns Asustor's
+  own AiData course with the Download and Download to controls; "Asustor
+  AiFoto 3 download photos to Android phone" returns Asustor's own datasheets
+  (AiFoto 3: timelines, smart albums, auto-upload, download-task monitoring)
+  and the Play listing — no Asustor-photos-to-USB guide on any phrasing.
+- Own site: 0 "asustor" matches in searches.md (whole file, read this run at
+  base be61945, including the "Not a gap" section from line 5871 — read, no
+  kill); 0 "asustor" matches in WORKLOG.md (whole file, read this run at base
+  be61945 — no row). No "Query 263" in searches.md. No
+  docs/asustor-photos-to-usb.html; 0 "asustor-photos-to-usb" slugs in
+  feed.xml (227 items), sitemap.xml (231 urls), blog index, llms.txt,
+  llms-full.txt, searches.md, WORKLOG.md before writing; live URL 404
+  (asustor-photos-to-usb.html, verified this run); 0 "asustor" hits in live
+  feed.xml and sitemap.xml (verified this run); never scored, never killed.
+  Asustor is the second NAS in the series after QNAP (WL-289, live). NOT a
+  re-dispatch: Synology is KILLED (WL-267, Query 214 — no download step, no
+  folder — never re-dispatch); QNAP is a LIVE article (WL-289, slug
+  qnap-photos-to-usb.html); Google Photos is STOPPED (repeated "Google Photos
+  is cloud, not USB" hits in the searches.md "Not a gap" section — do not
+  dispatch); Lightroom/Snapseed KILLED (Query 226, WL-278); Dropbox /
+  OneDrive / iCloud / MEGA / pCloud are LIVE articles. TerraMaster is queued
+  next after this row — not dispatched in this run.
+  Query 263 stays assigned to this row.
+- There are no near matches from other articles that cover the Asustor
+  download legs — the near match is our own qnap-photos-to-usb.html — the
+  sibling NAS article in the same series, a different, already-live article,
+  untouched — plus the generic transfer-photos-to-usb-automatically.html and
+  backup-photos-to-usb.html — all different, already-live articles,
+  untouched. Asustor also survives the WL-267 Synology kill test where
+  Synology failed: Synology's own help documents no Download control for
+  photos and names no on-disk folder, while Asustor's own AiData course
+  documents the Download control and the Download to control, and names the
+  default download folder, the Download directory setting, and the Downloaded
+  view, and the download saves a real file to the phone with a real folder
+  landing — a real file, not a cache, not a favourite — with the AiFoto 3
+  trap, the favourite trap, the share-link trap, the folder-by-folder limit,
+  the reachability rule, the Run in background default, and the SmartUpload
+  path stated, and the no-absolute-path caveat stated rather than hidden.
