@@ -30047,3 +30047,152 @@ unchanged (already "Back up photos & videos to a USB disk").
   trap, the favourite trap, the share-link trap, the folder-by-folder limit,
   the reachability rule, the Run in background default, and the SmartUpload
   path stated, and the no-absolute-path caveat stated rather than hidden.
+### 267. "Save Tutanota Mail photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 267 (WL-318).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a Tutanota photo, downloaded from an attachment in the Tuta Mail Android app
+  into the Downloads folder, onto a USB drive plugged into the phone, no
+  computer — with the download step stated (Tuta's own Android code: the
+  Download button on the attachment, documented as "Download a file from the
+  server to the Downloads folder"), the folder named honestly (Downloads —
+  the system Downloads collection on Android 10+, a randomly named
+  tutanota-dl- folder inside the system Download directory on Android 9 and
+  earlier — Tuta publishes no absolute path for the modern case, stated as
+  such, never invented), the Open-vs-Download trap stated (Open shows the
+  file, Download writes it), the inline-image trap stated (no attachment
+  card, no Download button; download-all covers non-inline attachments
+  only), the Tuta Drive trap stated (Save to Drive is a cloud save, Drive
+  still in closed beta, invite-only), the 25 MB size limit stated, and the
+  no-IMAP rule stated (the Tuta Mail app is the only route to the photos).
+- Gate: PASS, from Tuta's own Android sources, all read first-hand this run
+  (Nov 29, 2026). The step and the folder come from Tuta's own open-source
+  client code (github.com/tutao/tutanota, GPLv3) — Tuta's own support pages
+  document no attachment-download step at all, and the article says so
+  rather than dressing the code up as a help page.
+- Gate evidence, download step (Tuta's own code): the attachment bubble in
+  src/ui/AttachmentBubble.ts carries both an Open button and a Download
+  button (label "download_action"; Tuta's own English strings,
+  src/ui/translations/en.ts:626: "download_action": "Download"). The
+  downloader in src/applications/mail-app/mail/view/MailGuiUtils.ts:1184
+  states "Can Download: Web, Desktop, Android" — Android is a download
+  platform, not a view-only one. The shared file controller in
+  src/applications/common/file/FileController.ts:119 documents the routine
+  as "Download a file from the server to the Downloads folder." On Android
+  that routine calls putFileIntoDownloadsFolder for every downloaded file
+  (src/applications/common/file/FileControllerNative.ts:91-92, Android
+  branch). Tapping Download also sends a download-finished notification on
+  the phone (AndroidFileFacade.kt, sendDownloadFinishedNotification).
+- Gate evidence, folder (Tuta's own Android code):
+  app-android/tutashared/src/main/java/de/tutao/tutashared/file/AndroidFileFacade.kt:225,
+  putFileIntoDownloadsFolder: on Android 10 and later it inserts the file
+  into MediaStore.Downloads.EXTERNAL_CONTENT_URI with the file's name, size,
+  and MIME type and no RELATIVE_PATH — the file lands in the Downloads
+  collection itself, visible in the Files app under Downloads; on Android 9
+  and earlier it writes into Environment.getExternalStoragePublicDirectory
+  (Environment.DIRECTORY_DOWNLOADS) under a randomly named folder,
+  "tutanota-dl-" plus ten random hex characters, with the code's own comment:
+  "on Android < 10, the download location of attachments is predictable.
+  in the spirit of defense-in-depth we create a random dl directory inside
+  the system Download dir to make the loading of downloaded files impossible
+  in case of exploits that would trick the app into executing anything but
+  our assets." CAVEAT in the article: Tuta publishes no absolute Android
+  path for the modern case, and no help page names the folder at all — the
+  folder is stated as Tuta's own code names it, never invented, and stated
+  as code rather than as a first-hand test of the current app on a phone.
+- Gate evidence, name and rename (Tuta's own site, read first-hand this
+  run): Tuta's development page (tuta.com/blog/development-feature-list,
+  crawled 2026-11-29 14:35 UTC): "In 2023 we rebranded Tutanota to Tuta"
+  — the app is Tuta Mail (package de.tutao.tutanota, Play Store and F-Droid
+  listings, Android 8.0+, 1 GB free storage), the repository is still
+  github.com/tutao/tutanota, and the download folder is still tutanota-dl-.
+- Gate evidence, traps (Tuta's own sources): download-all exists per
+  message and excludes inline images — MailViewerViewModel.downloadAll()
+  downloads getNonInlineAttachments() only (inline images carry a cid and
+  are filtered out), each file written to Downloads individually, no ZIP
+  packing step in the path; Save to Drive exists in the same attachment
+  menu (AttachmentDownloader.saveToDrive) and Tuta Drive "was officially
+  launched in closed beta" in April 2026 (same development page: "Tuta
+  Drive released in closed beta with invite only") — a Drive save is a
+  cloud save, not a file on the phone. Size limit, Tuta's own support
+  (tuta.com/support/howto, read first-hand this run, crawled 2026-11-29
+  14:28 UTC): "The size of emails with attachments sent via Tuta is
+  limited to 25 MB at the moment." No third-party route, same support page:
+  "Tuta does not support the use of third-party email clients or the
+  protocols IMAP/POP3/SMTP as we cannot guarantee end-to-end encryption of
+  your data." — the Tuta Mail app is the only route to the photos. The
+  support page documents no attachment-download step: a page search for
+  "download" returns only desktop-app update downloads, and "attachment"
+  returns only the size limit and the encryption description. Decryption:
+  the development page lists "Automatic encryption of subject, body, and
+  attachments" and the save path is literally named downloadAndDecrypt —
+  the file in Downloads is the plain photo.
+- Search phrasings, scored live: phrasing 1, "Tuta Mail Android app
+  download attachment save where" (lead, this run, first-hand): the F-Droid
+  listing, the iThub directory page, and the Play Store listing — they say
+  the app exists, encrypts attachments, and can read from the SD card to
+  add attachments, and never say where a download lands — plus the UBports
+  thread (Ubuntu Touch, not Android) and APKMirror — no Tutanota-to-USB
+  guide. Phrasing 2, "Tutanota Android save attachment Downloads folder"
+  (lead, this run, first-hand): the UBports thread, Motorola's generic
+  Android help ("To save an attachment, in the email touch > Save. To view
+  saved attachments later, open the Downloads app." — Motorola's own mail
+  app, not Tuta's), Uptodown, the F-Droid listing, APKMirror — no guide.
+  Phrasing 3, site:tuta.com "download attachment Android Tutanota" (lead,
+  this run, first-hand): Tuta's support page, development-features page,
+  and product pages — none documents an attachment download step. The
+  supervisor's two phrasings this run agree: generic email-to-USB guides
+  plus Tuta directory and F-Droid listings, and the UBports thread is
+  Ubuntu Touch, not Android. No Tutanota-Mail-photos-to-USB guide exists on
+  any phrasing.
+- The one Tutanota-specific result, and why it confirms the gap: a 2019
+  UBports forum thread, "tutanota mail app — can't find downloaded
+  attachment on my phone" — "im using the tutanota mail app on my fp2.
+  when i click on the attachment, its loading but i cant find the files
+  anywhere." — and the answer is that the user was on Ubuntu Touch, where
+  the Tutanota web app could not download files at all until a later system
+  update ("you will find the downloaded file in home/.local/share/ name
+  tutanota webapp folder/downloads" is a Ubuntu Touch path, not an Android
+  one; "I've been trying to download from Tutanota mail and you can't
+  download files from Ut"). A different operating system and a different
+  decade — and the only first-hand report of a lost Tutanota download that
+  search returns, which is itself the gap: nobody has written the Android
+  version of this guide.
+- Own site: 0 "tutanota" matches in WORKLOG.md (whole file, 17,949 lines,
+  read this run at base 97ce988e — no row); 1 "tutanota" match in
+  searches.md (whole file, 30,049 lines, read this run at base 97ce988e) —
+  line 21917, the Query 266 Zoho kill entry's queue note ("Tutanota is
+  queued next after this row"), NOT in the "Not a gap" section (lines
+  5871–21715), so no kill. No "Query 267" in searches.md. No
+  docs/tutanota-photos-to-usb.html; 0 "tutanota-photos-to-usb" slugs in
+  feed.xml (228 items), sitemap.xml (232 urls), blog index, llms.txt,
+  llms-full.txt, searches.md, WORKLOG.md before writing; live URL 404
+  (tutanota-photos-to-usb.html, verified this run via the GitHub API —
+  contents endpoint returns Not Found at base 97ce988e). Never scored,
+  never killed. Tutanota Mail is the one major email app missing from the
+  series (Gmail + Outlook + Yahoo Mail + Proton Mail live). NOT a
+  re-dispatch: Signal is KILLED (WL-237, no native save — never
+  re-dispatch); AOL KILLED (WL-316, Query 265, no named folder); Zoho
+  KILLED (WL-317, Query 266, no named folder); Synology KILLED (WL-267,
+  Query 214 — no download step, no folder — never re-dispatch); TerraMaster
+  KILLED (WL-315, Query 264).
+  Query 267 stays assigned to this row.
+- There are no near matches from other articles that cover the Tutanota
+  download legs — the near matches are our own gmail-photos-to-usb.html,
+  outlook-photos-to-usb.html, yahoo-mail-photos-to-usb.html, and
+  proton-mail-photos-to-usb.html — the other email-app articles in the same
+  series, all different, already-live articles, untouched — plus the generic
+  transfer-photos-to-usb-automatically.html and backup-photos-to-usb.html —
+  all different, already-live articles, untouched. Tutanota also survives
+  the WL-265 Box kill test where Box failed, and the AOL/Zoho kill test
+  where both failed: Box's own help documents no Download control for
+  photos and names no on-disk folder, and AOL's and Zoho's own sources name
+  no on-phone destination folder for the app attachment download, while
+  Tuta's own Android code documents the Download button and the download-all
+  control, and names the Downloads folder — the system Downloads collection
+  on Android 10+, the tutanota-dl- folder inside the system Download
+  directory on Android 9 and earlier — and the download saves a real
+  decrypted file to the phone with a real Downloads landing — a real file,
+  not a cache, not a Drive save — with the Open-vs-Download trap, the
+  inline-image trap, the Drive-share trap, the 25 MB limit, the no-IMAP
+  rule, and the version split stated, and the code-not-help-page caveat
+  stated rather than hidden.
