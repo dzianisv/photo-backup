@@ -33135,3 +33135,199 @@ unchanged (already "Back up photos & videos to a USB disk").
   the phone-to-USB copy; the generic phone-to-USB guides and our own
   videos-to-usb article cover the copy half only. Query 287 stays assigned
   to this row.
+### 288. "Save Ring photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 288 (WL-339).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a Ring camera photo on Android, taken by Snapshot Capture, downloaded onto the
+  phone, onto a USB drive plugged into the phone, no computer — with the download
+  step stated (Ring's own Snapshot Capture article: "To download, tap the more
+  icon (•••)." — and "Tap Snapshot to download a snapshot or Download to download
+  the entire footage."), the destination stated honestly as your mobile device's
+  camera roll with NO folder named (Ring's own pages name no folder path at all —
+  no DCIM, no Ring folder, no Downloads folder — and the camera roll is the phone's
+  shared gallery, not a folder the picker points at), the still-photo half stated
+  (the snapshot is a 640 x 360 still frame taken at intervals, uploaded to the
+  cloud in batches of 15 minutes to 1 hour), the cloud corner stated (snapshots
+  kept up to 14 days, event videos up to 180 days — not a photo backup — and both
+  require a Ring subscription), the no-auto-download fact stated (no Ring support
+  page read for this article names an auto-download setting), and the bulk route
+  marked as the computer job it is (Ring's own videos article: multiple videos at
+  once only from ring.com, "downloaded to your computer as a .zip file" — and
+  Ring documents no card route at all).
+- Gate: PASS (Ring's own sources, read first-hand this run, Nov 30, 2026 —
+  see the gate note below). Ring's own sources name the download step AND the
+  destination as your mobile device's camera roll — a destination ON the phone,
+  the same class as Wyze's "phone's album or gallery", which passed, and stronger
+  than Arlo, whose manual names only the cloud library. But Ring names NO folder
+  path on its own pages: no DCIM, no Ring folder, no Downloads folder. So the
+  article states the destination as Ring names it (the camera roll) and checks by
+  file name and date in the gallery, never by a path or a folder it types. Unlike
+  Reolink, which DOES name a shared folder on the phone, Ring names nothing — so
+  there is NO From-picker route for just the Ring photos, and the article says so,
+  rather than claiming a test that never ran.
+- Gate note (verified from Ring's own sources + code at base 1061205 this
+  run): download step — Ring's own "Using Snapshot Capture in the Ring app"
+  article on Ring's own support site
+  (ring.com/au/en/support/articles/2e9q3/Using-Snapshot-Capture, "Viewing and
+  downloading snapshots", updated August 13, 2026, read first-hand this run,
+  crawled 2026-11-30 10:29 UTC): "To download, tap the more icon (•••)." — and
+  "Tap Snapshot to download a snapshot or Download to download the entire
+  footage." — and "If prompted, tap Allow to save to your mobile device's
+  camera roll." The same article, first-hand: "With Snapshot Capture, you can
+  see what's happening between motion activated events with reoccurring photo
+  snapshots taken throughout the day." — and "Snapshots are viewable on the
+  Event History Timeline in the Ring app. Snapshots cannot be viewed from the
+  Ring website." — and "This feature requires a compatible Ring subscription."
+  — and the footnote: "Snapshot Capture photos can be stored for up to 14 days
+  in the cloud, depending on your Ring subscription plan." The stills
+  themselves, first-hand (Ring's own "Timeline Security Snapshots Using
+  Snapshot Capture", ring.com/support/articles/yq913/Timeline-Security-Snapshots-Using-Snapshot-Capture,
+  updated August 26, 2026, read first-hand this run, crawled 2026-11-30 10:30
+  UTC): "Snapshot Capture takes still frame photos from your Video Doorbell or
+  Security Camera at selected time intervals, and uploads them to the Ring
+  cloud." — and "The snapshots are saved at 640 x 360." — and "Can I download
+  the snapshots? Yes, they can be downloaded to mobile devices." — and
+  "Snapshot Capture photos in the cloud can be stored up to 14 days." — and
+  "Snapshot Capture is a feature from the Event History Timeline, which is a
+  Ring mobile app-exclusive feature. You will be unable to view your Snapshots
+  from the Ring website or Ring desktop app." — and "If you disable this
+  feature, you will lose any previous snapshots that were stored in the cloud
+  and on the device." — and "Snapshots are uploaded and added to the timeline
+  in batches of 15 minutes to 1 hour." — and "while 24/7 Recording is enabled
+  on an eligible camera, Snapshot Capture is automatically turned off as it's
+  replaced by continuous video recording." — and the offline rule: "Your device
+  will continue to take snapshots at regular intervals and store the snapshots
+  in your device's local flash memory. Once your device goes back online,
+  snapshots stored locally on your device will be automatically uploaded to the
+  cloud." — and "Once the flash memory's storage limit has been reached, the
+  oldest snapshots will be overwritten by newer ones." The video download,
+  first-hand (Ring's own "Managing your Ring videos",
+  ring.com/au/en/support/articles/6shp7/Sharing-Unsharing-and-Deleting-Your-Ring-Videos,
+  updated August 13, 2026, read first-hand this run, crawled 2026-11-30 10:29
+  UTC): "You can download one video clip at a time from the Ring app, or
+  download multiple videos at once from your account on ring.com." — and "Your
+  Ring motion event videos in the cloud are stored, up to 180 days from
+  recording." — and "Reviewing recorded video on your Ring cameras and
+  doorbells requires a Ring subscription. Only events that occur after you have
+  subscribed will be recorded." — and the browser bulk route: "Videos are time
+  stamped and downloaded to your computer as a .zip file. Once unzipped, each
+  .mp4 file can be opened and viewed individually." Ring's own pages name NO
+  folder path: no DCIM, no Ring folder, no Downloads folder is named anywhere
+  in the three support articles read first-hand this run. PROVENANCE NOTES: (1)
+  The "saved to your phone's gallery" landing spot is third-party reporting
+  (pocket-lint, "How to download and save your Ring Video Doorbell footage":
+  "the video file will be saved to your phone's gallery") — labelled as such,
+  and it matches Ring's own camera-roll wording. (2) The "one video at a time
+  on the phone" limit is third-party reporting (digitaltrends, "How to save
+  Ring Doorbell video without a subscription": "After the video is downloaded,
+  you'll find it either in your Photos app (Apple users) or Files app (Android
+  users). Note: You can only download one video at a time on the phone.") —
+  labelled as such, and it matches Ring's own "one video clip at a time from
+  the Ring app". (3) The live-view snapshot-button step is third-party
+  reporting (guru-picks, "How to take and use ring doorbell screenshots
+  effectively") — labelled as such, and Ring's own pages document no live-view
+  Take Photo button, so the article does not present one as Ring's step. (4)
+  Ring's own pages name no card route at all — no microSD card in the camera,
+  no card-reader step — so the article names none, and the bulk route is the
+  browser .zip, a computer job.
+- Limits: the snapshot is one download at a time, from the timeline only; Ring
+  documents no select-all for snapshots and no auto-download setting, so a
+  snapshot waits in the cloud until you download it by hand. The snapshot is a
+  640 x 360 still frame, not a full-resolution camera photo. Snapshot Capture
+  requires a compatible Ring subscription, and reviewing recorded video requires
+  one too — without a subscription there are no snapshots and no recorded events
+  to download at all. The cloud keeps snapshots for up to 14 days and event
+  videos for up to 180 days, and a cloud recording is not a file on the phone —
+  it is not a photo backup. Turning on 24/7 Recording switches Snapshot Capture
+  off automatically, so a camera on continuous recording takes no snapshots at
+  all. Disabling Snapshot Capture loses the previous snapshots stored in the
+  cloud and on the device. Snapshots upload in batches of 15 minutes to 1 hour,
+  so a snapshot taken minutes ago may not be in the timeline yet. A snapshot
+  that shows in the timeline is in the cloud — the timeline is the cloud list —
+  but may not be on the phone, so the gallery check is the only proof the
+  default run sees it. The browser bulk route is for event videos only, as a
+  .zip to a computer — snapshots download to mobile devices, one at a time, in
+  the app. A download that arrives under a generic name is checked by date, not
+  by name. A snapshot that only shows in the timeline may still need
+  downloading — the end-to-end coverage of camera-roll-only saves is untested.
+- Honest centre (verified from Ring's own sources + code at base 1061205
+  this run): a Ring photo is not on the phone until the Ring app downloads it
+  — and viewing the camera in the app is viewing the live feed, not a file on
+  the phone. The snapshot is the still Snapshot Capture took — a 640 x 360
+  frame taken at intervals, uploaded to the cloud in batches — and the download
+  is the step that pulls it out of the cloud: tap the more icon, tap Snapshot,
+  and it lands in your mobile device's camera roll, as Ring names it. Unlike
+  Arlo, which names only the cloud library, Ring DOES name a destination on the
+  phone — the camera roll — so the gallery check is stronger here: Ring itself
+  says the download lands in "your mobile device's camera roll". Unlike
+  Reolink, which names the Reolink folder in internal storage, Ring names NO
+  folder on the phone — so there is NO From-picker route for just the Ring
+  photos, and the article says so, rather than claiming a test that never ran.
+  The download is the step that gets a cloud snapshot onto the phone — more
+  icon, Snapshot — and the gallery check is the proof it landed as a file.
+  Unlike Wyze, Ring takes no still you tap yourself — there is no live-view Take
+  Photo button in Ring's own pages — so the "photos" in the title are the
+  Snapshot Capture interval stills, and the article says so, rather than
+  inventing a button. Sharing sends a downloaded snapshot out of the app — it
+  does not save it; there is no auto-download setting to enable; the cloud is
+  snapshots that expire in 14 days and videos that expire in 180 days, not a
+  photo backup. The default run covers a downloaded Ring snapshot that shows in
+  the gallery — MediaStore read, no folder filter (app/src/main/java/dev/dzianisv/snapdisk/backup/PhotoQuery.kt:38-60,
+  selection null :60, DATE_TAKEN with DATE_MODIFIED fallback :56-58) — stated
+  WL-246 form, conditional, not asserted outright. The picker route that does
+  exist keeps recognised photo and video extensions (isMediaName :125,
+  extensions incl .jpg :132 and .mp4 :136) and walks the picked tree
+  (PhotoQuery.kt:91, :97) from the system folder picker
+  (MainActivity.kt:62, :71). Pro $9.99 once (ProPrefs.kt:40), 5 GB free per
+  run (:42), no INTERNET (0 in manifest), no WAKE_LOCK (0 in manifest),
+  minSdk 24 (app/build.gradle.kts:12), applicationId dev.dzianisv.snapdisk
+  (:11), versionName 0.1.3 (:15). No install count for SnapDisk (none
+  exists); no VaultDrive price in the article (comparison link only).
+  Screen-off continuation under battery saver UNVERIFIED — no WakeLock code
+  in the repo (0 WAKE_LOCK matches, verified this run via code search) —
+  stated in TL;DR + "What to avoid" (WL-182 form); no end-to-end Ring-download
+  backup test exists, marked Untested.
+- Evidence: gap verified with three phrasings (lead, this run, first-hand)
+  plus the supervisor's claim-check phrasings — phrasing 1, "save Ring camera
+  photos to USB from Android" (lead, this run, first-hand): generic
+  phone-to-USB guides (thedroidguy, pixoneye), our own articles, one Play
+  Store app (Photos to USB: OTG Backup), Ring's own Snapshot Capture page —
+  no joined guide; phrasing 2, "Ring app downloaded snapshots where saved
+  phone gallery folder" (lead, this run, first-hand): third-party download
+  guides (pocket-lint, digitaltrends, guru-picks) plus Ring's own Snapshot
+  Capture and Timeline Snapshots pages — the download step and the camera roll
+  live in Ring's own support pages, not in any guide, and no guide joins them
+  to a USB drive; phrasing 3, "transfer Ring camera snapshots to USB flash
+  drive Android phone" (lead, this run, first-hand): generic OTG guides
+  (askfilo, eyefi, compsmag), our own SD-card article — no Ring mention at
+  all, no joined guide; the supervisor's claim-check phrasings (verified
+  pre-check this run): "save Ring camera photos to USB from Android" — only
+  our own articles plus generic OTG guides — and "transfer Ring camera
+  snapshots to USB flash drive Android phone" — Ring's own pages stop at the
+  camera roll, no USB leg. No Ring-photos-to-USB guide exists on any phrasing.
+  Own site (lead, this run, first-hand — not only the supervisor's pre-check):
+  0 "ring" word-boundary hits in WORKLOG.md (whole file, 18,232 lines, read
+  this run at base 1061205); 0 "ring" word-boundary hits in searches.md (whole
+  file, 33,137 lines, read this run at base 1061205 — including the "Not a gap"
+  section, from line 5871, 0 hits there too, read, no kill — the substring
+  "ring" appears only inside passing words such as during, triggering and
+  sharing, never as the brand); 0 "ring-photos-to-usb" slugs in feed.xml (241
+  items), sitemap.xml (245 urls), blog index, llms.txt, llms-full.txt,
+  searches.md, WORKLOG.md before writing; live URL 404
+  (ring-photos-to-usb.html, verified this run via curl, HTTP 404); no
+  docs/ring-photos-to-usb.html. Article file:
+  docs/ring-photos-to-usb.html. Never scored, never killed. Ring is the
+  fourth security camera in the series (the dashcam frame is closed: DJI
+  LIVE, WL-296; GoPro LIVE, WL-295; Insta360 LIVE, WL-308; 70mai LIVE,
+  WL-328; Nexar LIVE, WL-329; DDPAI LIVE, WL-331; Viofo LIVE, WL-332;
+  Thinkware LIVE, WL-333; Autel + Parrot + Skydio + Garmin KILLED — no
+  step, no folder; the mirrorless-camera frame is closed: Nikon + Sony
+  live; Canon, Fujifilm, Lumix, OM System, Leica, Ricoh/Pentax,
+  Hasselblad killed; Reolink LIVE, WL-334, first security camera; Arlo
+  LIVE, WL-335, second security camera; Wyze LIVE, WL-338, third security
+  camera; Eufy KILLED, Query 285, WL-336 — video-only, no photo step, no
+  folder; Blink KILLED, Query 286, WL-337 — no photo step, no folder in
+  Blink's own sources). NOT a re-dispatch: the security-camera frame is the
+  camera-to-phone save, not the phone-to-USB copy; the generic phone-to-USB
+  guides and our own videos-to-usb article cover the copy half only. Query
+  288 stays assigned to this row.
