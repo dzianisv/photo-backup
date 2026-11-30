@@ -22816,6 +22816,118 @@ demand is read off competitor install velocity instead (see
   not re-dispatch.
 
 ## Winners and what changed
+- "save Moultrie photos to USB from Android" /
+  "transfer Moultrie trail camera photos to USB drive Android phone"
+  (briefed as Query 294, Nov 30, 2026): NOT a gap — KILLED Nov 30, 2026
+  (WL-345). Gate FAIL: Moultrie's own sources name the transfer step but
+  name NO on-phone destination for the transferred photo. The app route
+  (the Moultrie App receives the camera's photos; the FAQ names "send
+  images directly to your smartphone" and "download the content they
+  capture") never says where on the phone a saved photo lands — no
+  camera roll, no phone gallery, no photo app, no folder, no DCIM —
+  and the only "gallery" Moultrie names is the app's own in-app Gallery,
+  which the web app serves on a desktop browser too, so it cannot be
+  the phone's gallery. Without a named on-phone destination there is no
+  honest centre: the article cannot say where a saved Moultrie photo is
+  on the phone, so it cannot say which file SnapDisk should copy.
+  Gate evidence (verified first-hand this run, Nov 30, 2026): Moultrie's
+  own FAQ: Cellular Trail Camera Plans (moultrie.com, read first-hand
+  this run, crawled 2026-11-30 16:30 UTC): "cellular camera plans allow
+  you to send images directly to your smartphone." — and "With Moultrie
+  Mobile, you can access your photos through our convenient smartphone
+  app." — and "The Moultrie Mobile app has everything you need to
+  monitor your cameras and download the content they capture, and it's
+  all free of charge!" — and "Free cloud storage for images." — the
+  download step, with the photos landing in the app and in Moultrie's
+  cloud, not in a named place on the phone. Moultrie's own How Does
+  Moultrie Mobile Work? (moultrie.com, read first-hand this run,
+  crawled 2026-11-30 16:30 UTC): "Our cameras store your images and
+  videos on an SD card or internal memory and transmit it to your
+  mobile device through the Moultrie Mobile app." — and "We can send
+  between 100 to an unlimited number of images and one to 50 videos
+  straight to your phone every month." — sent to the phone, into the
+  app; no folder named. Moultrie's own General FAQs (moultrie.com/faqs,
+  read first-hand this run, crawled 2026-11-30 16:31 UTC): "Images and
+  videos from your Moultrie cameras are delivered directly to the
+  Moultrie App on iOS or Android. You can also pull them up on any
+  desktop browser through the web app. Everything organizes into your
+  gallery automatically, so your photos are easy to find when you need
+  them." — "gallery" in the same breath as the app and the desktop web
+  app; and "everything runs through a single Moultrie App login. One
+  gallery, one map, all your cameras and feeders in one place." — and
+  "The Moultrie web app gives you full-resolution photos and videos,
+  camera management, and your full gallery and maps from any desktop
+  browser." — a desktop browser has no phone gallery: the gallery is
+  Moultrie's cloud/app gallery, not an on-phone destination. The same
+  page: "Images and videos are stored on the camera and transmitted
+  directly to the Moultrie App." Moultrie's own Take a Tour of the New
+  Moultrie Mobile Gallery (moultrie.com, read first-hand this run,
+  crawled 2026-11-30 16:33 UTC): "The Gallery is the main attraction in
+  the Moultrie Mobile app" — the Gallery is in-app by Moultrie's own
+  definition; its Library, Collections, Albums and Favorites are
+  in-app views. Moultrie's own The App page (moultrie.com/the-app,
+  read first-hand this run, crawled 2026-11-30 16:34 UTC): "HIGH
+  RESOLUTION — Download stunning HD images and full video clips to
+  relive the moment with crystal-clear clarity." — a download step with
+  no destination named; and "GALLERY FILTERS — Find your buck in
+  seconds by filtering your gallery" — the in-app gallery again.
+  Moultrie's own EDGE cellular trail camera owner's manual (Moultrie's
+  own document, read via the manuals.plus mirror in the search results
+  this run): "In the Moultrie Mobile app, go to GALLERY, then pull down
+  to refresh and see your photo." — and "All uploaded pictures and
+  videos can be viewed and managed in the Moultrie Mobile app, even if
+  they have been cleared from the camera's memory." — viewed and
+  managed in the app; no save-to-phone step. A search of Moultrie's own
+  site and support knowledge base for "save to your phone" / "camera
+  roll" / "phone's gallery" returns no Moultrie-owned hit naming a
+  phone destination (the support search this run returned only the
+  General FAQs, manual mirrors, and third-party listings).
+  Contrast with the live rows: Meta's own pages say "Media is
+  transferred to your phone's photo app and is automatically removed
+  from your glasses during import" (Ray-Ban Meta WL-340, Oakley Meta
+  WL-341) and Rokid's own help centre says "Media is transferred to
+  your phone's photo app" (WL-342); Wyze names "phone's album or
+  gallery", Ring names "mobile device's camera roll", Reolink names a
+  shared folder on the phone. Moultrie has no equivalent sentence
+  anywhere in its own sources.
+  Third-party does NOT pass the gate, and no third-party source read
+  this run names a phone folder for a Moultrie save either: the
+  Softonic Moultrie Mobile listing (read in the search results this
+  run) says only "Download high-resolution images of those big-buck
+  pics you'll receive on the app." — download, no destination; its
+  permission list (WRITE_EXTERNAL_STORAGE) is a permission, not a
+  destination. No forum, review, or download-site source read this run
+  names a phone gallery, camera roll, folder, or DCIM for a Moultrie
+  save.
+  Search phrasings (first-hand this run): phrasing 1, "site:moultrie.com
+  download photos save to phone gallery Moultrie Mobile app" —
+  Moultrie's own FAQ, How-It-Works, The App, Gallery and free-tools
+  pages — no joined Moultrie-photos-to-USB guide; phrasing 2,
+  "support.moultriemobile.com save download photos phone gallery camera
+  roll" — Moultrie's own General FAQs, manual mirrors, third-party
+  listings — no joined guide. The supervisor's pre-check phrasings
+  found the same: Moultrie's own FAQ names "download the content they
+  capture" and "send images directly to your smartphone" but the
+  destination is unnamed in the snippets. No dedicated
+  Moultrie-photos-to-USB guide exists on any phrasing — but the gate
+  fails first, so the absence of a guide does not save it.
+  Own site: 0 "moultrie" hits in WORKLOG.md (whole file, 18,276 lines,
+  read this run at base e46124958c4e); 0 "moultrie" hits in searches.md
+  (whole file, 34,254 lines, read this run at base e46124958c4e —
+  including the "Not a gap" section, lines 5871–22817, read, no kill);
+  0 "moultrie" hits in feed.xml (245 items) and sitemap.xml (249 urls),
+  read this run; live slug moultrie-photos-to-usb.html 404 (curl, this
+  run, HTTP 404); no docs/moultrie-photos-to-usb.html. Never scored,
+  never killed. Moultrie is the second trail-camera name tested
+  (SPYPOINT KILLED, WL-344, Query 293, first). NOT a re-dispatch: the
+  trail-camera frame is the camera-to-phone save, not the phone-to-USB
+  copy; the generic phone-to-USB guides and our own videos-to-usb
+  article cover the copy half only. Query 294 stays unassigned.
+  Un-kill only if Moultrie documents a photo download/save step in the
+  Moultrie App AND names the on-phone destination (gallery, camera
+  roll, photo app, or folder), and no current guide joins the query. Do
+  not re-dispatch.
+
 
 Winners: "photos to usb", "photo backup to usb" (tied top),
 "usb photo backup" (supporting). Title unchanged — it already
