@@ -33549,3 +33549,256 @@ unchanged (already "Back up photos & videos to a USB disk").
   glasses-to-phone import, not the phone-to-USB copy; the generic phone-to-USB
   guides and our own videos-to-usb article cover the copy half only. Query
   289 stays assigned to this row.
+### 290. "Save Oakley Meta photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 290 (WL-341).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  an Oakley Meta photo on Android, taken on the glasses, imported onto the
+  phone, onto a USB drive plugged into the phone, no computer — with the import
+  step stated (Oakley's own FAQ: "Enable Bluetooth on your phone and pair your
+  glasses and phone via the Meta AI app" — and "Tap the circular download
+  button in the lower right hand corner of the app home screen, which shows how
+  many captures are available for download."), the destination stated honestly
+  as your phone's photo app with NO folder named (Oakley's own FAQ: "save them
+  to your phone's camera roll or gallery" — and Meta's own pages name no folder
+  path at all — no DCIM, no Meta AI folder, no Downloads folder — and the
+  phone's photo app is the phone's shared gallery, not a folder the picker
+  points at), the capture scope stated (press the capture button once and the
+  glasses store the photo until you import it; press and hold for a 30-second,
+  60-second or 3-minute video, default 30 seconds; JPEG on Android, MP4 video),
+  the import-removes fact stated (the import removes the photo from the
+  glasses, so the phone copy is the only copy after the import — and deleting in
+  the Meta AI app deletes it from the phone's photo app too), the cloud corner
+  stated (voice sharing sends the photo to Meta's cloud, kept 30 days then
+  automatically deleted; a photo asked about to Meta AI is stored and used to
+  train Meta AI with trained reviewers — and no subscription is needed for any
+  of it, unlike Ring), the auto-import fact stated (on by default on Android 13
+  and later, off until turned on below that), and the bulk route marked as the
+  computer job it is (import to the phone first, then copy to a computer the way
+  you would any photo — and Meta documents no card route at all).
+- Gate: PASS (Oakley's own sources + Meta's own sources, read first-hand this
+  run, Nov 30, 2026 — see the gate note below). Oakley's own FAQ names the
+  import step AND the destination as your phone's camera roll or gallery — a
+  destination ON the phone, the same class as Wyze's "phone's album or gallery"
+  and Ring's "mobile device's camera roll", which passed, and stronger than
+  Arlo, whose manual names only the cloud library. But Oakley and Meta name NO
+  folder path on their own pages: no DCIM, no Meta AI folder, no Downloads
+  folder. So the article states the destination as Oakley and Meta name it (the
+  phone's photo app) and checks by file name and date in the gallery, never by
+  a path or a folder it types. Unlike Reolink, which DOES name a shared folder
+  on the phone, Meta names nothing — so there is NO From-picker route for just
+  the Oakley Meta photos, and the article says so, rather than claiming a test
+  that never ran.
+- Gate note (verified from Oakley's own sources + Meta's own sources + code at
+  base 41950785 this run): import step — Oakley's own "Learn About Oakley
+  Performance Meta AI Glasses" FAQ on Oakley's own site
+  (oakley.com/en-se/oakley-meta-faq, read first-hand this run, crawled
+  2026-11-30 12:28 UTC): "Enable Bluetooth on your phone and pair your glasses
+  and phone via the Meta AI app" — and "Tap the circular download button in the
+  lower right hand corner of the app home screen, which shows how many captures
+  are available for download." — and "For things that require a fast connection
+  to download, like import and firmware updates, your glasses will temporarily
+  connect to their internal Wi-Fi network." The same step from Meta's own "How
+  to share photos and videos with AI glasses" page on Meta's own help site
+  (meta.com/help/ai-glasses/683425686669295/, read first-hand this run,
+  crawled 2026-11-30 11:18 UTC): "You can share photos and videos you capture
+  with your glasses from the Meta AI mobile app. Before sharing media, it must
+  be imported from your glasses." — and "Importing transfers media you capture
+  from your glasses to your phone's photo app using the Meta AI mobile app." —
+  and "To manually import media: 1. Ensure you have enabled Bluetooth on your
+  phone and paired your glasses and phone using the Meta AI mobile app. 2. From
+  the Meta AI mobile app, tap Glasses in the top right. 3. If you have
+  unimported captures on your glasses, an Import button will appear next to
+  Photos. Tap Import to begin importing media." The destination, first-hand
+  (same Oakley FAQ): "Once you're in the Meta AI app, select a photo or video
+  and tap on the share icon. You'll see different ways to share your captures
+  or save them to your phone's camera roll or gallery." The import-removes fact,
+  first-hand (Meta's own "How media storage works with AI glasses and the Meta
+  AI mobile app", meta.com/help/ai-glasses/1427588664906909/, read first-hand
+  this run, crawled 2026-11-30 09:48 UTC): "Media is removed from your glasses
+  and saved to your phone's photos app after importing." — and "Media in the
+  Meta AI mobile app Photos is displayed by accessing your phone's photo app
+  with your permission." — and "Deleting media from the Meta AI mobile app
+  deletes the media from your phone's photo app." — and Meta's own "How to
+  capture photos and videos with AI glasses"
+  (meta.com/help/ai-glasses/272319252352130/, read first-hand this run,
+  crawled 2026-11-30 10:01 UTC): "Media is transferred to your phone's photo
+  app and is automatically removed from your glasses during import." — and the
+  formats: "Photo: JPEG (Android) / HEIC (iOS)" — and "Video: MP4 (Android) /
+  HEVC (iOS)." — and the models: "Ray-Ban Meta, Oakley Meta HSTN and Meta
+  Glasses" and "Oakley Meta Vanguard glasses". The auto-import, first-hand
+  (Meta's own "How to use auto-import with the Meta AI mobile app",
+  meta.com/help/ai-glasses/1510723473009423/, read first-hand this run,
+  crawled 2026-11-30 11:48 UTC): "The Meta AI mobile app automatically
+  transfers media captures from your glasses to your phone's photo app with
+  auto-import. Auto-import is on by default for Android (13+) and iOS phones."
+  — and "Auto-import will occur when your glasses are switched on and are in
+  the charging case or their hinges are closed, and your phone's Bluetooth and
+  Wi-Fi are on." The destination confirmed a second way, first-hand (Meta's own
+  visual-data page, meta.com/help/ai-glasses/1381548946634724/, read first-hand
+  this run, crawled 2026-11-30 09:27 UTC): "These photos and videos are stored
+  privately on your glasses, and you choose when to import them to your phone.
+  Once imported, they're saved to your phone's gallery just like any other
+  photo or video you may take." The cloud corner, first-hand (Meta's own "Learn
+  more about cloud media on AI glasses",
+  meta.com/help/ai-glasses/734190441863923/, read first-hand this run,
+  crawled 2026-11-30 10:25 UTC): "Certain features, like sharing from your
+  glasses using your voice ("Hey Meta, send a photo"), may require sending your
+  photos and videos to Meta's cloud for processing and temporary storage. Your
+  media will be temporarily stored in the cloud for 30 days before being
+  automatically deleted." — and the AI-processing line, first-hand (same Oakley
+  FAQ): "When you ask Meta AI questions about what you're looking at, your
+  glasses will send a photo to Meta's cloud to be processed with AI." — and
+  "All photos processed with AI are stored and used to improve Meta products,
+  and will be used to train Meta's AI with help from trained reviewers." The
+  Import-button conditions, first-hand (same Oakley FAQ): "The Import button
+  should be visible if the glasses are paired with the app, the glasses are on,
+  the phone's Wi-FI and Bluetooth are on, and there are pending captures." — and
+  "If the Import button is not visible, try restarting the glasses (turn them
+  off, then turn them on) and restarting the app. If this also doesn't solve the
+  issue, try unpairing and re-pairing the glasses and make sure they are are not
+  paired to another phone." The models and the capture button, first-hand (same
+  Oakley FAQ): "OAKLEY META HSTN — The power ON/OFF switch is located on the
+  left inner arm of the glasses, near the hinge." — and "OAKLEY META Vanguard —
+  The power button is located on the underside of the left arm." — and "To take
+  a photo, press the capture button once." — and "To record a video, press and
+  hold the capture button to record a 30-second, 60-second or 3-minute video.
+  Press again to stop recording. The default video length is 30 seconds, but it
+  can be extended to 3 minutes in Meta AI app settings." The battery and the
+  deadline, first-hand (same Oakley FAQ): "With a full charge of the glasses you
+  can do many things: ... Capture and transfer about 1200 photos" — and "A fully
+  charged case provides 5 additional frame charges." — and "Push Notifications
+  are used for sending important information about your glasses to your phone's
+  lock screen, like low storage warnings." The Smart Crop fact, first-hand (same
+  Oakley FAQ): "The Smart Crop feature allows your glasses to correct pictures
+  automatically by cropping the image where there is a partial occlusion (hats
+  or hair) and adjusting the lighting. Smart Crop is applied by default to media
+  imported to the Meta AI app". Oakley's own pages name NO folder path: no
+  DCIM, no Meta AI folder, no Downloads folder is named anywhere in the Oakley
+  FAQ or the six Meta sources read first-hand this run. RESOLUTION HONESTY:
+  Oakley's own FAQ contains no "3K" and no "megapixel" (both searched
+  first-hand this run, 0 hits) — so the article states no video resolution and
+  no photo megapixel figure at all; 3K appears only in Oakley Meta's own
+  Instagram posts and in third-party guides, not on Oakley's own pages, and it
+  stays out. NO factory-reset claim in this article: Oakley's own FAQ contains
+  no "factory reset" (searched first-hand this run, 0 hits) — the Ray-Ban
+  factory-reset quote does not transfer, so the article uses Oakley's own
+  low-storage warning instead. PROVENANCE NOTES: (1) The "Meta AI folder"
+  landing spot is third-party reporting (arcompare, "How to Get Photos Off Meta
+  Glasses": "The photos and videos move to your phone's gallery, into a folder
+  called Meta AI, and are deleted from the glasses." — and oxivue, "Meta Glasses
+  App") — labelled as such, and it matches Meta's own phone's-photo-app wording
+  only in the gallery half, not in the folder name — so the article does not
+  present the folder as Meta's step and builds no picker route on it. (2) The
+  "copy them to a computer the way you would any photo" bulk route is
+  third-party reporting (arcompare) — labelled as such, and it matches Meta's
+  own import-to-phone wording. (3) The fixed-internal-storage, no-card-route
+  fact is third-party reporting (umatechnology, "Meta AI glasses storage") —
+  labelled as such, and Meta's own pages document no card route at all — no
+  microSD card in the glasses, no card-reader step — so the article names none,
+  and the bulk route is the phone copy, a computer job. (4) The capture itself
+  is Oakley's own words: Oakley's own FAQ, "To take a photo, press the capture
+  button once."
+- Limits: the import is one tap per pending batch; Meta documents no select-all
+  for captures and no whole-glasses step, so glasses with fifty moments are one
+  Import tap for the batch, and there is no step in this article that turns it
+  into a folder. Auto-import is on by default only on Android 13 and later; on
+  Android 12 and earlier it is off until turned on in Settings, App Settings,
+  Gallery — so a capture waits on the glasses until you import it by hand. The
+  import removes the photo from the glasses, so the phone copy is the only copy
+  after the import — and deleting in the Meta AI app deletes it from the phone's
+  photo app too. Voice sharing sends the photo to Meta's cloud first, kept 30
+  days then automatically deleted; a photo asked about to Meta AI is stored and
+  used to train Meta AI with trained reviewers. No subscription is needed for
+  the import, the cloud media, or the AI processing — unlike Ring, whose
+  snapshots require one. A capture that shows in the app's Photos view is a view
+  of the phone's photo app, not a separate file — the gallery check is the only
+  proof the default run sees it. The bulk route is for photos already on the
+  phone, copied to a computer the way you would any photo — captures still on
+  the glasses never land on the computer at all. The glasses warn you when
+  their storage runs low, and a full charge captures and transfers about 1200
+  photos — import the captures that matter before the warning. An import that
+  arrives under a generic name is checked by date, not by name. A capture that
+  only shows in the app may still need importing — the end-to-end coverage of
+  photo-app-only imports is untested.
+- Honest centre (verified from Oakley's own sources + Meta's own sources + code
+  at base 41950785 this run): an Oakley Meta photo is not on the phone until
+  the Meta AI app imports it — and taking a photo with the glasses is taking it
+  onto the glasses, not onto the phone. The capture is the photo the glasses
+  took — press the capture button once — and the import is the step that moves
+  it off the glasses: tap Glasses in the top right, tap Import next to Photos,
+  and it lands in your phone's photo app, as Meta names it. Unlike Arlo, which
+  names only the cloud library, Meta DOES name a destination on the phone — the
+  phone's photo app — so the gallery check is stronger here: Meta itself says
+  the import lands in "your phone's photo app". Unlike Reolink, which names the
+  Reolink folder in internal storage, Meta names NO folder on the phone — so
+  there is NO From-picker route for just the Oakley Meta photos, and the article
+  says so, rather than claiming a test that never ran. The import is the step
+  that gets a glasses capture onto the phone — Glasses, Import — and the gallery
+  check is the proof it landed as a file. Unlike Ring, Meta takes the photo you
+  tap yourself — press the capture button once — and unlike Ring, there is no
+  subscription behind the import at all. Sharing sends an imported photo out of
+  the app — it does not save it; voice sharing sends it to Meta's cloud first,
+  kept 30 days; auto-import is on by default on Android 13 and later, so a
+  photo may already be on the phone without a tap; the import removes the
+  glasses' copy, so the phone copy is the only copy after it. The default run
+  covers an imported Oakley Meta photo that shows in the gallery — MediaStore
+  read, no folder filter (app/src/main/java/dev/dzianisv/snapdisk/backup/PhotoQuery.kt:38-60,
+  selection null :60, DATE_TAKEN with DATE_MODIFIED fallback :56-58) — stated
+  WL-246 form, conditional, not asserted outright. The picker route that does
+  exist keeps recognised photo and video extensions (isMediaName :125,
+  extensions incl .jpg :132 and .mp4 :136) and walks the picked tree
+  (PhotoQuery.kt:90, :97) from the system folder picker
+  (MainActivity.kt:168, :169). Pro $9.99 once (ProPrefs.kt:40), 5 GB free per
+  run (:42), no INTERNET (0 in manifest), no WAKE_LOCK (0 in manifest),
+  minSdk 24 (app/build.gradle.kts:12), applicationId dev.dzianisv.snapdisk
+  (:11), versionName 0.1.3 (:15). No install count for SnapDisk (none
+  exists); no VaultDrive price in the article (comparison link only).
+  Screen-off continuation under battery saver UNVERIFIED — no WakeLock code in
+  the repo (0 WAKE_LOCK matches, verified this run via code search) — stated in
+  TL;DR + "What to avoid" (WL-182 form); no end-to-end Oakley Meta import
+  backup test exists, marked Untested.
+- What the search results actually offer: three phrasings, scored live this
+  run, plus the supervisor's claim-check phrasings. Phrasing 1, "save Oakley
+  Meta photos to USB from Android" (lead, this run, first-hand): Oakley's own
+  Meta FAQ plus Oakley Meta's own Instagram posts plus social posts — no joined
+  guide. Phrasing 2, "Oakley Meta app imported photos where saved phone gallery
+  folder" (lead, this run, first-hand): third-party import guides (arcompare,
+  oxivue) plus Meta's own help pages (media storage, capture, visual data) plus
+  Oakley's own FAQ — the import step and the phone's photo app live in Oakley's
+  and Meta's own pages, not in any guide, and no guide joins them to a USB
+  drive. Phrasing 3, "transfer Oakley Meta glasses photos to USB flash drive
+  Android phone" (lead, this run, first-hand): third-party storage guides
+  (umatechnology) plus the Meta community import thread plus Meta's own capture
+  help page plus our own transfer-photos-to-usb-automatically article — no
+  Oakley-Meta-photos-to-USB guide at all, no joined guide. The supervisor's
+  claim-check phrasings: "save Oakley Meta photos to USB from Android" —
+  Oakley's own FAQ says "save them to your phone's camera roll or gallery" —
+  and "transfer Oakley Meta glasses photos to USB flash drive Android phone" —
+  Oakley's and Meta's own pages stop at the phone's photo app, no USB leg. No
+  Oakley-Meta-photos-to-USB guide exists on any phrasing. Own site (lead, this
+  run, first-hand — not only the supervisor's pre-check): 0 "oakley"
+  word-boundary hits in WORKLOG.md (whole file, 18,254 lines, read this run at
+  base 41950785); 0 "oakley" word-boundary hits in searches.md (whole file,
+  33,551 lines, read this run at base 41950785 — including the "Not a gap"
+  section, from line 5871 to end of file, 0 hits there too, read, no kill —
+  checked for oakley, smart glasses, Meta AI app and Meta glasses, all 0); 0
+  "oakley-meta-photos-to-usb" slugs in feed.xml (243 items), sitemap.xml (247
+  urls), blog index, llms.txt, llms-full.txt, searches.md, WORKLOG.md before
+  writing; live URL 404 (oakley-meta-photos-to-usb.html, verified this run via
+  curl, HTTP 404); no docs/oakley-meta-photos-to-usb.html. Article file:
+  docs/oakley-meta-photos-to-usb.html. Never scored, never killed. Oakley Meta
+  is the second smart glasses / AI glasses in the series (Ray-Ban Meta LIVE,
+  WL-340, Query 289, is the first; the dashcam frame is closed: DJI LIVE,
+  WL-296; GoPro LIVE, WL-295; Insta360 LIVE, WL-308; 70mai LIVE, WL-328; Nexar
+  LIVE, WL-329; DDPAI LIVE, WL-331; Viofo LIVE, WL-332; Thinkware LIVE, WL-333;
+  Autel + Parrot + Skydio + Garmin KILLED — no step, no folder; the mirrorless-
+  camera frame is closed: Nikon + Sony live; Canon, Fujifilm, Lumix, OM System,
+  Leica, Ricoh/Pentax, Hasselblad killed; Reolink LIVE, WL-334, first security
+  camera; Arlo LIVE, WL-335, second security camera; Wyze LIVE, WL-338, third
+  security camera; Ring LIVE, WL-339, fourth security camera; Eufy KILLED,
+  Query 285, WL-336 — video-only, no photo step, no folder; Blink KILLED, Query
+  286, WL-337 — no photo step, no folder in Blink's own sources). NOT a
+  re-dispatch: the smart-glasses frame is the glasses-to-phone import, not the
+  phone-to-USB copy; the generic phone-to-USB guides and our own
+  videos-to-usb article cover the copy half only. Query 290 stays assigned to
+  this row.
