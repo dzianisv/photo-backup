@@ -35358,8 +35358,8 @@ unchanged (already "Back up photos & videos to a USB disk").
   docs/tapo-photos-to-usb.html. Article file:
   docs/tapo-photos-to-usb.html. Never scored, never killed.
   Tapo is the fifth security camera in the series (Reolink LIVE, WL-334,
-  Query 239; Arlo LIVE, WL-335, Query 240; Wyze LIVE, WL-338, Query 241;
-  Ring LIVE, WL-339, Query 242; Eufy KILLED, WL-336; Blink KILLED,
+  Query 283; Arlo LIVE, WL-335, Query 284; Wyze LIVE, WL-338, Query 287;
+  Ring LIVE, WL-339, Query 288; Eufy KILLED, WL-336; Blink KILLED,
   WL-337).
 - NOT a re-dispatch: the security-camera frame is the live-tap/screenshot-
   to-phone capture, not the phone-to-USB copy; the generic phone-to-USB
