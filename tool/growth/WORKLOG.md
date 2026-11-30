@@ -1,3 +1,34 @@
+## 2026-11-30 WITA (2026-11-29 PST) — Weekly reflection, week Nov 23–29
+
+(1) Scoreboard — this week vs last week: last week (Nov 23 reflection): 175 articles, v0.1.2, 0 open issues/PRs, Stage 0. This week: downloads unknown — not on Play yet, never invent. Rating: none (no listing). Open GitHub issues: 0. Open PRs: 1 in flight (WL-329 row PR #605; article PR #604 merged). Latest release: v0.1.2 (Nov 14, no new release this week). How-to articles live: 235 (was 175, +60), feed.xml 235 items, sitemap.xml 239 urls, 234 scored queries. CI: green on every merge; latest main runs in flight on the WL-329 merges. Sentry: not installed. PostHog: not installed. Stage: 0, pre-launch.
+
+(2) What worked
+- 60 how-to articles shipped this week (175 → 235), every one verified live: feed 235 items, sitemap 239 urls, all JSON-LD parsing.
+- Browser frame closed out: Chrome (WL-321), Firefox (WL-322) and Samsung Internet (WL-326) live; Edge (WL-323), Brave (WL-324) and Opera (WL-325) killed on their own sources' evidence, not invented.
+- Email frame closed: Tutanota (WL-318) live — Gmail + Outlook + Yahoo + Proton + Tutanota live, the rest killed.
+- NAS frame closed: WD My Cloud (WL-319) live; Synology (WL-267), TerraMaster (WL-315) and UGREEN (WL-320) killed — 3 live / 3 killed.
+- VaultDrive price corrected $19.99 → $29.99 in 106 articles + the comparison (WL-242–244) — the $9.99 undercut is now wider and still verified.
+- App fixes merged: .avif (WL-247) and .jxl (WL-250) now copied by the From picker.
+- Board green all week: 0 open issues, 0 open PRs at every settle read, CI green on every merge.
+
+(3) What did not
+- Still Stage 0: 0 Play progress — WL-31 open, Console sign-in still the only real gate; publish is now 8 days late against the 30-day plan.
+- No new release: still v0.1.2, 15 days old, while the .avif/.jxl fixes sit on main untagged.
+- 0 Medium cross-posts — WL-33 overdue (due Nov 19), needs the owner's publication.
+- 0 directory submissions — WL-32 PAUSED, awaiting the owner's decision.
+- NTFS gap still open: no NTFS detection (WL-214), Firebase Test Lab real-disk check never attempted.
+- Sentry and PostHog still not installed; sandbox Pro purchase still gated on Console.
+- Stale-pulse defect recurred 11 times this week (WL-299, WL-300, WL-308, WL-312, WL-313, WL-317, WL-320, WL-322, WL-323, WL-324, WL-325): goal pulse went stale after in-place entry updates, corrected each time by direct pulse update. (Parent correction Nov 29 17:53 PST: the reflection as delivered said "5 times (5th–9th)" — that counted only the ordinalled 5th–9th and missed the 3rd and 4th plus the unordinalled WL-299, WL-300, WL-308 and WL-324 corrections, all Nov 28–29.)
+- WL-327 was dispatched in error (claim-check grep piped through head missed two existing Google Photos kills) — caught and withdrawn the same run, nothing written.
+
+(4) Support — top complaint: none. No users yet (Stage 0): 0 open issues, 0 reviews, no support queue. Nothing changed because of a complaint. No owner feedback recorded this week (side chat: no new owner messages).
+
+(5) Next three actions
+1. Resolve Play Console sign-in and verify the claimed SnapDisk push (or upload the v0.1.2 AAB) — owner: Dzianis — Nov 30. (WL-31, carried forward, re-dated.)
+2. Cut a v0.1.3 tag with the .avif/.jxl picker fixes — owner: Implementation lead — Dec 1. (New row WL-330.)
+3. Create the Medium publication and cross-post the 235 articles (canonical back to GitHub Pages) — owner: Growth lead (publication: Dzianis) — Dec 2. (WL-33, carried forward, re-dated.)
+- Owner gates unchanged (WL-31 Play Console password, WL-32 AlternativeTo PAUSED, WL-33 Medium overdue, Sentry DSN, PostHog). No escalation. Filed by the parent Nov 29 17:53 PST (the weekly-reflection job wrote the reflection into GOAL.md; the parent verified every number live — feed 235, sitemap 239, 234 scored queries — and filed this row). Filing note: since the reflection was written, WL-329 row PR #605 merged (6c81b4d, post-merge CI success) — 0 open PRs at filing time; and the v0.1.3 bump commit 10cfd65 (versionCode 4 / versionName 0.1.3) landed on main, so action 2 is already in motion.
+
 ## WL-329 — Save Nexar photos to USB from Android article, 235th how-to
 
 - Owner: SEO/GEO lane lead. State: DONE — article PR #604 MERGED (8e0372ce, 2026-11-30T01:52Z; build pass), row PR #605 MERGED (merge SHA to be filled in at settle time; build pass); post-merge main CI all success on 8e0372ce (Android PR 46337149163 + pages 46337148952). Live verified: nexar-photos-to-usb.html 200 (69,118 B, byte-identical to staged, correct title), feed.xml 235 items, sitemap.xml 239 urls, landing 200.
