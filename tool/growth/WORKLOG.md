@@ -53,7 +53,7 @@
 
 ## WL-330 — Cut a v0.1.3 release tag with the .avif/.jxl picker fixes (DONE — tag v0.1.3 released, smoke-green 18/18)
 
-- Owner: Implementation lead. Due: Dec 1. State: DONE — tag v0.1.3 released + smoke-green 18/18, verified by readback (daily loop settle 19:36 PST).
+- Owner: Implementation lead. Due: Dec 1. State: DONE — tag v0.1.3 released + smoke-green 18/18, verified by readback (daily loop settle 19:36 PST). Fix PR #611 merged 0eb029b2 (2026-11-30T03:52:27Z, smoke run 46346530820 green 18/18 on head a3ae5c0); issue #608 closed 2026-11-30T03:53:21Z.
 - Picked by the Nov 30 weekly reflection (action 2 of 3). v0.1.2 is
   15 days old; the .avif (WL-247) and .jxl (WL-250) From-picker fixes
   merged to main Nov 25-26 and sat untagged. No new features in this
