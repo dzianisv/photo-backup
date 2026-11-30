@@ -34662,3 +34662,234 @@ unchanged (already "Back up photos & videos to a USB disk").
   re-dispatch: the pet-camera frame is the live-tap-to-phone capture, not the
   phone-to-USB copy; the generic phone-to-USB guides and our own videos-to-usb
   article cover the copy half only. Query 296 stays assigned to this row.
+### 297. "Save Petcube photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 297 (WL-348).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a Petcube photo on Android, taken in the app while watching live, saved onto the
+  phone, onto a USB drive plugged into the phone, no computer — with the tap
+  step stated (Petcube's own Camera user guide: "In order to take a snapshot of
+  the live stream from your Petcube Camera, you need to tap the Photo Camera icon
+  on the bottom right while in play mode. You'll get two options: 'Share' and
+  'Done'. When selecting 'Done,' the screenshot will be automatically saved to
+  your your phone's gallery." — and Petcube's own support article: "Yes, Petcube
+  application lets you save videos from your Petcube device to the Camera roll on
+  iPhone or the Gallery on Android."), the destination stated honestly as your
+  phone's gallery with NO folder named (Petcube's own user guides name no folder
+  path at all — no DCIM, no folder name of any kind — and your phone's gallery is
+  the gallery app's view of the phone's shared storage, not a folder the picker
+  points at), the capture scope stated (tap the Photo Camera icon while live
+  streaming, choose Done — Share sends it out instead of saving it; the video
+  tap saves when you tap Stop; the two guides disagree on the corner — Camera
+  guide bottom right on Android, Play 2 guide bottom left — so the icon is the
+  step), the cloud corner stated honestly (Petcube's own Play 2 user guide,
+  section 7, "How to save a video recording to your phone's internal storage",
+  gives the Save step — "you will always be able to store video recordings to
+  your phone's internal storage. Just pick the necessary video clip, press the
+  three dots '…' located on the left hand side of the video and select 'Save'."
+  — capped by plan at 10 or unlimited video downloads; Care clips are 30-second
+  clips in the video history for 3 or 90 days; without Care there are no cloud
+  clips at all), the subscription corner stated (Petcube Care is an optional
+  subscription, Optimal and Premium, monthly or annual; the live tap needs no
+  subscription), and the bulk route marked as the computer job it is (take the
+  photos live first, then copy to a computer the way you would any photo — and
+  Petcube documents no card route at all).
+- Gate: PASS (Petcube's own sources, read first-hand this run, Dec 1, 2026 —
+  see the gate note below). Petcube's own user guides name the tap step AND
+  the destination as your phone's gallery — a destination ON the phone, the
+  same class as Wyze's "phone's album or gallery" and Ring's "mobile device's
+  camera roll", which passed, and stronger than Furbo, whose help centre names
+  only your phone's storage with no gallery word. But Petcube names NO folder
+  path on its own pages: no DCIM, no folder name of any kind. So the article
+  states the destination as Petcube names it (your phone's gallery) and checks
+  by file name and date in the gallery, never by a path or a folder it types.
+  Unlike Reolink, which DOES name a shared folder on the phone, Petcube names
+  nothing — so there is NO From-picker route for just the Petcube photos, and
+  the article says so, rather than claiming a test that never ran. And unlike
+  Furbo, whose cloud clips have no save step at all, Petcube DOES document one
+  — the three-dot Save step to your phone's internal storage — so the article
+  states it, capped by plan, instead of claiming the cloud half does not save.
+- Gate note (verified from Petcube's own sources + code at base c681cfb this
+  run): tap step + destination — Petcube's own support article on Petcube's own
+  site ("Can I save video from Petcube",
+  petcube.com/support/article/can-i-save-video-from-petcube/, read first-hand
+  this run, crawled 2026-11-30 19:30 UTC): "Yes, Petcube application lets you
+  save videos from your Petcube device to the Camera roll on iPhone or the
+  Gallery on Android." — and "You can also subscribe to the Petcube Care cloud
+  history service to have your camera record videos based on motion and sound
+  detection." The Camera user guide, first-hand (Petcube's own site,
+  petcube.com/index.php/support/camera/user-guide/, read first-hand this run,
+  crawled 2026-11-30 19:30 UTC), Android section: "In order to take a snapshot
+  of the live stream from your Petcube Camera, you need to tap the Photo Camera
+  icon on the bottom right while in play mode. You'll get two options: 'Share'
+  and 'Done'. When selecting 'Done,' the screenshot will be automatically saved
+  to your your phone's gallery. By selecting 'Share,' you will have the option
+  of sharing it via Facebook, Instagram or Twitter." — and "To start recording
+  a live stream, tap the Video Camera icon at the bottom right while in play
+  mode. To stop recording, tap the 'Stop' icon and the video will automatically
+  be saved to your phone's gallery." — and "Sound recording is currently
+  unavailable." The same guide, iOS section: "In order to take a snapshot of
+  the live stream from your Petcube Camera, you need to tap the Photo Camera
+  icon on the bottom left while in play mode. You'll get two options: 'Share'
+  and 'Done'. When selecting 'Done,' the screenshot will automatically be saved
+  to your Camera Roll." — and "To start recording a live stream, tap the Video
+  Camera icon on the bottom right while in play mode. To stop recording, tap
+  the 'Stop' icon and the video will be saved to your Camera Roll." The Play 2
+  user guide, first-hand (Petcube's own site,
+  petcube.com/en-gb/support/play-2-2/user-guide/, read first-hand this run,
+  crawled 2026-11-30 19:31 UTC): "1. Game Settings Menu; 2. Start video to be
+  saved on your device; 3. Take a photo to be saved on your device; 4. Enable
+  laser toy;" — and "In order to take a snapshot of the live stream from your
+  Petcube, you need to tap the Photo Camera icon on the bottom left while in
+  play mode" — and "To start recording a live stream, tap the Video Camera icon
+  at the bottom right while in play mode. To stop recording, tap the 'Stop' icon
+  and the video will automatically be saved to your phone's storage." The Care
+  corner, first-hand (same Play 2 guide): "Petcube Care is an optional
+  subscription service that adds features to a Petcube camera and gives owners
+  additional peace of mind when it comes to their pets and their property." —
+  and "Depending on the subscription plan, Petcube Care provides Petcube users
+  with access to extended cloud-based video history for 3 or 90 days, longer
+  30-second video clips, 10 or unlimited video downloads, smart alerts." — and
+  "Petcube Care offers two different subscription plans, Optimal and Premium,
+  to fit the needs of pet owners of all stripes. Choose a monthly or annual
+  rate." — and "Petcube Care watches after your pets and home when everyone is
+  away, capturing action videos, triggered by sound or motion. 30-second clips
+  are saved securely in the cloud and are accessible in the interactive timeline
+  in the Petcube app to review and download for 3 or 90 days (depending on the
+  subscription plan)." — and "Without Care, Petcube users only have access to
+  the live video streaming." — and "Tap on the '…' next to each video to get
+  options to Delete, Share, or Save the video." — and "7. How to save a video
+  recording to your phone's internal storage While you will be able to view
+  video history for the past 3 or 90 days, depending on your subscription plan
+  from the cloud via Petcube Care, you will always be able to store video
+  recordings to your phone's internal storage. Just pick the necessary video
+  clip, press the three dots '…' located on the left hand side of the video and
+  select 'Save'." — and "Currently, video recording length can be no longer
+  than 30 secs." — and "At the moment, Optimal Care plan covers one camera per
+  subscription, while Premium, both monthly and annual plans, are applied on
+  the account level and cover an unlimited amount of cameras on the account."
+  ABSENCE (both Petcube user guides read first-hand this run, 0 hits each in
+  either guide unless noted): "DCIM" 0, "folder" 0, "microSD" 0 — and "gallery"
+  0 in the Play 2 guide (the Camera guide DOES name "your phone's gallery" on
+  Android and "your Camera Roll" on iOS, quoted above) — so the article states
+  no folder path and no card route, because Petcube's own pages name neither.
+  PROVENANCE NOTES: (1) The "You can save the photos and videos to your phone
+  or quickly share them via social media" half is third-party reporting (Top
+  Dog Tips review) — labelled as such, matching Petcube's own tap-and-save
+  wording. (2) The "Photos and videos can be saved directly to your smartphone
+  as well" half is third-party reporting (a cat blog) — labelled as such,
+  matching Petcube's own your-phone's-gallery wording. (3) The "images and
+  videos automatically save to the iPhone photo app" half is third-party
+  reporting (Best Buy reviews) — labelled as such, matching Petcube's own
+  Camera Roll wording for iOS. (4) The "microSD card for local backup" claim
+  for pet cameras generally is third-party reporting — labelled as such, and
+  Petcube's own pages name no such thing, so the article names no card route.
+  (5) The "your your phone's gallery" double word is Petcube's own typo in the
+  Camera user guide, quoted verbatim wherever it appears.
+- Limits: the tap is one photo at a time; Petcube documents no select-all for
+  live photos and no whole-camera step, so a camera with fifty moments is fifty
+  taps, and there is no step in this article that turns it into a folder.
+  Petcube's own guides name NO auto-save setting — the photo is a tap you make
+  while watching live — so a moment waits on the live stream until you tap it
+  by hand, and a moment you never tapped is gone the moment the stream moves
+  on. The Care clips DO have a Petcube-documented save-to-device step — pick
+  the clip, three dots, Save, to your phone's internal storage — capped by plan
+  at 10 or unlimited video downloads, and without Care there are no cloud clips
+  at all. Care clips are 30 seconds each; the cloud history is 3 or 90 days
+  depending on the plan. The bulk route is for photos already on the phone,
+  copied to a computer the way you would any photo — clips still in the video
+  history never land on the computer at all. Petcube documents no card route at
+  all. An import that arrives under a generic name is checked by date, not by
+  name. A moment that only shows in the live stream may still need taking —
+  the end-to-end coverage of saved Care clips is untested. The two guides
+  disagree on the Photo Camera icon's corner (Camera guide bottom right on
+  Android, Play 2 guide bottom left) — the article names the icon, not the
+  corner.
+- Honest centre (verified from Petcube's own sources + code at base c681cfb
+  this run): a Petcube photo is not on the phone until you take it in the
+  Petcube app — and watching the live stream is not taking it. The capture is
+  the photo you take while watching live — tap the Photo Camera icon, choose
+  Done — and the tap is the step that saves it to your phone's gallery, as
+  Petcube names it. Unlike Arlo, which names only the cloud library, Petcube
+  DOES name a destination on the phone — your phone's gallery — so the gallery
+  check is stronger here: Petcube itself says the tap saves to "your phone's
+  gallery". Unlike Reolink, which names the Reolink folder in internal storage,
+  Petcube names NO folder on the phone — so there is NO From-picker route for
+  just the Petcube photos, and the article says so, rather than claiming a test
+  that never ran. The tap is the step that gets a live moment onto the phone —
+  Photo Camera icon, Done — and the gallery check is the proof it landed as a
+  file. Unlike Meta, Petcube documents no auto-import at all — the tap is
+  manual, one photo at a time — and unlike Furbo, which gives its cloud clips
+  no download step at all, Petcube gives the Care clips a Save step to your
+  phone's internal storage, capped by plan. Sharing sends a taken photo out of
+  the app — it does not save it; the live tap saves straight to the phone, so
+  the phone copy is the only copy from the start, and the camera never held it.
+  The default run covers a Petcube photo that shows in the gallery — MediaStore
+  read, no folder filter (app/src/main/java/dev/dzianisv/snapdisk/backup/PhotoQuery.kt:38-60,
+  selection null :60, DATE_TAKEN with DATE_MODIFIED fallback :56-58) — stated
+  WL-246 form, conditional, not asserted outright. The picker route that does
+  exist keeps recognised photo and video extensions (isMediaName :125,
+  extensions incl .jpg :132 and .mp4 :136) and walks the picked tree
+  (PhotoQuery.kt:90, :97) from the system folder picker
+  (MainActivity.kt:168, :169). Pro $9.99 once (ProPrefs.kt:40), 5 GB free per
+  run (:42), no INTERNET (0 in manifest), no WAKE_LOCK (0 in manifest),
+  minSdk 24 (app/build.gradle.kts:12), applicationId dev.dzianisv.snapdisk
+  (:11), versionName 0.1.3 (:15). No install count for SnapDisk (none
+  exists); no VaultDrive price in the article (comparison link only).
+  Screen-off continuation under battery saver UNVERIFIED — no WakeLock code in
+  the repo (0 WAKE_LOCK matches, verified this run via code search) — stated in
+  TL;DR + "What to avoid" (WL-182 form); no end-to-end Petcube live-capture
+  backup test exists, marked Untested.
+- What the search results actually offer: three phrasings, scored live this
+  run, plus the supervisor's claim-check phrasings. Phrasing 1, "save Petcube
+  photos to USB from Android" (lead, this run, first-hand): generic phone-to-USB
+  guides (thedroidguy, YouTube, pixoneye, coolmuster) plus our own SnapDisk
+  transfer article plus Petcube's own Play support page — no Petcube guide, no
+  joined guide. Phrasing 2, "Petcube app save photos to phone gallery download"
+  (lead, this run, first-hand): Petcube's own pages (support article "Can I save
+  video from Petcube", Play 2 user guide, Camera user guide) plus third-party
+  reviews (Top Dog Tips, a cat blog, Best Buy reviews) — the tap step and your
+  phone's gallery live in Petcube's own pages, not in any guide, and no guide
+  joins them to a USB drive. Phrasing 3, "transfer Petcube photos to USB flash
+  drive Android phone" (lead, this run, first-hand): generic phone-to-USB guides
+  only (YouTube, eyefi, thedroidguy, askfilo) plus our own SnapDisk transfer
+  article — no Petcube-photos-to-USB guide at all, no joined guide. The
+  supervisor's claim-check phrasings: "save Petcube photos to USB from Android"
+  — Petcube's own support page says "Yes, Petcube application lets you save
+  videos from your Petcube device to the Camera roll on iPhone or the Gallery on
+  Android." — and "Petcube app save photos to phone gallery download" — Petcube's
+  own Camera user guide says the screenshot "will be automatically saved to your
+  your phone's gallery" and the Play 2 guide says "Take a photo to be saved on
+  your device". No Petcube-photos-to-USB guide exists on any phrasing.
+- Claim check (lead, this run, first-hand — not only the supervisor's pre-check):
+  0 "petcube" hits in WORKLOG.md (whole file, 18,287 lines, read this run at base
+  c681cfb); 0 "petcube" hits in searches.md (whole file, 34,664 lines, read this
+  run at base c681cfb — including the "Not a gap" section, lines 5871+, 0 hits
+  there too, read, no kill — checked for petcube, pet camera and pet cam: the
+  only "pet camera" hits in the whole file are the Furbo Query 296 entry's own
+  text, read, passing text, NOT a kill); 0 "petcube-photos-to-usb" slugs in
+  feed.xml (246 items), sitemap.xml (250 urls), blog index, llms.txt,
+  llms-full.txt, searches.md, WORKLOG.md before writing; live URL 404
+  (petcube-photos-to-usb.html, verified this run via curl, HTTP 404; Furbo live
+  URL returns 200 as a control); no docs/petcube-photos-to-usb.html. Article
+  file: docs/petcube-photos-to-usb.html. Never scored, never killed. (Claim-check
+  note: the "Not a gap" section starts at line 5871; it holds 0 "petcube" hits,
+  read this run, no kill. The only "pet camera" mentions anywhere in the file
+  are inside the Furbo Query 296 entry itself.) Petcube is the second pet camera
+  in the series (the dashcam frame is closed: DJI LIVE, WL-296; GoPro LIVE,
+  WL-295; Insta360 LIVE, WL-308; 70mai LIVE, WL-328; Nexar LIVE, WL-329; DDPAI
+  LIVE, WL-331; Viofo LIVE, WL-332; Thinkware LIVE, WL-333; Autel + Parrot +
+  Skydio + Garmin KILLED — no step, no folder; the mirrorless-camera frame is
+  closed: Nikon + Sony live; Canon, Fujifilm, Lumix, OM System, Leica,
+  Ricoh/Pentax, Hasselblad killed; Reolink LIVE, WL-334, first security camera;
+  Arlo LIVE, WL-335, second security camera; Wyze LIVE, WL-338, third security
+  camera; Ring LIVE, WL-339, fourth security camera; Eufy KILLED, Query 285,
+  WL-336 — video-only, no photo step, no folder; Blink KILLED, Query 286,
+  WL-337 — no photo step, no folder in Blink's own sources; the smart-glasses
+  frame holds three live: Ray-Ban Meta LIVE, WL-340, Query 289, first; Oakley
+  Meta LIVE, WL-341, Query 290, second; Rokid Glasses LIVE, WL-342, Query 291,
+  third; Vuzix KILLED, Query 292, WL-343; SPYPOINT KILLED, Query 293, WL-344;
+  Moultrie KILLED, Query 294, WL-345; Nanit KILLED, Query 295, WL-346; Furbo
+  LIVE, WL-347, Query 296, first pet camera). NOT a re-dispatch: the pet-camera
+  frame is the live-tap-to-phone capture, not the phone-to-USB copy; the generic
+  phone-to-USB guides and our own videos-to-usb article cover the copy half only.
+  Query 297 stays assigned to this row.
