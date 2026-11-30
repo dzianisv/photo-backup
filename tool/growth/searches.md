@@ -22616,6 +22616,102 @@ demand is read off competitor install velocity instead (see
   Blink app AND names the on-phone destination folder or gallery
   album, and no current guide joins the query. Do not re-dispatch.
 
+- "save Vuzix photos to USB from Android" /
+  "transfer Vuzix smart glasses photos to USB drive Android phone"
+  (briefed as Query 292, Nov 30, 2026): NOT a gap — KILLED Nov 30, 2026
+  (WL-343). Gate FAIL: Vuzix's own sources name the transfer step but
+  name NO on-phone destination for the transferred photo. The
+  companion-app route (More tab > Manage Storage, over a Wi-Fi direct
+  link) never says where on the phone the file lands — no gallery, no
+  camera roll, no photo app, no folder, no DCIM — and the USB route
+  names a PC as the other end, not a phone. Without a named on-phone
+  destination there is no honest centre: the article cannot say where
+  a transferred Vuzix photo is on the phone, so it cannot say which
+  file SnapDisk should copy.
+  Gate evidence (verified first-hand this run, Nov 30, 2026): Vuzix's
+  own "How can I transfer files to/from the Blade 2?"
+  (support.vuzix.com, read first-hand this run, crawled 2026-11-30
+  14:43 UTC): "To transfer files to/from the Blade 2 via the linked
+  companion app, navigate to the More tab on the Vuzix Companion app
+  and select Manage Storage. Note: This action requires a Wi-Fi direct
+  link between your phone and smart glasses." — the step, with no
+  destination named. The same article's USB half: "To transfer files
+  from the Blade 2 via USB, you will first need to change the USB mode
+  in Settings to MTP (Media Transfer Protocol) or PTP (Picture Transfer
+  Protocol) mode. This can be accessed in Settings under USB Mode. Once
+  enabled, you will be able to navigate the filesystem on the Blade 2
+  when plugged into a PC via USB as a standard USB storage device." —
+  a PC route, not a phone route. Vuzix's own "Vuzix Blade Capabilities
+  & Features" (support.vuzix.com, read first-hand this run, crawled
+  2026-11-30 14:44 UTC): "To transfer files from the Blade via USB,
+  you will first need to change the USB mode in Settings to MTP (Media
+  Transfer Protocol) or PTP (Picture Transfer Protocol) mode." — and
+  "The Blade provides USB connectivity for development, MTP/PTP for
+  media transfer(Pictures/Videos)." — and "The Blade supports 7.6MP
+  (3264 x 2448) and 4.8MP (2593x1944) JPGs for still pictures and 1080p
+  (1920 x 1080) and 720p (1280x720) for Videos." — the still-photo
+  format is real JPG, but no phone destination is named. The Vuzix
+  Companion app's own Google Play listing (play.google.com, read
+  first-hand this run, crawled 2026-11-30 14:48 UTC): "Manage pictures
+  and videos taken on your smart glasses (Vuzix Blade only)" — manages,
+  and the listing names no phone destination either. Vuzix's own
+  troubleshooting wording is "loading pictures/videos in the companion
+  app" (support.vuzix.com FAQs and Blade Applications & Integrations,
+  read first-hand this run, crawled 2026-11-30 14:40 and 14:46 UTC) —
+  pictures load IN the companion app; Vuzix never says they are saved
+  to the phone's gallery, camera roll, photo app, or any folder. A
+  site:support.vuzix.com search for gallery / "camera roll" / DCIM /
+  "save to your phone" returns no results — Vuzix's own support site
+  names no such destination anywhere. The M-Series half is no better:
+  Vuzix's own M-Series FAQ (support.vuzix.com, read first-hand this
+  run, crawled 2026-11-30 14:49 UTC): "In order to transfer files from
+  the M400 and M4000 Smart Glasses via USB, you will first need to
+  change the USB mode in Settings. This can be accessed in Settings >
+  Connected Devices > USB to bring up the menu." — a USB-mode step with
+  no phone destination, and the companion app's picture/video
+  management is Blade-only per its own listing, so the M-Series has no
+  companion-app photo route at all.
+  Contrast with the three live smart-glasses rows: Meta's own pages say
+  "Media is transferred to your phone's photo app and is automatically
+  removed from your glasses during import" (Ray-Ban Meta WL-340, Oakley
+  Meta WL-341) and Rokid's own help centre says "Media is transferred
+  to your phone's photo app" (WL-342). Vuzix has no equivalent sentence
+  anywhere in its own sources.
+  Third-party does NOT pass the gate, and no third-party source read
+  this run names a phone folder for a Vuzix transfer either: the Blade
+  2 user manual (manuals.plus mirror of Vuzix's own manual, read in
+  the search results this run) covers only Companion App setup
+  ("Download and install the Vuzix Blade Companion App from the App
+  Store or Google Play. Once installed, tap Start Setup and follow the
+  instructions on the screen to connect your iOS or Android smartphone
+  with your Blade.") with no transfer destination, and the Blade
+  quick-start PDF on Vuzix's own files.vuzix.com covers gestures only.
+  Search phrasings (first-hand this run): phrasing 1, "Vuzix Companion
+  app Manage Storage transfer photos Blade 2" — Vuzix's own FAQ and
+  support pages, the Play listing, and manual mirrors — no joined
+  Vuzix-photos-to-USB guide; phrasing 2, "Vuzix Blade 2 user manual
+  download photos phone gallery Manage Storage" — the same own sources
+  plus the Blade 2 manual mirror and quick-start PDF — no joined guide.
+  No dedicated Vuzix-photos-to-USB guide exists on any phrasing — but
+  the gate fails first, so the absence of a guide does not save it.
+  Own site: 0 "vuzix" hits in WORKLOG.md (whole file, 18,276 lines,
+  read this run at base 977aefd5); 0 "vuzix" hits in searches.md (whole
+  file, 34,055 lines, read this run at base 977aefd5 — including the
+  "Not a gap" section, lines 5871–22618, read, no kill); 0 "vuzix" hits
+  in feed.xml (245 items) and sitemap.xml (249 urls), read this run;
+  live slug vuzix-glasses-photos-to-usb.html 404 (curl, this run, HTTP
+  404); no docs/vuzix-glasses-photos-to-usb.html. Never scored, never
+  killed. Vuzix is the fourth smart-glasses name tested (Ray-Ban Meta
+  LIVE, WL-340, first; Oakley Meta LIVE, WL-341, second; Rokid LIVE,
+  WL-342, third). NOT a re-dispatch: the smart-glasses frame is the
+  glasses-to-phone import, not the phone-to-USB copy; the generic
+  phone-to-USB guides and our own videos-to-usb article cover the copy
+  half only. Query 292 stays unassigned.
+  Un-kill only if Vuzix documents a photo transfer/download step in the
+  Companion app AND names the on-phone destination (gallery, camera
+  roll, photo app, or folder), and no current guide joins the query. Do
+  not re-dispatch.
+
 ## Winners and what changed
 
 Winners: "photos to usb", "photo backup to usb" (tied top),
