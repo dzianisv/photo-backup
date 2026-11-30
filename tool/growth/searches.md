@@ -34893,3 +34893,276 @@ unchanged (already "Back up photos & videos to a USB disk").
   frame is the live-tap-to-phone capture, not the phone-to-USB copy; the generic
   phone-to-USB guides and our own videos-to-usb article cover the copy half only.
   Query 297 stays assigned to this row.
+### 298. "Save Bird Buddy photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 298 (WL-351).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a Bird Buddy photo on Android, downloaded in the app, saved onto the
+  phone, onto a USB drive plugged into the phone, no computer — with the
+  download step stated (Bird Buddy's own support article: "you also have the
+  option to save them directly to your phone's gallery." — and the same
+  article's three routes: Home feed More options menu, "Download original"
+  (for video) or "Download this image"; full-screen More options menu,
+  "Download"; Bird Gallery grid view, three dots menu, "Download"), the
+  destination stated honestly as your phone's gallery with NO folder named
+  (Bird Buddy's own support pages name no folder path at all — no DCIM, no
+  folder name of any kind — and your phone's gallery is the gallery app's
+  view of the phone's shared storage, not a folder the picker points at),
+  the capture scope stated (download the postcard image or video from the
+  Home feed, full-screen, or the Bird Gallery; Live photos download from
+  fullscreen before recognition, up to 12 photos per live viewing session;
+  bulk download in a Collection gallery or All saved, Select or long-press,
+  Download), the cloud corner stated honestly (Bird Buddy's own membership
+  page: "Birdbuddy is designed to be fully functional without requiring a
+  membership." — and "Download and Share Media" is listed under the Free
+  account, with the comparison table marking "Download and share media"
+  with a check for Free — the membership adds 2K Ultra Resolution, Name
+  That Bird and automatic AI+ recognition, not the download; Bird Buddy's
+  own page lists no prices), and the bulk route marked as the computer job
+  it is (download the photos first, then copy to a computer the way you
+  would any photo — and Bird Buddy documents no card route at all).
+- Gate: PASS (Bird Buddy's own sources, read first-hand this run, Nov 30,
+  2026 — see the gate note below). Bird Buddy's own support article names
+  the download step AND the destination as your phone's gallery — a
+  destination ON the phone, the same class as Wyze's "phone's album or
+  gallery" and Ring's "mobile device's camera roll", which passed, and
+  stronger than Furbo, whose help centre names only your phone's storage
+  with no gallery word. But Bird Buddy names NO folder path on its own
+  pages: no DCIM, no folder name of any kind. So the article states the
+  destination as Bird Buddy names it (your phone's gallery) and checks by
+  file name and date in the gallery, never by a path or a folder it types.
+  Unlike Reolink, which DOES name a shared folder on the phone, Bird Buddy
+  names nothing — so there is NO From-picker route for just the Bird Buddy
+  photos, and the article says so, rather than claiming a test that never
+  ran. And unlike Petcube, whose cloud clips need a Care subscription to
+  save, Bird Buddy's download needs no membership at all — Bird Buddy's
+  own membership page lists "Download and Share Media" under the Free
+  account — so the article states that, instead of claiming the download
+  is paywalled.
+- Gate note (verified from Bird Buddy's own sources + code at base ed55c78
+  this run): download step + destination — Bird Buddy's own support
+  article on Bird Buddy's own site ("Downloading Photos and Videos to Your
+  Phone", support.mybirdbuddy.com/hc/en-us/articles/24456651517585-Downloading-Photos-and-Videos-to-Your-Phone,
+  read first-hand this run, crawled 2026-11-30 20:35 UTC): "Even though the
+  pictures and videos you collect from your Home feed are stored within the
+  Collection in the app, and you can share them directly via permalinks
+  with all your family and friends, you also have the option to save them
+  directly to your phone's gallery." — and "Here are the ways to save
+  photos: From the Home feed Swipe through to select your desired image or
+  video. Then, press the More options menu and select Download original
+  (for video) or Download this image." — and "The other option is to click
+  on any image or video you like to enter full-screen mode, click on the
+  More options menu, and select Download." — and "From the Bird Gallery in
+  the Collection If the image is already in a bird gallery within the
+  Collection, open the image from the grid view and click the three dots
+  menu in the top right corner, then select Download." — and "During the
+  Live Feature Use When using the Live feature to create postcards, simply
+  click on the photo preview to enter fullscreen mode, where you can
+  immediately download the image by tapping before it undergoes
+  recognition and returns to your Home feed." The Live corner, first-hand
+  (Bird Buddy's own "Birdbuddy Live",
+  support.mybirdbuddy.com/hc/en-us/articles/24282718966033-Birdbuddy-Live,
+  read first-hand this run, crawled 2026-11-30 20:35 UTC): "You can access
+  the live video feed from your Birdbuddy feeder and take your very own
+  photos." — and "With our photo capture feature, you can take up to 12
+  photos during each live viewing session." — and "Once the AI works its
+  magic, you'll find a new postcard in your Inbox, featuring your very own
+  photos. Usually, the postcard will be sent within 30 minutes (but at
+  peak processing times they could be delayed.)" — and "In case you want to
+  share or save any images immediately (before they return to your Home
+  feed), simply click on the photo to view it in fullscreen and you can
+  immediately download it to your device or send a link to it to your
+  family and friends." The bulk corner, first-hand (Bird Buddy's own "Bulk
+  actions (selecting multiple photos)",
+  support.mybirdbuddy.com/hc/en-us/articles/28869521524753-Bulk-actions-selecting-multiple-photos,
+  read first-hand this run, crawled 2026-11-30 20:35 UTC): "You can use
+  bulk actions to select multiple items at once and either download or
+  delete them with ease." — and "Once your items (both images and videos)
+  are displayed in a grid, you can start selecting them by clicking the
+  Select button at the top right or by long-pressing any individual item."
+  — and "After making your selections, you'll have two options: Download:
+  Save your selected items directly to your device." — and "Note: If you
+  encounter an error while trying to download a large number of items,
+  please try again with a smaller selection." The permission corner,
+  first-hand (Bird Buddy's own "Unable to save the photos from the app to
+  your mobile device",
+  support.mybirdbuddy.com/hc/en-us/articles/6111077395857-Unable-to-save-the-photos-from-the-app-to-your-mobile-device,
+  read first-hand this run, crawled 2026-11-30 20:36 UTC): "To download and
+  save pictures from your Birdbuddy app to your mobile device, you will
+  have to grant the app permission." — and "For Android users: 1. Go to
+  Settings and then Apps. 2. Tap on the Birdbuddy app. 3. Tap on
+  Permissions. 4. To change the Birdbuddy app permissions, tap Allow in
+  Storage settings." The membership corner, first-hand (Bird Buddy's own
+  "The Birdbuddy Membership",
+  support.mybirdbuddy.com/hc/en-us/articles/31848755922705-The-Birdbuddy-Membership,
+  read first-hand this run, crawled 2026-11-30 20:35 UTC): "Birdbuddy is
+  designed to be fully functional without requiring a membership. All the
+  core features are available for all feeder owners." — and "Download and
+  Share Media: Save and share your favorite moments through external
+  apps." — and the comparison table marks "Download and share media" with
+  a check for Free, Individual, Family and BirdID alike — and the paid
+  tiers add "2K Ultra Resolution", "Name That Bird", "Automatic AI+
+  Recognition" and "Nature Chat with AI+", not the download. Bird Buddy's
+  own membership page lists NO prices. The 7-day corner, first-hand (Bird
+  Buddy's own "Navigating the App",
+  support.mybirdbuddy.com/hc/en-us/articles/13077682569233-Navigating-the-App,
+  read first-hand this run, crawled 2026-11-30 20:39 UTC): "Both saved and
+  unsaved postcards will disappear from the Home screen in 7 days, and the
+  collected visits will be waiting for you in your Collection." — and
+  "Application Settings: Access them by clicking on the button with the
+  same name. Here you can change the app's language, enable or disable app
+  sounds, enable or disable watermarking your pictures, and enable or
+  disable notifications." The sharing corner, first-hand (Bird Buddy's own
+  "Sharing photos and videos",
+  support.mybirdbuddy.com/hc/en-us/articles/4406551221521-Sharing-photos-and-videos,
+  read first-hand this run, crawled 2026-11-30 20:39 UTC): "If you would
+  like to add a picture or video to a story or send it without the
+  permalink, you can always download it to your phone and share it
+  directly." ABSENCE (Bird Buddy's own support site, searched this run):
+  site search "site:support.mybirdbuddy.com DCIM folder microSD" returns
+  no results at all — so the article states no folder path and no card
+  route, because Bird Buddy's own pages name neither. PROVENANCE NOTES:
+  (1) The "Bird Buddy+ costs $4.99 per month or $49.99 per year" half is
+  third-party reporting (everydaytech) — labelled as such, and Bird
+  Buddy's own membership page lists no prices; the same reporting says
+  "This manual saving works on the free version", which matches Bird
+  Buddy's own page. (2) The "downloaded images have the Bird Buddy
+  watermark" half is third-party reporting (TechRadar) — labelled as such;
+  an iNaturalist user calls the watermark very small — labelled as such;
+  Bird Buddy's own app guide says the Application Settings let you enable
+  or disable watermarking your pictures, so the watermark is the app's own
+  switch. (3) The "downloaded photos arrive under UUID-style file names
+  with no EXIF data attached" half is third-party reporting (a Bird Buddy
+  owner, dzombak.com) — labelled as such. (4) The "Bird Buddy doesn't have
+  local video storage" half is third-party reporting (Android Police) —
+  labelled as such, matching Bird Buddy's own pages, which name no card
+  route. (5) The "built-in microSD card slot" claim for a "Bird Buddy
+  Feeder With Camera" is third-party reporting (poultrycaresunday) —
+  labelled as such, and its $199/$299 models with HDMI output and a green
+  record button match no Bird Buddy product on Bird Buddy's own site, so
+  the article builds no route on it.
+- Limits: the download is one photo at a time from the Home feed; the bulk
+  download in a Collection gallery or All saved covers many at once, but
+  Bird Buddy documents no select-all for the Home feed and no whole-feeder
+  step, so a feeder with fifty moments is fifty taps from Home or one bulk
+  selection in the Collection, and there is no step in this article that
+  turns it into a folder. Bird Buddy's own pages name NO auto-download
+  setting — the photo is a download you make while viewing the postcard —
+  so a moment waits in the Home feed until you download it by hand, and a
+  moment you never downloaded is gone from Home in 7 days. The Live photo
+  must be downloaded from fullscreen before recognition — after
+  recognition it is a Home feed download instead. The bulk download can
+  fail on a large selection — Bird Buddy's own article says to try again
+  with a smaller selection. The download needs no membership — Bird
+  Buddy's own membership page lists "Download and Share Media" under the
+  Free account — and the membership adds resolution, naming and AI extras,
+  not the save. The bulk route is for photos already downloaded, copied to
+  a computer the way you would any photo — postcards still in the Home feed
+  or the Collection never land on the computer at all. Bird Buddy
+  documents no card route at all. An import that arrives under a generic
+  name is checked by date, not by name. A moment that only shows as a
+  postcard may still need downloading — the end-to-end coverage of
+  bulk-downloaded photos is untested.
+- Honest centre (verified from Bird Buddy's own sources + code at base
+  ed55c78 this run): a Bird Buddy photo is not on the phone until you
+  download it in the Bird Buddy app — and viewing a postcard in the app is
+  not downloading it. The capture is the postcard image you download —
+  More options menu, Download — and the download is the step that saves it
+  to your phone's gallery, as Bird Buddy names it. Unlike Arlo, which
+  names only the cloud library, Bird Buddy DOES name a destination on the
+  phone — your phone's gallery — so the gallery check is stronger here:
+  Bird Buddy itself says the download saves to "your phone's gallery".
+  Unlike Reolink, which names the Reolink folder in internal storage,
+  Bird Buddy names NO folder on the phone — so there is NO From-picker
+  route for just the Bird Buddy photos, and the article says so, rather
+  than claiming a test that never ran. The download is the step that gets
+  a postcard photo onto the phone — More options menu, Download — and the
+  gallery check is the proof it landed as a file. Unlike Meta, Bird Buddy
+  documents no auto-download at all — the download is manual, one photo at
+  a time from the Home feed — and unlike Petcube, which gates its cloud
+  clips' Save step behind a Care subscription, Bird Buddy's download needs
+  no membership: its own membership page lists "Download and Share Media"
+  under the Free account. Collecting a postcard saves it to the Collection
+  in the app — it does not save it to the phone; the download is the step
+  that does that. Sharing sends a link out of the app — it does not save
+  it; the download saves straight to the phone, so the phone copy is the
+  only copy from the start, and the feeder never held it. The default run
+  covers a Bird Buddy photo that shows in the gallery — MediaStore read, no
+  folder filter (app/src/main/java/dev/dzianisv/snapdisk/backup/PhotoQuery.kt:38-60,
+  selection null :60, DATE_TAKEN with DATE_MODIFIED fallback :56-58) —
+  stated WL-246 form, conditional, not asserted outright. The picker route
+  that does exist keeps recognised photo and video extensions (isMediaName
+  :125, extensions incl .jpg :132 and .mp4 :136) and walks the picked tree
+  (PhotoQuery.kt:90, :97) from the system folder picker
+  (MainActivity.kt:62, :71). Pro $9.99 once (ProPrefs.kt:40), 5 GB free per
+  run (:42), no INTERNET (0 in manifest), no WAKE_LOCK (0 in manifest),
+  minSdk 24 (app/build.gradle.kts:12), applicationId dev.dzianisv.snapdisk
+  (:11), versionName 0.1.5 (:15). No install count for SnapDisk (none
+  exists); no VaultDrive price in the article (comparison link only).
+  Screen-off continuation under battery saver UNVERIFIED — no WakeLock code
+  in the repo (0 WAKE_LOCK matches, verified this run via code search) —
+  stated in TL;DR + "What to avoid" (WL-182 form); no end-to-end Bird
+  Buddy download backup test exists, marked Untested.
+- What the search results actually offer: three phrasings, scored live this
+  run, plus the supervisor's claim-check phrasings. Phrasing 1, "save Bird
+  Buddy photos to USB from Android" (lead, this run, first-hand): generic
+  phone-to-USB guides (YouTube, thedroidguy, groovypost) plus our own
+  SnapDisk transfer article plus one off-topic third-party feeder page
+  (poultrycaresunday, microSD claim, labelled, not a Bird Buddy source) —
+  no Bird Buddy guide, no joined guide. Phrasing 2, "Bird Buddy app save
+  photos to phone gallery download" (lead, this run, first-hand): Bird
+  Buddy's own pages (download article, unable-to-save article, sharing
+  article) plus third-party reviews (AOL, Android Police, Best Buy,
+  everydaytech, Digital Camera World) — the download step and your phone's
+  gallery live in Bird Buddy's own pages, not in any guide, and no guide
+  joins them to a USB drive. Phrasing 3, "transfer Bird Buddy photos to
+  USB flash drive Android phone" (lead, this run, first-hand): generic
+  phone-to-USB guides only (YouTube, thedroidguy, groovypost) plus our own
+  SnapDisk transfer article — no Bird Buddy-photos-to-USB guide at all, no
+  joined guide. The supervisor's claim-check phrasings: "Bird Buddy's own
+  support site (support.mybirdbuddy.com, "Downloading Photos and Videos
+  to Your Phone") says "you also have the option to save them directly to
+  your phone's gallery" with steps "More options menu > Download original
+  (video) / Download this image", Bird Gallery three-dots > Download, and
+  Live-feature download before recognition" — and "a second phrasing found
+  no Bird-Buddy-specific joined guide anywhere — only generic phone-to-USB
+  guides and our own transfer article". No Bird-Buddy-photos-to-USB guide
+  exists on any phrasing.
+- Claim check (supervisor pre-check, cited, not re-done — plus this run's
+  own first-hand checks): 0 "bird buddy" hits in WORKLOG.md (the 14 "bird"
+  hits are all Bluebird rugged phone, WL-96 LIVE — a different product);
+  0 "bird buddy|birdfy" hits in searches.md whole file incl. "Not a gap"
+  section from line 5871 (read); live slug bird-buddy-photos-to-usb.html
+  404; 0 feed/sitemap hits. This run's own checks at base ed55c78: 0 "bird
+  buddy" hits in searches.md (whole file, 34,895 lines, read this run);
+  0 "bird buddy" hits in WORKLOG.md (whole file, read this run — the
+  "bird" hits are the Bluebird WL-96 rows, a phone, not a feeder); 0
+  "bird-buddy-photos-to-usb" slugs in feed.xml (247 items), sitemap.xml
+  (251 urls), blog index, llms.txt, llms-full.txt, searches.md, WORKLOG.md
+  before writing; live URL 404 (bird-buddy-photos-to-usb.html, verified
+  this run via curl, HTTP 404; Petcube live URL returns 200 as a control);
+  no docs/bird-buddy-photos-to-usb.html. Article file:
+  docs/bird-buddy-photos-to-usb.html. Never scored, never killed. (Claim-check
+  note: the "Not a gap" section starts at line 5871; it holds 0 "bird
+  buddy" hits, read by the supervisor, no kill.) Bird Buddy is the first
+  bird-feeder camera in the series and the third pet camera (the dashcam
+  frame is closed: DJI LIVE, WL-296; GoPro LIVE, WL-295; Insta360 LIVE,
+  WL-308; 70mai LIVE, WL-328; Nexar LIVE, WL-329; DDPAI LIVE, WL-331;
+  Viofo LIVE, WL-332; Thinkware LIVE, WL-333; Autel + Parrot + Skydio +
+  Garmin KILLED — no step, no folder; the mirrorless-camera frame is
+  closed: Nikon + Sony live; Canon, Fujifilm, Lumix, OM System, Leica,
+  Ricoh/Pentax, Hasselblad killed; Reolink LIVE, WL-334, first security
+  camera; Arlo LIVE, WL-335, second security camera; Wyze LIVE, WL-338,
+  third security camera; Ring LIVE, WL-339, fourth security camera; Eufy
+  KILLED, Query 285, WL-336 — video-only, no photo step, no folder; Blink
+  KILLED, Query 286, WL-337 — no photo step, no folder in Blink's own
+  sources; the smart-glasses frame holds three live: Ray-Ban Meta LIVE,
+  WL-340, Query 289, first; Oakley Meta LIVE, WL-341, Query 290, second;
+  Rokid Glasses LIVE, WL-342, Query 291, third; Vuzix KILLED, Query 292,
+  WL-343; SPYPOINT KILLED, Query 293, WL-344; Moultrie KILLED, Query 294,
+  WL-345; Nanit KILLED, Query 295, WL-346; Furbo LIVE, WL-347, Query 296,
+  first pet camera; Petcube LIVE, WL-348, Query 297, second pet camera).
+  NOT a re-dispatch: the pet-camera frame is the live-tap/download-to-phone
+  capture, not the phone-to-USB copy; the generic phone-to-USB guides and
+  our own videos-to-usb article cover the copy half only. Bluebird WL-96
+  is a phone, not a bird feeder; no bird-feeder frame exists yet. Query
+  298 stays assigned to this row.
