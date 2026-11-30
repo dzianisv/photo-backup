@@ -33802,3 +33802,254 @@ unchanged (already "Back up photos & videos to a USB disk").
   phone-to-USB copy; the generic phone-to-USB guides and our own
   videos-to-usb article cover the copy half only. Query 290 stays assigned to
   this row.
+### 291. "Save Rokid Glasses photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 291 (WL-342).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a Rokid Glasses photo on Android, taken on the glasses, synced onto the
+  phone, onto a USB drive plugged into the phone, no computer — with the sync
+  step stated (Rokid's own help centre: "Enable Bluetooth on your smartphone,
+  then pair the glasses with your phone through the Hi Rokid app" — and "Tap
+  the Gallery icon on the app's home screen. At the top of the Gallery, you
+  will see the number of photos and videos waiting to be synced." — and "For
+  tasks that require a high-speed connection, such as transferring media files
+  or updating the firmware, your phone will temporarily connect to the
+  glasses' built-in Wi-Fi network."), the destination stated honestly as your
+  phone's photo app with NO folder named (Rokid's own help centre: "Media is
+  transferred to your phone's photo app and is automatically removed from your
+  glasses during import." — and Rokid's own pages name no folder path at all —
+  no DCIM, no folder name of any kind — and the phone's photo app is the
+  phone's shared gallery, not a folder the picker points at), the capture
+  scope stated (a short press of the function button takes a photo, a long
+  press records a video; video clips up to 10 minutes; 12MP Sony IMX681;
+  photo resolutions 3024 × 4032 native 3:4, 4K 3:4, 4K 9:16, 3K 4:3), the
+  sync-removes fact stated (the sync removes the photo from the glasses, so
+  the phone copy is the only copy after the sync — and deleting in the Gallery
+  deletes it from the phone's photo app too), the manual-sync fact stated
+  (Rokid's own help centre names no auto-import setting at all, so the sync
+  is one Gallery visit per batch, by hand), the privacy corner stated (Rokid's
+  own help centre says translation history, voice conversations and text
+  content "will not be used to train or improve our AI models" — the opposite
+  of Meta — and no subscription is named anywhere in Rokid's own pages), and
+  the bulk route marked as the computer job it is (sync to the phone first,
+  then copy to a computer the way you would any photo — and Rokid documents
+  no card route at all).
+- Gate: PASS (Rokid's own sources, read first-hand this run, Nov 30, 2026 —
+  see the gate note below). Rokid's own help centre names the sync step AND
+  the destination as your phone's photo app — a destination ON the phone, the
+  same class as Wyze's "phone's album or gallery" and Ring's "mobile device's
+  camera roll", which passed, and stronger than Arlo, whose manual names only
+  the cloud library. But Rokid names NO folder path on its own pages: no DCIM,
+  no folder name of any kind. So the article states the destination as Rokid
+  names it (the phone's photo app) and checks by file name and date in the
+  gallery, never by a path or a folder it types. Unlike Reolink, which DOES
+  name a shared folder on the phone, Rokid names nothing — so there is NO
+  From-picker route for just the Rokid Glasses photos, and the article says
+  so, rather than claiming a test that never ran.
+- Gate note (verified from Rokid's own sources + code at base 50ef0b0b this
+  run): sync step — Rokid's own help centre on Rokid's own site
+  (global.rokid.com/en-hispano/pages/faq, read first-hand this run, crawled
+  2026-11-30 13:34 UTC): "1. Enable Bluetooth on your smartphone, then pair
+  the glasses with your phone through the Hi Rokid app. 2. Tap the Gallery
+  icon on the app's home screen. At the top of the Gallery, you will see the
+  number of photos and videos waiting to be synced. 3. For tasks that require
+  a high-speed connection, such as transferring media files or updating the
+  firmware, your phone will temporarily connect to the glasses' built-in
+  Wi-Fi network. On an iOS device, accept the Join Wi-Fi Network request to
+  begin transferring the files to the Hi Rokid app." The destination and the
+  sync-removes fact, first-hand (same help centre): "With Rokid glasses, you
+  can capture media using the function button on your glasses frame or by
+  using Rokid AI. By default, a short press of the function button on Rokid
+  Glasses and Rokid AI Glasses Style takes a photo, while a long press records
+  a video. You can change these default settings in the Hi Rokid app." — and
+  "The capture LED lets others know when you use your glasses to take photos
+  and record videos for your gallery or streaming. Media you capture with
+  Rokid glasses must be imported to the Hi Rokid app before you can view or
+  share it. Your glasses must be connected to the Hi Rokid app in order to
+  import media. Media is transferred to your phone's photo app and is
+  automatically removed from your glasses during import. Media is presented in
+  the Hi Rokid app Gallery by accessing your phone's photo app with your
+  permission. If you delete media from Gallery, from your photo app, or revoke
+  permission for the Hi Rokid app to access your phone's photo app, media will
+  not appear in Gallery." The app listing, first-hand (Hi Rokid on Google
+  Play, play.google.com/store/apps/details?id=com.rokid.sprite.global.aiapp,
+  read first-hand this run, crawled 2026-11-30 13:37 UTC): "The Hi Rokid app
+  is the core application for connecting to Rokid Glasses, providing
+  photos/videos management, device settings, AI assistant and other features."
+  — and "Photo Album Management: Easily import photos, videos, and recordings
+  from Rokid Glasses to your phone for a better management of your multimedia
+  content." The specs, first-hand (same help centre): "Here are the key
+  specifications of Rokid Glasses: Basic Specifications Weight: Approx. 49g
+  Dimensions: 155 × 49 × 44 mm (temple length × lens width × lens height)
+  Processor: Qualcomm Snapdragon AR1 Gen1 + NXP RT600 RAM: 2GB Storage: 32GB
+  built-in Battery: 210mAh built-in" — and "Camera Sensor: SONY IMX681, 12MP,
+  F2.25 aperture, 109° field of view Photo Resolution: 3024 × 4032 (native
+  3:4), 4K 3:4, 4K 9:16, 3K 4:3 Video Resolution: 3K@30fps 9:16, 2.5K@30fps
+  3:4, 2.5K@30fps 4:3, 2K@30fps 9:16, 2K@30fps 9:19.5" — and "Both feature a
+  12MP Sony sensor supporting video recording at up to 3K at 30fps." The video
+  clips, first-hand (same help centre): "Rokid Glasses/Rokid Ai Glasses Style
+  can record individual video clips of up to 10 minutes in length. You can
+  choose between 15s, 30s, 1 min, 2 min, 3min, 5 min, and 10 min video lengths
+  in Hi Rokid App." The foreground rule, first-hand (same help centre):
+  "After photos and videos are synced, you need to keep the app running in
+  the foreground and wait for the video processing to complete. Switching to
+  the background or force-closing the app will interrupt the algorithm
+  processing." The sync troubleshooting, first-hand (same help centre):
+  "Disconnect your phone from Wi-Fi, switch to a 5G mobile data connection,
+  and try syncing the photos and videos again. If you are using a VPN, please
+  disable it before retrying." The privacy promise, first-hand (same help
+  centre): "We take user privacy very seriously. Your translation history,
+  voice conversations, text content, and related information will not be used
+  to train or improve our AI models, nor will they be reused by us for
+  secondary marketing or unrelated purposes." The account and the requirements,
+  first-hand (same help centre): "Yes. You need a Rokid account to sign in to
+  the Hi Rokid app." — and "Smart phone with a recently released operating
+  system: Android 10 and above (with location services enabled) or iOS 16 and
+  above." The two models, first-hand (same help centre): "Rokid Glasses:
+  Features a dual monochrome green Micro‑LED display for visual overlay.
+  Rokid AI Glasses Style: No display – voice‑only interaction." ABSENCE
+  SEARCHES (Rokid's own help centre, searched first-hand this run, 0 hits
+  each): "subscription" 0, "DCIM" 0, "folder" 0, "1:1" 0, "auto-import" 0,
+  "microSD" 0 — so the article states no subscription, no folder path, no
+  1:1 ratio, no auto-import setting and no card route, because Rokid's own
+  pages name none of them. CORRECTION TO THE BRIEF: the brief listed photo
+  aspect ratios "3:4/1:1/9:16" — Rokid's own help centre lists 3:4, 9:16 and
+  4:3 and contains no "1:1" anywhere, so the article lists the three ratios
+  Rokid names and no other. PROVENANCE NOTES: (1) The Relia checklist
+  (reliahome.ca, "Rokid RV101 Photo Import and Backup Checklist") describes
+  Rokid's own FAQ — "Rokid's current media-import FAQ describes opening
+  Gallery in the paired Hi Rokid app and a temporary glasses Wi-Fi connection
+  for faster transfer" and "imported media moves into the phone's photo
+  library and is removed from the glasses during import" — third-party
+  reporting of Rokid's own FAQ, labelled as such, and it matches Rokid's own
+  words. (2) The "no automatic transfer" fact is third-party reporting
+  (PhoneArena, "Rokid Glasses review: AI glasses with a screen": "these
+  glasses don't transfer files over automatically, so after each session you
+  need to manually transfer over the contents to your phone via the Rokid
+  app") — labelled as such, matching Rokid's own manual sync step, since
+  Rokid's own pages name no auto-import setting. (3) The "deleting from your
+  gallery deletes it from the Rokid app" fact is third-party reporting
+  (PhoneArena: "After the transfer, all of your pics and vids will be
+  available in your phone's gallery and the Rokid app, but they are not
+  separate files: deleting an image from your gallery will delete it from the
+  Rokid app.") — labelled as such, matching Rokid's own delete wording. (4)
+  The "32 GB of internal storage, no card" fact is third-party reporting
+  (Impulse Gamer, "Rokid Glasses Review": "Media and photos are saved
+  directly to the 32GB of internal storage") — labelled as such, matching
+  Rokid's own "32GB built-in" storage line, and Rokid's own pages document no
+  card route at all — so the article names none, and the bulk route is the
+  phone copy, a computer job. (5) The "use your existing backup method, then
+  check that the intended file is present" bulk-route wording is third-party
+  reporting (Relia checklist) — labelled as such, matching Rokid's own
+  sync-to-phone wording. (6) The per-aspect megapixels (12MP 3:4, 9MP 9:16,
+  6.8MP 4:3) are third-party reporting (Impulse Gamer) — NOT used in the
+  article; the article uses only Rokid's own sensor and resolution list.
+- Limits: the sync is one Gallery visit per pending batch; Rokid documents
+  no select-all for captures and no whole-glasses step, so glasses with fifty
+  moments are one Gallery visit for the batch, and there is no step in this
+  article that turns it into a folder. Rokid's own help centre names NO
+  auto-import setting — the sync is manual, one Gallery visit per batch — so
+  a capture waits on the glasses until you sync it by hand. The sync removes
+  the photo from the glasses, so the phone copy is the only copy after the
+  sync — and deleting in the Gallery deletes it from the phone's photo app
+  too. After syncing, keep the app in the foreground until video processing
+  finishes — switching to the background or force-closing interrupts it. A
+  stalled sync is a network problem first: disconnect from Wi-Fi, switch to
+  5G, disable any VPN, then retry. No subscription is named anywhere in
+  Rokid's own pages — unlike Ring, whose snapshots require one. A capture
+  that shows in the app's Gallery view is a view of the phone's photo app,
+  not a separate file — the gallery check is the only proof the default run
+  sees it. The bulk route is for photos already on the phone, copied to a
+  computer the way you would any photo — captures still on the glasses never
+  land on the computer at all. The glasses hold 32 GB of built-in storage —
+  sync the captures that matter before they fill up. An import that arrives
+  under a generic name is checked by date, not by name. A capture that only
+  shows in the app may still need syncing — the end-to-end coverage of
+  photo-app-only syncs is untested.
+- Honest centre (verified from Rokid's own sources + code at base 50ef0b0b
+  this run): a Rokid Glasses photo is not on the phone until the Hi Rokid app
+  syncs it — and taking a photo with the glasses is taking it onto the
+  glasses, not onto the phone. The capture is the photo the glasses took — a
+  short press of the function button — and the sync is the step that moves it
+  off the glasses: tap the Gallery icon on the app's home screen, read the
+  count waiting to be synced, and it lands in your phone's photo app, as
+  Rokid names it. Unlike Arlo, which names only the cloud library, Rokid DOES
+  name a destination on the phone — the phone's photo app — so the gallery
+  check is stronger here: Rokid itself says the sync lands in "your phone's
+  photo app". Unlike Reolink, which names the Reolink folder in internal
+  storage, Rokid names NO folder on the phone — so there is NO From-picker
+  route for just the Rokid Glasses photos, and the article says so, rather
+  than claiming a test that never ran. The sync is the step that gets a
+  glasses capture onto the phone — Gallery, sync — and the gallery check is
+  the proof it landed as a file. Unlike Meta, Rokid documents no auto-import
+  at all — the sync is manual, one Gallery visit per batch — and unlike Meta,
+  Rokid promises your content is not used to train its AI. Unlike Ring, there
+  is no subscription behind the sync at all. Sharing sends a synced photo out
+  of the app — it does not save it; the sync removes the glasses' copy, so
+  the phone copy is the only copy after it. The default run covers a synced
+  Rokid Glasses photo that shows in the gallery — MediaStore read, no folder
+  filter (app/src/main/java/dev/dzianisv/snapdisk/backup/PhotoQuery.kt:38-60,
+  selection null :60, DATE_TAKEN with DATE_MODIFIED fallback :56-58) — stated
+  WL-246 form, conditional, not asserted outright. The picker route that does
+  exist keeps recognised photo and video extensions (isMediaName :125,
+  extensions incl .jpg :132 and .mp4 :136) and walks the picked tree
+  (PhotoQuery.kt:90, :97) from the system folder picker
+  (MainActivity.kt:168, :169). Pro $9.99 once (ProPrefs.kt:40), 5 GB free per
+  run (:42), no INTERNET (0 in manifest), no WAKE_LOCK (0 in manifest),
+  minSdk 24 (app/build.gradle.kts:12), applicationId dev.dzianisv.snapdisk
+  (:11), versionName 0.1.3 (:15). No install count for SnapDisk (none
+  exists); no VaultDrive price in the article (comparison link only).
+  Screen-off continuation under battery saver UNVERIFIED — no WakeLock code in
+  the repo (0 WAKE_LOCK matches, verified this run via code search) — stated in
+  TL;DR + "What to avoid" (WL-182 form); no end-to-end Rokid Glasses sync
+  backup test exists, marked Untested.
+- What the search results actually offer: three phrasings, scored live this
+  run, plus the supervisor's claim-check phrasings. Phrasing 1, "save Rokid
+  Glasses photos to USB from Android" (lead, this run, first-hand): our own
+  SnapDisk articles (transfer-photos-to-usb-automatically, usb-photo-backup)
+  plus generic phone-to-USB guides (YouTube, askfilo, thedroidguy) — no
+  Rokid guide, no joined guide. Phrasing 2, "Rokid Glasses app imported
+  photos where saved phone gallery folder" (lead, this run, first-hand):
+  third-party reviews (PhoneArena, digitalreviews, Impulse Gamer, WhistleOut)
+  plus the Relia checklist plus Rokid's own help centre plus the Hi Rokid app
+  listings — the sync step and the phone's photo app live in Rokid's own
+  pages, not in any guide, and no guide joins them to a USB drive. Phrasing
+  3, "transfer Rokid Glasses photos to USB flash drive Android phone" (lead,
+  this run, first-hand): the PhoneArena review plus generic phone-to-USB
+  guides (YouTube, askfilo) plus the Hi Rokid Play listing plus our own
+  transfer-photos-to-usb-automatically article — no Rokid-Glasses-photos-to-
+  USB guide at all, no joined guide. The supervisor's claim-check phrasings:
+  "save Rokid Glasses photos to USB from Android" — Rokid's own help centre
+  says "Media is transferred to your phone's photo app" — and "transfer
+  Rokid Glasses photos to USB flash drive Android phone" — Rokid's own pages
+  stop at the phone's photo app, no USB leg. No Rokid-Glasses-photos-to-USB
+  guide exists on any phrasing. Own site (lead, this run, first-hand — not
+  only the supervisor's pre-check): 0 "rokid" hits in WORKLOG.md (whole file,
+  18,265 lines, read this run at base 50ef0b0b); 0 "rokid" hits in searches.md
+  (whole file, 33,804 lines, read this run at base 50ef0b0b — including the
+  "Not a gap" section, lines 5871–22618, 0 hits there too, read, no kill —
+  checked for rokid and Hi Rokid, both 0); 0
+  "rokid-glasses-photos-to-usb" slugs in feed.xml (244 items), sitemap.xml
+  (248 urls), blog index, llms.txt, llms-full.txt, searches.md, WORKLOG.md
+  before writing; live URL 404 (rokid-glasses-photos-to-usb.html, verified
+  this run via curl, HTTP 404); no docs/rokid-glasses-photos-to-usb.html.
+  Article file: docs/rokid-glasses-photos-to-usb.html. Never scored, never
+  killed. (Claim-check note: the "Not a gap" section is lines 5871–22618 —
+  it ends at "## Winners and what changed" — and it holds 0 "rokid", 0 "Hi
+  Rokid", 0 "smart glasses" and 0 "glasses" hits, read this run, no kill.
+  The "smart glasses" mentions elsewhere in the file are the WL-340 and
+  WL-341 rows' frame mentions, not a Rokid entry.) Rokid Glasses is the third smart glasses / AI glasses in the series
+  (Ray-Ban Meta LIVE, WL-340, Query 289, is the first; Oakley Meta LIVE,
+  WL-341, Query 290, is the second; the dashcam frame is closed: DJI LIVE,
+  WL-296; GoPro LIVE, WL-295; Insta360 LIVE, WL-308; 70mai LIVE, WL-328; Nexar
+  LIVE, WL-329; DDPAI LIVE, WL-331; Viofo LIVE, WL-332; Thinkware LIVE, WL-333;
+  Autel + Parrot + Skydio + Garmin KILLED — no step, no folder; the mirrorless-
+  camera frame is closed: Nikon + Sony live; Canon, Fujifilm, Lumix, OM System,
+  Leica, Ricoh/Pentax, Hasselblad killed; Reolink LIVE, WL-334, first security
+  camera; Arlo LIVE, WL-335, second security camera; Wyze LIVE, WL-338, third
+  security camera; Ring LIVE, WL-339, fourth security camera; Eufy KILLED,
+  Query 285, WL-336 — video-only, no photo step, no folder; Blink KILLED, Query
+  286, WL-337 — no photo step, no folder in Blink's own sources). NOT a
+  re-dispatch: the smart-glasses frame is the glasses-to-phone import, not the
+  phone-to-USB copy; the generic phone-to-USB guides and our own
+  videos-to-usb article cover the copy half only. Query 291 stays assigned to
+  this row.
