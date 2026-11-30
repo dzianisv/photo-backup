@@ -31931,3 +31931,210 @@ unchanged (already "Back up photos & videos to a USB disk").
   not a kill.
 - Queued next: the dashcam series continues on the supervisor's brief —
   queued names, NOT started here: Viofo, Thinkware.
+### 281. "Save Viofo photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 281 (WL-332).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a Viofo dashcam photo on Android, downloaded in the VIOFO app into the
+  Local Album, onto a USB drive plugged into the phone, no computer — with
+  the download step stated (Viofo's own A229 Pro page: "enabling superfast
+  downloads of photos and videos" — and the new-app blog: "Download multiple
+  video files at once with stable and fast transfer speeds" and "Manage SD
+  card files—download, delete, or share clips directly from the app"), the
+  destination named honestly (the Local Album — Viofo's own new-app blog:
+  "Access your Local Album to view videos and photos downloaded to your
+  phone" — with the honest caveat that Viofo never defines the Local Album
+  as the app's storage the way DDPAI does, and never says a file is "saved
+  to the Local Album", so the article states it as Viofo names it and
+  checks by file name and date), the screenshot kept apart from the
+  original (Viofo's own app-update blog: "Save as Photo — capture a
+  screenshot while viewing footage in the App and save it to your phone"),
+  the Wi-Fi Station Mode browser route stated (Viofo's own blog: browse and
+  download "using a computer or mobile browser connected to the same
+  network" — videos named, photos not named), the no-cloud fact stated
+  (Viofo's own FAQ: "The VIOFO dash cam does not support cloud storage; all
+  recordings are saved to the SD card"), the no-auto-download fact stated
+  (Viofo's own pages name no setting that saves photos to the phone on its
+  own, unlike DDPAI), and the computer bulk route marked as the computer
+  job it is (the manuals, as mirrored: pull the memory card, open the DCIM
+  folder on a computer — DCIM/Movie, DCIM/Photo — the snapshots live in
+  DCIM/Photo).
+- Gate: PASS (Viofo's own sources, read first-hand this run, Nov 29–30,
+  2026 — see the gate note below). Viofo's own sources name BOTH halves:
+  the download-to-phone step in the VIOFO app AND the on-phone destination
+  (the Local Album). Viofo names no filesystem path and no folder name for
+  that destination — so the article states the destination as Viofo names
+  it and checks by file name and date, never by folder name. No From-picker
+  route for just the Viofo photos from the app download: Viofo names no
+  shared folder on the phone — so the article offers the default run for a
+  downloaded photo that shows in the gallery, and says so, rather than
+  claiming a test that never ran. The one exception is the browser route: a
+  file downloaded through the phone browser in Wi-Fi Station Mode lands in
+  Downloads by Android convention, and Downloads is a shared folder the
+  picker can point at — stated as Android's behaviour, untested end to end
+  for this flow.
+- Gate note (verified from Viofo's own sources + code at base 52eae2a
+  this run): download step — Viofo's own new-app blog on its own site
+  (viofo.com/blogs/viofo-car-dash-camera-guide-faq-and-news/get-to-know-the-new-viofo-app-smart-control-for-your-dash-cam,
+  read first-hand this run, crawled 2026-11-30 03:31 UTC): "Download
+  multiple video files at once with stable and fast transfer speeds." — and
+  "Manage SD card files—download, delete, or share clips directly from the
+  app." — and "Access your Local Album to view videos and photos downloaded
+  to your phone." — and the live-view controls "open the gallery, start/stop
+  recording, or take photos." The photo half, first-hand (Viofo's own A229
+  Pro product page, viofo.com, read first-hand this run, crawled
+  2026-11-30 03:36 UTC): "The dashcam supports seamless connectivity to
+  your smartphone via a USB2.0 Type-C to Type-C data cable, enabling
+  superfast downloads of photos and videos. Specifically, the download speed
+  is up to 20MB/s on iPhone 16." — and "This data transfer method is
+  compatible with the iPhone 15/16 series and newer versions of Android
+  smartphones." — and the voice control: "A229 Pro comes with an advanced
+  voice control feature, which allows you to start recording, take photos,
+  and turn on/off W-iFi with simple spoken commands in multiple languages
+  (English/Chinese/Russian/Japanese)." The screenshot step, first-hand
+  (Viofo's own app-update blog,
+  viofo.com/blogs/viofo-car-dash-camera-guide-faq-and-news/viofo-dashcam-app-update-faster-playback-easier-editing-smarter-file-management,
+  read first-hand this run, crawled 2026-11-30 03:31 UTC, published
+  2026-08-13): "Save as Photo — Bumps and collisions happen in a very short
+  time. To capture important evidence, you can capture a screenshot while
+  viewing footage in the App and save it to your phone—when it matters." —
+  and "Save as Live Photo (iOS Only)". Destination — the same new-app blog:
+  "Access your Local Album to view videos and photos downloaded to your
+  phone." CAVEAT: Viofo names the Local Album as the place to view
+  downloaded photos, but unlike DDPAI it never defines the Local Album as
+  the app's storage and never says a file is "saved to the Local Album" —
+  so the article states the destination as Viofo names it, the Local Album,
+  and never invents a path or a folder. Viofo names no filesystem path and
+  no folder name — a third-party tutorial (Dashcam Singapore reel, Nov 5,
+  2026) claims the download saves "to the phone's gallery" — third-party,
+  not Viofo's own words, not a documented location — so the article does
+  not lean on it. The no-cloud fact, first-hand (Viofo's own FAQ page,
+  viofo.com/pages/faq, read first-hand this run, crawled 2026-11-30 03:40
+  UTC): "The VIOFO dash cam does not support cloud storage; all recordings
+  are saved to the SD card." — and "There is no cloud storage via an online
+  account; footage is stored locally on the SD card." The Wi-Fi Station
+  Mode route, first-hand (Viofo's own blog,
+  viofo.com/blogs/viofo-car-dash-camera-guide-faq-and-news/how-to-enable-wi-fi-station-mode-on-your-viofo-dashcam,
+  read first-hand this run, crawled 2026-11-30 03:39 UTC, updated
+  2026-11-29): "Wi-Fi Station Mode allows your VIOFO dashcam to connect
+  directly to your home network, enabling convenient remote access to
+  dashcam files. Once in this mode, you can browse and download videos
+  using a computer or mobile browser connected to the same network." — and
+  "Open a web browser on a computer or smartphone connected to the same
+  Wi-Fi network as your dashcam. Type the IP address of the dashcam into
+  the browser's address bar. Navigate to the File Folder in the web
+  interface. Now you can browse and download your recorded files directly
+  from the web." — models: A329 Series, A229 Ultra, A229 Pro, A229 Plus,
+  A139 Pro, A139, A119 Mini 2, A119M Pro, A129 Duo. The card folders,
+  second-hand (Viofo's own site does not publish the card folder layout;
+  the manuals as mirrored): the A229 Pro manual as mirrored on
+  manuals.plus — "Camera Files: Browse, download, and delete recorded
+  videos and photos." — "Loop recording files are saved in the \DCIM\Movie
+  folder." — "Video files are typically stored in folders like DCIM\Movie
+  and DCIM\Photo on the microSD card." — and the A119 Mini 2 manual as
+  mirrored on manualspro.net — "Snapshot | DCIM / Photo". PROVENANCE
+  NOTES: (1) The "Take Photo" voice command is Viofo's own words on the
+  A229 Pro product page, read first-hand — the A229 Pro blog repeats it in
+  the search results, not fetched first-hand. (2) The card folders are
+  mirror text, not viofo.com text — the article says so and names them
+  only for the computer route. (3) The Dashcam Singapore gallery claim and
+  the BlackboxMyCar "Album or Local Album" line are third-party — the
+  article names neither as Viofo's destination.
+- Limits: the download is one photo — or one selected set — at a time;
+  Viofo documents no select-all for photos — the multi-select Viofo
+  documents is for videos ("select all the videos you need at once") — and
+  Viofo documents no auto-download setting, so a photo waits on the camera
+  until you download it by hand. A photo that only shows inside the VIOFO
+  app's Local Album and not in the phone gallery may not be in the media
+  index — share it out of the app first, then check the gallery. "Save as
+  Photo" is a screenshot, not the original file — the Live Photo version is
+  iOS only. The Wi-Fi Station Mode browser route names videos, not photos.
+  There is no cloud — the FAQ says so twice over — so there is no cloud
+  copy to fall back on. The bulk route needs a computer. A download that
+  arrives under a generic name is checked by date, not by name. A
+  downloaded photo that does not show in the gallery may still have
+  downloaded — the end-to-end coverage of gallery-invisible downloads is
+  untested, and the article states the code's rule rather than a tested
+  result.
+- Honest centre (verified from Viofo's own sources + code at base
+  52eae2a this run): a Viofo photo is not on the phone until the VIOFO app
+  downloads it — and viewing it in the app is viewing the camera over
+  Wi-Fi, not a file on the phone. The download is the photo you picked — or
+  the set you selected — and it lands in the Local Album, as Viofo names
+  it: the place to view "videos and photos downloaded to your phone".
+  Unlike Nexar, Viofo does take real still photos — app snapshot, voice
+  snapshot "Take Photo" — so the "photos" in the title is literal, and
+  "Save as Photo" is the screenshot half, kept apart from the original
+  file. The destination is the Local Album, as Viofo names it — no path,
+  no folder name, never invented; Viofo never defines the Local Album as
+  the app's storage the way DDPAI does, so the article states it and
+  checks by file name and date, never by folder name. Sharing sends a
+  downloaded photo out of the app — it does not download it; there is no
+  auto-download setting to enable, and no cloud. The default run covers a
+  downloaded Viofo photo that shows in the gallery — MediaStore read, no
+  folder filter
+  (app/src/main/java/dev/dzianisv/snapdisk/backup/PhotoQuery.kt:38-60,
+  selection null :60, DATE_TAKEN with DATE_MODIFIED fallback :56-58) —
+  stated WL-246 form, conditional, not asserted outright. Unlike the NAS
+  cases and unlike Samsung Internet (Downloads), Viofo names NO shared
+  folder on the phone for the app download — so there is NO From-picker
+  route for just the Viofo photos from the app (the Local Album is the
+  app's own album, not a folder the picker points at), and the article says
+  so rather than claiming a test that never ran. The one exception is the
+  browser route: a file downloaded through the phone browser in Wi-Fi
+  Station Mode lands in Downloads by Android convention, and Downloads is
+  a shared folder the picker can point at — stated as Android's behaviour,
+  untested end to end for this flow. The picker route that does exist keeps
+  recognised photo and video extensions (isMediaName :125, extensions incl
+  .jpg :132 and .mp4 :136). Pro $9.99 once (ProPrefs.kt:40), 5 GB free per
+  run (:42), no INTERNET (0 in manifest), minSdk 24
+  (app/build.gradle.kts:12), applicationId dev.dzianisv.snapdisk (:11).
+  No install count for SnapDisk (none exists); no VaultDrive price in the
+  article (comparison link only). Screen-off continuation under battery
+  saver UNVERIFIED — no WakeLock code in the repo (0 WAKE_LOCK matches,
+  verified this run via code search) — stated in TL;DR + "What to avoid"
+  (WL-182 form); no end-to-end Viofo-download backup test exists, marked
+  Untested.
+- Evidence: gap verified with three phrasings (lead, this run,
+  first-hand) plus the supervisor's two claim-check phrasings — phrasing 1,
+  "VIOFO A229 manual download photos to phone app album" (lead, this run,
+  first-hand): the Dashcam Singapore tutorial (Facebook/Instagram reels,
+  Nov 5, 2026), the BlackboxMyCar A229 Duo review, the manuals.plus A229
+  Pro manual mirrors, and Viofo's own A229 Plus/Pro product pages — no
+  Viofo-photos-to-USB guide; phrasing 2, "site:viofo.com app download
+  photo album folder Android" (lead, this run, first-hand): Viofo's own
+  new-app blog, app-update blog, app page, A119 Mini 2 blog, firmware
+  guide, A329S firmware notes, and A229 Plus/Pro product pages — the
+  download step and the Local Album live in Viofo's own pages, not in any
+  guide; phrasing 3, "VIOFO support user manual A119 Mini 2 download photo
+  app "local album" OR gallery" (lead, this run, first-hand): the
+  BlackboxMyCar app guide, the manuals.plus/manualspro.net A119 Mini 2
+  manual mirrors, and the sc-journal manual index — all stop at the phone,
+  no joined guide, no folder named by Viofo; phrasing 4, the supervisor's
+  claim-check phrasings this run (first-hand): "save Viofo photos to USB
+  from Android" — only our own articles plus generic OTG guides — and a
+  Viofo-photos-to-USB phrasing — Viofo's own blog plus third-party app
+  guides, no joined guide. No Viofo-photos-to-USB guide exists on any
+  phrasing. Own site: 0 dedicated "viofo" rows in WORKLOG.md (whole file,
+  18,177 lines, read this run at base 52eae2a — the 3 "viofo" hits are
+  passing text inside the WL-329, WL-330 and WL-331 queue lines); 0
+  "viofo" kills in searches.md (whole file, 31,933 lines, read this run at
+  base 52eae2a — including the "Not a gap" section, lines 5871–22442, read,
+  no kill — the only "viofo" hit in the section is passing text inside the
+  Garmin Query 279 kill entry at 22427, and the other 3 hits are the
+  WL-329/WL-331 queue lines at 31538, 31740 and 31933); 0
+  "viofo-photos-to-usb" slugs in feed.xml (236 items), sitemap.xml (240
+  urls), blog index, llms.txt, llms-full.txt, searches.md, WORKLOG.md
+  before writing; live URL 404 (viofo-photos-to-usb.html, verified this run
+  via curl, HTTP 404); no docs/viofo-photos-to-usb.html. Never scored,
+  never killed. Viofo is the seventh dashcam in the series (DJI LIVE,
+  WL-296; GoPro LIVE, WL-295; Insta360 LIVE, WL-308; 70mai LIVE, WL-328;
+  Nexar LIVE, WL-329; DDPAI LIVE, WL-331; Autel + Parrot + Skydio + Garmin
+  KILLED — no step, no folder). NOT a re-dispatch: the dashcam frame is the
+  camera-to-phone download, not the phone-to-USB copy; the generic
+  phone-to-USB guides (thedroidguy, howtogeek) and our own videos-to-usb
+  article cover the copy half only. Query 281 stays assigned to this row.
+- Counts now (once merged): 237 articles, 236 scored queries; recent kills:
+  Garmin Query 279 (WL-330, merged Nov 29); WL-327 was a STOP re-dispatch,
+  not a kill.
+- Queued next: the dashcam series continues on the supervisor's brief —
+  queued names, NOT started here: Thinkware.
