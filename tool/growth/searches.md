@@ -32916,3 +32916,222 @@ unchanged (already "Back up photos & videos to a USB disk").
   the phone-to-USB copy; the generic phone-to-USB guides and our own
   videos-to-usb article cover the copy half only. Query 284 stays assigned
   to this row.
+### 287. "Save Wyze photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 287 (WL-338).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a Wyze camera photo on Android, taken in the Wyze app, saved onto the
+  phone, onto a USB drive plugged into the phone, no computer — with the save
+  step stated (Wyze's own v3 article: "Take Photo: Take a picture of the
+  stream from the Live Stream screen."), the destination stated honestly as
+  the Album and the phone's album or gallery with NO folder named (Wyze's own
+  pages name no folder path at all — no DCIM, no Wyze folder, no Downloads
+  folder — and the DCIM > WYZE layout is Wyze's own forum users reporting
+  where they found the files, not Wyze's own words), the still-photo half
+  stated (the snapshot is a still of the live view, taken by hand in live
+  view only), the cloud corner stated (Cam Plus keeps cloud event videos
+  for 14 days — not a photo backup), the no-auto-download fact stated (no
+  Wyze support page read for this article names an auto-download setting),
+  and the card bulk route marked as the card job it is (Wyze's own Outdoor
+  article: retrieve a time-lapse "directly from the microSD card by removing
+  the card from the camera and reading it with another device, such as a
+  phone, tablet, and/or computer" — and the card holds the camera's
+  continuous recording, not the snapshots, which land in the Album).
+- Gate: PASS (Wyze's own sources, read first-hand this run, Nov 30, 2026 —
+  see the gate note below). Wyze's own sources name the save-to-phone step
+  AND the download step, and name the destination as the Album and the
+  phone's album or gallery — a destination ON the phone, stronger than Arlo,
+  whose manual names only the cloud library. But Wyze names NO folder path
+  on its own pages: no DCIM, no Wyze folder, no Downloads folder. So the
+  article states the destination as Wyze names it (the Album and the
+  gallery) and checks by file name and date in the gallery, never by a
+  path or a folder it types. Unlike Reolink, which DOES name a shared folder
+  on the phone, Wyze names nothing — so there is NO From-picker route for
+  just the Wyze photos, and the article says so, rather than claiming a test
+  that never ran.
+- Gate note (verified from Wyze's own sources + code at base 3d25c7a this
+  run): save step — Wyze's own "Using your Wyze Cam v3" article on Wyze's
+  own support site
+  (support.wyze.com/hc/en-us/articles/7762869459227-Using-your-Wyze-Cam-v3,
+  "Live Stream Icons", updated March 25, 2026 00:17, read first-hand this
+  run, crawled 2026-11-30 09:29 UTC): "Take Photo: Take a picture of the
+  stream from the Live Stream screen." — and "Record: Record a video of the
+  stream directly from the Live stream screen." — and "Album: All videos
+  and photos saved to the device from this camera will display here." The
+  same step, plainer, first-hand (Wyze's own "Wyze Cam Outdoor Features",
+  support.wyze.com/hc/en-us/articles/7849731370651-Wyze-Cam-Outdoor-Features,
+  "Live Stream Features", read first-hand this run, crawled 2026-11-30
+  09:29 UTC): "Take Photo: Tap Take Photo to save a photo of the Live
+  Stream to your Album." — and "Record: Tap Record to start recording the
+  Live Stream. Tap it again to stop." The download step, first-hand
+  (Wyze's own "Navigating the Events tab",
+  support.wyze.com/hc/en-us/articles/20368674603803-Navigating-the-Events-tab,
+  "To download an Event video", updated October 14, 2025 17:14, read
+  first-hand this run, crawled 2026-11-30 09:29 UTC): "Tap the three dots
+  icon to open the More menu, then tap Download. The video will be saved to
+  your phone's album or gallery." The same step from the other side,
+  first-hand (same v3 article, "To save an Event video", crawled 2026-11-30
+  09:29 UTC): "In the Wyze app, go to the Events tab." — and "Tap on the
+  video you want to save." — and "Tap on the video to display the side
+  menu, then tap More." — and "Tap Download to save the Event to you
+  device." The time-lapse destination, first-hand (Wyze's own "Wyze Cam
+  v1/v2/Pan Features",
+  support.wyze.com/hc/en-us/articles/7990737435547-Wyze-Cam-v1-v2-Pan-Features,
+  "Time Lapse", updated March 24, 2025 20:59, read first-hand this run,
+  crawled 2026-11-30 09:33 UTC): "The Time Lapse video needs to be
+  downloaded from the microSD card to your phone's gallery before you can
+  view it. To do this, make sure that the Wyze app has permission to
+  access your phone's photo gallery, and your smart device is connected
+  via WiFi (these are big files)." The time-lapse download conditions,
+  first-hand (same Outdoor article, "To download and view your
+  Time-Lapse", crawled 2026-11-30 09:29 UTC): "Tap More > Album." — and
+  "If prompted, grant permission to the Wyze app to access your photo
+  gallery." — and "Tap Download to download and view the time lapse(s)."
+  — and "The Wyze app must remain open while downloading a Time-Lapse
+  video. Do not hide or close the app until the download is complete." —
+  and "You can also retrieve the Time-Lapse directly from the microSD
+  card by removing the card from the camera and reading it with another
+  device, such as a phone, tablet, and/or computer." The cloud corner,
+  first-hand (Wyze's own "About Cam Plus",
+  support.wyze.com/hc/en-us/articles/360046278491-About-Cam-Plus,
+  updated November 24, 2026 17:04, read first-hand this run, crawled
+  2026-11-30 09:30 UTC): every Wyze user gets "Cloud Storage - Image
+  Only" and "24/7 Local Recording with MicroSD Card" — and Cam Plus
+  subscribers also get "14 Days of Rollover Video Cloud Storage" —
+  "Automatically back up event videos to the cloud for safekeeping" —
+  and "Cam Plus is available on all Wyze Cam Devices except Wyze Cam v1
+  and Wyze Window Bird Cam." The card-vs-cloud table, first-hand
+  (Wyze's own "How do Cam Plus and a microSD card compare?",
+  support.wyze.com/hc/en-us/articles/7372980709275-How-do-Cam-Plus-and-a-microSD-card-compare,
+  updated May 14, 2026 18:35, read first-hand this run, crawled
+  2026-11-30 09:32 UTC): microSD card — 24/7 event recording, local
+  storage, "Up to 4 Days with 32 GB"; Cam Plus — motion-triggered event
+  recording, cloud storage, "14 Days" — and "Cam Plus comes with handy
+  14-day cloud storage that can be your backup if your cam is ever
+  stolen." — and "Wyze Cam Outdoor v1/v2 and Wyze Battery Cam Pro do not
+  support 24/7 Continuous Recording." — and "Wyze Battery Cam Pro, Wyze
+  Video Doorbell, and Wyze Video Doorbell Pro do not support Local
+  Recording." Wyze's own pages name NO folder path: no DCIM, no Wyze
+  folder, no Downloads folder is named anywhere in the five support
+  articles read first-hand this run. PROVENANCE NOTES: (1) The DCIM >
+  WYZE folder layout (DCIM > WYZE > camera model > IMAGE > SNAPSHOT for
+  a photo taken from live view or playback, DCIM > WYZE > EVENT for a
+  downloaded cloud event video) is Wyze's own forum users reporting
+  where they found the files (forums.wyze.com, "I'm so confused about
+  album vs SD card vs record") — never Wyze's — so the article names it
+  as a lead to check in the Files app and leans on the Album and the
+  gallery instead, and treats the gallery check as the proof, not the
+  promise. (2) The "downloaded but not found" wrinkle is Wyze's own
+  community forum (forums.wyze.com), where users describe a download
+  that says "downloaded" and then no file in the gallery, and time-lapse
+  files hidden under Internal storage > HL > API > timelapse in a
+  sub-folder named after the camera's MAC address — community evidence,
+  labelled as such, not Wyze's own words. (3) The "no setting to redirect
+  the Album to a different storage device" fact is Wyze's own forum
+  (forums.wyze.com, "Is there a tip on how to get Wyze app to save my
+  downloads to my phone's SD card?") — community evidence, labelled as
+  such, and it matches what Wyze's own pages show, since no such setting
+  appears in any of them. (4) The "photo resolution depends on your
+  phone's screen resolution" fact is Wyze's own forum
+  (forums.wyze.com, "Take Photo") — community evidence, labelled as
+  such, not Wyze's own words. (5) Wyze's own pages name no card folder
+  layout for the microSD card — so the article names none.
+- Limits: the snapshot is one photo at a time, in live view only; Wyze
+  documents no select-all for snapshots and no auto-download setting, so a
+  photo waits on the camera until you take it by hand. The Events-tab
+  download step is written for event videos — one video at a time — and
+  whether it also downloads a snapshot is not stated by Wyze, so the
+  snapshot's documented home is the Album. A photo that shows in the Album
+  is on the device — the Album lists videos and photos saved to the device
+  — but may not be in the media index, so the gallery check is the only
+  proof the default run sees it. The cloud keeps event videos for 14 days
+  with Cam Plus, and image-only cloud storage without a subscription — and
+  a cloud recording is not a file on the phone — it is not a photo backup.
+  The bulk route needs the microSD card out of the camera, and the card
+  holds the camera's continuous recording and the time-lapse stills — a
+  snapshot you take by hand never lands on it. The battery cameras do not
+  support 24/7 continuous recording, and the Battery Cam Pro and the Video
+  Doorbell models do not support local recording at all. A time-lapse
+  download needs the Wyze app open until it finishes, and gallery
+  permission, or it will not show in the Album. A save that arrives under
+  a generic name is checked by date, not by name. A photo that only shows
+  in the Album may still have saved — the end-to-end coverage of
+  Album-only saves is untested, and the article states the code's rule
+  rather than a tested result.
+- Honest centre (verified from Wyze's own sources + code at base 3d25c7a
+  this run): a Wyze photo is not on the phone until the Wyze app saves it
+  — and viewing the camera in the app is viewing the live feed, not a file
+  on the phone. The snapshot is the photo you take — tap Take Photo in
+  live view, one tap per photo — and it lands in the Album, as Wyze names
+  it: the in-app list of videos and photos saved to the device. Unlike
+  Arlo, which names only the cloud library, Wyze DOES name a destination
+  on the phone — the Album, and your phone's album or gallery — so the
+  gallery check is stronger here: Wyze itself says the download lands in
+  "your phone's album or gallery". Unlike Reolink, which names the Reolink
+  folder in internal storage, Wyze names NO folder on the phone — so
+  there is NO From-picker route for just the Wyze photos, and the article
+  says so, rather than claiming a test that never ran. The download is the
+  step that gets a cloud event video onto the phone — three dots, More,
+  Download — and the gallery check is the proof it landed as a file.
+  Unlike Thinkware, Wyze takes real still photos with a dedicated step —
+  Take Photo in live view — so the "photos" in the title is literal, and
+  an Events-tab download is a video clip, kept apart from the still.
+  Sharing sends a saved photo out of the app — it does not save it; there
+  is no auto-download setting to enable; the cloud is event videos that
+  expire in 14 days, not a photo backup. The default run covers a saved
+  Wyze photo that shows in the gallery — MediaStore read, no folder filter
+  (app/src/main/java/dev/dzianisv/snapdisk/backup/PhotoQuery.kt:38-60,
+  selection null :60, DATE_TAKEN with DATE_MODIFIED fallback :56-58) —
+  stated WL-246 form, conditional, not asserted outright. The picker route
+  that does exist keeps recognised photo and video extensions (isMediaName
+  :125, extensions incl .jpg :132 and .mp4 :136) and walks the picked tree
+  (PhotoQuery.kt:91, :97) from the system folder picker
+  (MainActivity.kt:62, :71). Pro $9.99 once (ProPrefs.kt:40), 5 GB free per
+  run (:42), no INTERNET (0 in manifest), no WAKE_LOCK (0 in manifest),
+  minSdk 24 (app/build.gradle.kts:12), applicationId dev.dzianisv.snapdisk
+  (:11), versionName 0.1.3 (:15). No install count for SnapDisk (none
+  exists); no VaultDrive price in the article (comparison link only).
+  Screen-off continuation under battery saver UNVERIFIED — no WakeLock code
+  in the repo (0 WAKE_LOCK matches, verified this run via code search) —
+  stated in TL;DR + "What to avoid" (WL-182 form); no end-to-end Wyze-save
+  backup test exists, marked Untested.
+- Evidence: gap verified with three phrasings (lead, this run, first-hand)
+  plus the supervisor's claim-check phrasings — phrasing 1, "save Wyze
+  camera photos to USB from Android" (lead, this run, first-hand):
+  generic phone-to-USB guides (thedroidguy, pixoneye), our own articles,
+  one Wyze forum thread (the SD-card redirect question — no joined guide);
+  phrasing 2, "Wyze app downloaded photos where saved phone gallery
+  folder" (lead, this run, first-hand): Wyze's own forum threads only
+  (the where-saved confusion, the DCIM > WYZE folder reports, the hidden
+  time-lapse paths) — the save step and the Album live in Wyze's own
+  support pages, not in any guide; phrasing 3, "transfer Wyze camera
+  snapshots to USB flash drive Android phone" (lead, this run, first-hand):
+  generic OTG guides (askfilo, cloudspress, eyefi), our own SD-card
+  article — no Wyze mention at all, no joined guide; the supervisor's
+  claim-check phrasings (verified pre-check this run): "save Wyze camera
+  photos to USB from Android" — only our own articles plus generic OTG
+  guides — and "transfer Wyze camera snapshots to USB flash drive Android
+  phone" — Wyze's own pages stop at the Album and the gallery, no USB
+  leg. No Wyze-photos-to-USB guide exists on any phrasing. Own site
+  (lead, this run, first-hand — not only the supervisor's pre-check): 0
+  "wyze" hits in WORKLOG.md (whole file, 18,221 lines, read this run at
+  base 3d25c7a); 0 "wyze" hits in searches.md (whole file, 32,918 lines,
+  read this run at base 3d25c7a — including the "Not a gap" section,
+  read, no kill); 0 "wyze-photos-to-usb" slugs in feed.xml (240 items),
+  sitemap.xml (244 urls), blog index, llms.txt, llms-full.txt,
+  searches.md, WORKLOG.md before writing; live URL 404
+  (wyze-photos-to-usb.html, verified this run via curl, HTTP 404); no
+  docs/wyze-photos-to-usb.html. Article file:
+  docs/wyze-photos-to-usb.html. Never scored, never killed. Wyze is the
+  third security camera in the series (the dashcam frame is closed: DJI
+  LIVE, WL-296; GoPro LIVE, WL-295; Insta360 LIVE, WL-308; 70mai LIVE,
+  WL-328; Nexar LIVE, WL-329; DDPAI LIVE, WL-331; Viofo LIVE, WL-332;
+  Thinkware LIVE, WL-333; Autel + Parrot + Skydio + Garmin KILLED — no
+  step, no folder; the mirrorless-camera frame is closed: Nikon + Sony
+  live; Canon, Fujifilm, Lumix, OM System, Leica, Ricoh/Pentax,
+  Hasselblad killed; Reolink LIVE, WL-334, first security camera; Arlo
+  LIVE, WL-335, second security camera; Blink KILLED, Query 286, WL-337
+  — no photo step, no folder in Blink's own sources). NOT a
+  re-dispatch: the security-camera frame is the camera-to-phone save, not
+  the phone-to-USB copy; the generic phone-to-USB guides and our own
+  videos-to-usb article cover the copy half only. Query 287 stays assigned
+  to this row.
