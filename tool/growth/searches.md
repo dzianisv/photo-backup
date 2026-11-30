@@ -32138,3 +32138,197 @@ unchanged (already "Back up photos & videos to a USB disk").
   not a kill.
 - Queued next: the dashcam series continues on the supervisor's brief —
   queued names, NOT started here: Thinkware.
+### 282. "Save Thinkware photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 282 (WL-333).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a Thinkware dashcam photo on Android, downloaded in the Dash Cam Link app,
+  exported into the ThinkwareDashCam album, onto a USB drive plugged into the
+  phone, no computer — with the download step stated (Thinkware's own Help
+  Center: "Recordings stay on the microSD card until downloaded or exported"
+  — and "Re-open the app, navigate to [Downloaded Videos] (or [File List]),
+  and attempt to export the file again"), the destination named honestly
+  (the ThinkwareDashCam album — Thinkware's own Help Center: "Check if an
+  album named ThinkwareDashCam (or Thinkware Dash Cam) exists" — and
+  "Re-export the video from the THINKWARE mobile app to automatically
+  populate the newly created folder" — with the honest caveat that the
+  export step is written for video clips, and no Thinkware-own page
+  documents a separate still-photo export step, so the article states the
+  "photos" as the stills the camera captures and checks by file name and
+  date), the still-photo half stated (Thinkware's own site: "With a
+  built-in manual recording mode and still-image capture, your DASH CAM is
+  always ready to preserve the extraordinary moments of your journey"), the
+  cloud corner stated (THINKWARE CONNECTED keeps uploaded incident and SOS
+  videos for 30 days, video uploads capped at 10 a month on Premium — not a
+  photo backup), the no-auto-download fact stated (Thinkware's own Help
+  Center: "THINKWARE apps generally do not automatically save recordings to
+  your phone or the cloud"), and the computer bulk route marked as the
+  computer job it is (Thinkware's own Help Center: pull the microSD card,
+  copy the MP4 files directly on a PC or Mac — and its own RADAR article
+  names the card folders: cont_rec, evt_rec, manual_rec,
+  motion_timelapse_rec, parking_rec, sos_rec).
+- Gate: PASS (Thinkware's own sources, read first-hand this run, Nov 29–30,
+  2026 — see the gate note below). Thinkware's own sources name BOTH halves:
+  the download-to-phone step in the Dash Cam Link app AND the on-phone
+  destination (the ThinkwareDashCam album). Thinkware names no filesystem
+  path for that destination — so the article states the destination as
+  Thinkware names it and checks by file name and date, never by folder name.
+  No From-picker route for just the Thinkware photos from the app download:
+  Thinkware names no shared folder on the phone — so the article offers the
+  default run for a downloaded photo that shows in the gallery, and says so,
+  rather than claiming a test that never ran.
+- Gate note (verified from Thinkware's own sources + code at base 96598ae7
+  this run): download step — Thinkware's own Help Center on its own site
+  (support.thinkware.com/hc/en-us/articles/56428111383571, "My app shows
+  'Failed to Export' or missing permissions", read first-hand this run,
+  crawled 2026-11-30 04:30 UTC): "Recordings stay on the microSD card until
+  downloaded or exported." — and "Re-open the app, navigate to [Downloaded
+  Videos] (or [File List]), and attempt to export the file again." — and "If
+  you see 'Failed to Export' or cannot save a downloaded clip to your camera
+  roll, check these settings." — and the connect guide
+  (support.thinkware.com/hc/en-us/articles/56452582809747, "How to connect
+  your dash cam to THINKWARE DASH CAM LINK app", read first-hand this run,
+  crawled 2026-11-30 04:35 UTC): "Once connected, use Live View or access
+  recorded files for playback and download." — and "Hold the dash cam's
+  Wi-Fi button for more than 3 seconds, until the LED blinks rapidly and a
+  chime sounds." — and "Enter the default password 123456789" — and "Keep
+  your phone screen on while connected." — and "The dash cam does not record
+  while connected by Wi-Fi." — and the U3000 PRO product page
+  (thinkware.com/global/product/u3000-pro, read first-hand this run,
+  crawled 2026-11-30 04:32 UTC): "download your latest driving videos on the
+  go." The photo half, first-hand (Thinkware's own "Why Get a Dash Cam"
+  page, thinkware.com/company/whygetadashcam, read first-hand this run,
+  crawled 2026-11-30 04:33 UTC): "With a built-in manual recording mode and
+  still-image capture, your DASH CAM is always ready to preserve the
+  extraordinary moments of your journey." Destination — the same
+  Failed-to-Export article: "Check if an album named 'ThinkwareDashCam' (or
+  'Thinkware Dash Cam') exists." — and "If the folder is missing, create a
+  new photo album titled 'ThinkwareDashCam'." — and "Re-export the video
+  from the THINKWARE mobile app to automatically populate the newly created
+  folder." CAVEAT: Thinkware documents the export step for video clips, not
+  separately for still photos — the article states the "photos" as the still
+  images the camera captures, exported through the same download-then-export
+  step, and treats the gallery check as the proof it worked for a still.
+  Thinkware names no filesystem path and no folder name for the album — the
+  article never invents one. The no-auto-save fact, first-hand (same
+  Failed-to-Export article): "THINKWARE apps generally do not automatically
+  save recordings to your phone or the cloud." The cloud corner, first-hand
+  (Thinkware's own CONNECTED page,
+  thinkware.com/global/thinkware-connected, read first-hand this run,
+  crawled 2026-11-30 04:45 UTC): Basic free for 3 years, then $3.49/mo;
+  Premium $8.90/mo; Driving Impact video uploads up to 10/month (Premium);
+  Send SOS Videos up to 10 uploads/month (Premium); Last Parking Location
+  up to 4 images/day (Basic) — and the 30-day retention, first-hand (same
+  Failed-to-Export article): "THINKWARE CONNECTED retains uploaded incident
+  and SOS videos for 30 days from upload." The card folders, first-hand
+  (Thinkware's own RADAR article,
+  support.thinkware.com/hc/en-us/articles/21305282643859, read first-hand
+  this run, crawled 2026-11-30 04:35 UTC): on the mobile viewer Cont /
+  Continuous Incident / Manual / Parking Recording / Parking Incident / SOS
+  Recording — on the memory card cont_rec / evt_rec / manual_rec /
+  motion_timelapse_rec / parking_rec / sos_rec. The deleting-the-app
+  warning, first-hand (same Failed-to-Export article): "Deleting the app can
+  remove recordings downloaded only inside the app." PROVENANCE NOTES: (1)
+  The File List wording ("Navigate to the 'File List' within the app to
+  browse and select videos. You can then play them back or download them to
+  your phone's storage") is the F70 PRO manual as mirrored on manuals.plus
+  — mirror text, not thinkware.com text — the article names it as a mirror
+  and leans on the Help Center instead. (2) The two-stage download-then-
+  export shape is Thinkware's own words in the Failed-to-Export article;
+  BlackboxMyCar describes the same two stages ("downloads to its internal
+  memory before a separate export saves to the phone's album") —
+  third-party corroboration, not leaned on. (3) The bgblur "Download
+  Thinkware Dashcam Videos" guide stops at the phone — no USB leg — and the
+  Facebook/Instagram reels and Best Buy reviews are not guides; the article
+  names none of them as a source.
+- Limits: the download is one photo — or one selected set — at a time;
+  Thinkware documents no select-all for photos and no auto-download
+  setting, so a photo waits on the camera until you download it by hand. A
+  photo that only shows inside the app's Downloaded Videos and not in the
+  phone gallery may not be in the media index — export it again from the
+  app first, then check the gallery. The export step is documented for
+  clips, not separately for stills — the gallery check is the proof for a
+  still. The cloud keeps incident and SOS videos for 30 days with uploads
+  capped — it is not a photo backup. The bulk route needs a computer. A
+  download that arrives under a generic name is checked by date, not by
+  name. A downloaded photo that does not show in the gallery may still have
+  downloaded — the end-to-end coverage of gallery-invisible downloads is
+  untested, and the article states the code's rule rather than a tested
+  result.
+- Honest centre (verified from Thinkware's own sources + code at base
+  96598ae7 this run): a Thinkware photo is not on the phone until the Dash
+  Cam Link app downloads it — and viewing it in the app is viewing the
+  camera over Wi-Fi, not a file on the phone — and the download alone is not
+  enough: the file sits in Downloaded Videos inside the app until the export
+  puts it in the ThinkwareDashCam album. Unlike Viofo, Thinkware names the
+  album by name — ThinkwareDashCam — and unlike DDPAI it never defines the
+  album as the app's storage, so the article states it as Thinkware names it
+  and checks by file name and date, never by folder name. Unlike Nexar,
+  Thinkware does take real still photos — manual recording mode plus
+  still-image capture — so the "photos" in the title is literal, and the
+  export step is the same step Thinkware documents for clips, with the
+  gallery check as the proof for a still. Sharing sends a downloaded photo
+  out of the app — it does not download it; there is no auto-download
+  setting to enable; the cloud is incident and SOS video for 30 days, not a
+  photo backup. The default run covers a downloaded Thinkware photo that
+  shows in the gallery — MediaStore read, no folder filter
+  (app/src/main/java/dev/dzianisv/snapdisk/backup/PhotoQuery.kt:38-60,
+  selection null :60, DATE_TAKEN with DATE_MODIFIED fallback :56-58) —
+  stated WL-246 form, conditional, not asserted outright. Unlike the NAS
+  cases and unlike Samsung Internet (Downloads), Thinkware names NO shared
+  folder on the phone for the app download — so there is NO From-picker
+  route for just the Thinkware photos from the app (the ThinkwareDashCam
+  album is the gallery's album, not a folder the picker points at), and the
+  article says so rather than claiming a test that never ran. The picker
+  route that does exist keeps recognised photo and video extensions
+  (isMediaName :125, extensions incl .jpg :132 and .mp4 :136). Pro $9.99
+  once (ProPrefs.kt:40), 5 GB free per run (:42), no INTERNET (0 in
+  manifest), minSdk 24 (app/build.gradle.kts:12), applicationId
+  dev.dzianisv.snapdisk (:11). No install count for SnapDisk (none exists);
+  no VaultDrive price in the article (comparison link only). Screen-off
+  continuation under battery saver UNVERIFIED — no WakeLock code in the repo
+  (0 WAKE_LOCK matches, verified this run via code search) — stated in
+  TL;DR + "What to avoid" (WL-182 form); no end-to-end Thinkware-download
+  backup test exists, marked Untested.
+- Evidence: gap verified with three phrasings (lead, this run, first-hand)
+  plus the supervisor's two claim-check phrasings — phrasing 1,
+  "site:thinkware.com download photos videos phone app Dash Cam Link"
+  (lead, this run, first-hand): Thinkware's own U3000 PRO page, connect
+  guide, CONNECTED page, and Failed-to-Export article — the download step
+  and the ThinkwareDashCam album live in Thinkware's own pages, not in any
+  guide; phrasing 2, "Thinkware Dash Cam Link app download video to phone
+  gallery album" (lead, this run, first-hand): the Play listings, the
+  BlackboxMyCar guide, the EU store mobile-apps page — no joined guide;
+  phrasing 3, "site:thinkware.com snapshot capture photo still image dash
+  cam app" (lead, this run, first-hand): Thinkware's own "Why Get a Dash
+  Cam" page documents still-image capture, plus the Q850/Q1000/U1000 PRO
+  product pages and the connect guide — the photo half lives in Thinkware's
+  own pages, not in any guide; the supervisor's claim-check phrasings
+  (verified pre-check this run): "save Thinkware dashcam photos to USB flash
+  drive from Android phone" — only our own articles plus generic OTG guides
+  — and "transfer Thinkware dashcam videos photos to USB drive Android
+  phone" — the bgblur download-to-phone guide stops at the phone, no USB
+  leg; the manuals.plus F70 PRO manual: download to phone storage via Dash
+  Cam Link; BlackboxMyCar: downloads to internal memory before a separate
+  export saves to the phone's album — third-party, and no USB leg. No
+  Thinkware-photos-to-USB guide exists on any phrasing. Own site
+  (supervisor pre-check, verified this run — not re-run as the lead's own):
+  0 dedicated "thinkware" rows in WORKLOG.md (the 4 hits are the
+  WL-329/WL-330/WL-331/WL-332 queue lines — passing text); 0 "thinkware"
+  kills in searches.md (the "Not a gap" section's only hit is passing text
+  inside the Garmin Query 279 kill entry at line 22428, read in full, not a
+  kill); 0 "thinkware-photos-to-usb" slugs in feed.xml (237 items),
+  sitemap.xml (241 urls), blog index, llms.txt, llms-full.txt, searches.md,
+  WORKLOG.md before writing; live URL 404 (thinkware-photos-to-usb.html,
+  supervisor pre-check this run); no docs/thinkware-photos-to-usb.html.
+  Never scored, never killed. Thinkware is the eighth dashcam in the series
+  (DJI LIVE, WL-296; GoPro LIVE, WL-295; Insta360 LIVE, WL-308; 70mai LIVE,
+  WL-328; Nexar LIVE, WL-329; DDPAI LIVE, WL-331; Viofo LIVE, WL-332; Autel
+  + Parrot + Skydio + Garmin KILLED — no step, no folder). NOT a
+  re-dispatch: the dashcam frame is the camera-to-phone download, not the
+  phone-to-USB copy; the generic phone-to-USB guides (thedroidguy,
+  howtogeek) and our own videos-to-usb article cover the copy half only.
+  Query 282 stays assigned to this row.
+- Counts now (once merged): 238 articles, 237 scored queries; recent kills:
+  Garmin Query 279 (WL-330, merged Nov 29).
+- Queued next: none — no ninth dashcam name was briefed this run; the
+  supervisor names the next test.
