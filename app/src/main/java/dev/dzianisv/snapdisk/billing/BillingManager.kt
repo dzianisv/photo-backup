@@ -108,8 +108,11 @@ class BillingManager(
                 ),
             )
             .build()
-        c.queryProductDetailsAsync(params) { result, details ->
-            proProduct = details.firstOrNull()
+        c.queryProductDetailsAsync(params) { result, detailsResult ->
+            // PBL 8.x: the callback now returns a QueryProductDetailsResult
+            // wrapper (productDetailsList + unfetchedProductList) instead
+            // of the bare List<ProductDetails> from 7.x.
+            proProduct = detailsResult.productDetailsList.firstOrNull()
             if (result.responseCode != BillingClient.BillingResponseCode.OK) {
                 listener?.onBillingUnavailable(
                     "Could not load the Pro product: ${result.responseCode} ${result.debugMessage}",
