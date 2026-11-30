@@ -32554,3 +32554,189 @@ unchanged (already "Back up photos & videos to a USB disk").
   camera-to-phone save, not the phone-to-USB copy; the generic phone-to-USB
   guides and our own videos-to-usb article cover the copy half only. Query
   283 stays assigned to this row.
+### 284. "Save Arlo photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 284 (WL-335).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  an Arlo camera photo on Android, taken in the Arlo Secure app, saved onto the
+  phone, onto a USB drive plugged into the phone, no computer — with the save
+  step stated (Arlo's own Essential manual: "Tap Snapshot. The snapshot is
+  saved in your library."), the download step stated (same manual: "Tap Feed.
+  Tap a recording. Tap the Menu icon in the upper right corner of the page.
+  Tap Download. Tap OK to confirm."), the destination stated honestly as the
+  library with NO folder named (Arlo's own manual names no on-phone
+  destination at all — no folder, no gallery, no Photos app, no Downloads
+  folder — and the word "gallery" appears nowhere in it), the still-photo
+  half stated (the snapshot is a still of the live view, taken by hand in
+  live view only), the cloud corner stated (Arlo Secure keeps cloud clips
+  for 7, 14, or 30 days by plan — not a photo backup), the no-auto-download
+  fact stated (Arlo's own manual's settings chapter names no auto-download
+  setting), and the computer bulk route marked as the computer job it is
+  (Arlo's own knowledge base: plug a USB drive into the SmartHub or Base
+  Station, turn on Record Locally — and only automatically triggered
+  recordings are saved locally, manual recordings are only saved to the
+  cloud, so a snapshot never lands on the hub's drive).
+- Gate: PASS (Arlo's own sources, read first-hand this run, Nov 30, 2026 —
+  see the gate note below). Arlo's own sources name the save-to-phone step
+  AND the download step, and name the destination as the library — but the
+  library is Arlo's cloud library, not a folder on the phone, and Arlo names
+  NO on-phone destination: no folder, no gallery, no Photos app, no
+  Downloads folder. So the article states the destination as Arlo names it
+  (the library) and checks by file name and date in the gallery, never by a
+  path or a folder it types. Unlike Reolink, which DOES name a shared folder
+  on the phone, Arlo names nothing — so there is NO From-picker route for
+  just the Arlo photos, and the article says so, rather than claiming a test
+  that never ran.
+- Gate note (verified from Arlo's own sources + code at base d0243d6 this
+  run): save step — Arlo's own Essential Outdoor Camera 2nd Generation User
+  Manual on Arlo's own site
+  (www.arlo.com/content/dam/arlo/2024-content/support/user-manual/essential-outdoor2k/User_Manual_Essential_2_Outdoor_and_XL_EN_EU.pdf,
+  "Take a snapshot from live video", p. 17, read first-hand this run,
+  crawled 2026-11-30 06:30 UTC): "Open the Arlo Secure App." — and "Tap
+  Devices." — and "Select camera." — and "Tap Snapshot." — and "The snapshot
+  is saved in your library." The download step, first-hand (same manual,
+  "Download recordings", p. 21, crawled 2026-11-30 06:30 UTC): "Open the
+  Arlo Secure App." — and "Tap Feed." — and "Tap a recording." — and "Tap
+  the Menu icon in the upper right corner of the page." — and "Tap
+  Download." — and "Tap OK to confirm." The destination, first-hand (same
+  manual, "View recordings and snapshots", p. 20, crawled 2026-11-30 06:30
+  UTC): "Your camera stores recordings and snapshots in the library." — and
+  "Your Arlo recordings are sent to your Arlo account in the cloud and stored
+  in your library." — and "You can download recordings from the cloud and
+  save them." — and "You can access your recordings from the Arlo Secure App
+  on your mobile device or by using a web browser to visit
+  https://my.arlo.com/#/login." The manual names NO on-phone destination:
+  the word "gallery" appears nowhere in the manual (find, first-hand this
+  run), and no folder, Photos app, or Downloads folder is named anywhere in
+  it. The cited knowledge-base page does NOT verify: kb.arlo.com/1124513,
+  cited by a third-party guide for the download instructions, now serves the
+  generic Arlo Support Center landing page (read first-hand this run,
+  crawled 2026-11-30 06:30 UTC) — no download steps on it at all. The cloud
+  corner, first-hand (www.arlo.com/en_gb/support/faq/subscriptions-and-payments/what-arlo-subscription-plans-and-cloud-recording-options-are-available,
+  "What Arlo subscription plans and cloud recording options are available?",
+  updated 2026-03-30, read first-hand this run, crawled 2026-11-30 06:32
+  UTC): "With an Arlo Secure subscription, you can record to the Arlo cloud
+  with up to 2K video resolution on a single camera or multiple cameras.
+  Your clips are saved for up to 7 days after recording." — and "With an
+  Arlo Secure Plus subscription, you can record to the Arlo cloud with up to
+  4K video resolution on unlimited cameras. Your clips will be saved for 14
+  days after recording." — and "With an Arlo Secure Pro subscription, you can
+  record to the Arlo cloud with up to 4K video resolution on unlimited
+  cameras. Your clips will be saved for 30 days after recording." — and "When
+  the trial that was included with your camera purchase ends, you have the
+  option to purchase an Arlo Secure or Arlo Secure Plus Plan to continue
+  using features like cloud recording. You can also choose not to have a
+  service plan." — and, without a plan, newer cameras keep live streaming,
+  push notifications, two-way audio, Auto Zoom &amp; Tracking, and "Local
+  Storage recording" — and "Local Storage requires an Arlo SmartHub or Arlo
+  Base Station for most Arlo cameras." — and older cameras (Arlo Pro, Pro 2,
+  Q, Q+, Go, Baby, Wire-Free VMC3030) keep "7-day free cloud recording in up
+  to 1080p resolution, maximum five (5) cameras." The local-storage corner,
+  first-hand (kb.arlo.com/000062818, "How do I set up local storage backups
+  using my Arlo SmartHub or Base Station?", Article ID 000062818, updated
+  09/15/2026, read first-hand this run, crawled 2026-11-30 06:33 UTC):
+  "Only automatically triggered recordings are saved locally to the
+  connected USB device." — and "Manual recordings are only saved to the
+  cloud." — and "If you connect a USB device, the camera records to both
+  the cloud and the USB device." — and "Plug the USB device into one of the
+  USB ports on the back of the Arlo SmartHub or Base Station." — and "Tap or
+  click Storage Settings." — and "Tap or click the Record Locally switch to
+  enable local recording through local storage." — and "A USB 2.0 compatible
+  flash drive or external hard drive with a Type-A connector and at least
+  16GB of available space." — and "Network-attached storage (NAS) devices
+  and drives with multiple partitions are not currently supported." — and
+  "The Arlo SmartHub or Base Station formats storage devices using the FAT32
+  file system, which supports a maximum of 2 TB of storage space." — and "By
+  default, the Overwrite Automatically option is enabled." — and "When
+  enabled, the oldest recordings are automatically deleted when available
+  storage on the USB device is below 20%." — and "Unrelated files that are
+  not in the Arlo folder are not deleted by automatic overwrite." — and "You
+  can safely eject your local storage by tapping or clicking Safely Eject
+  Local Storage at the bottom of the Local Storage Settings screen." PROVENANCE NOTES: (1) The "Save to Device" / "Save Image" three-dot-menu step for snapshots, and the claim that the download lands in the phone's gallery or Downloads folder, are third-party wording (surveillanceguides.com, mefmobile.org, howtogeek.com) — never Arlo's — so the article names them as third-party and leans on the manual instead, and treats the gallery check as the proof, not the promise. (2) The "downloaded but not found" wrinkle is Arlo's own community forum (community.arlo.com), where users describe a download that says "downloaded" and then no file in any folder on the device — community evidence, labelled as such, not Arlo's own words. (3) The earlier Essential manual's download section used the Library tab ("Open the Arlo app. Tap Library. Tap a recording. Tap Download.") — that is the earlier manual as mirrored on manualsfile.com — the article names it as the earlier manual via a mirror and leans on the current manual's Feed step instead. (4) Arlo's own pages name no card folder layout for the hub's drive except the Arlo folder the overwrite note mentions — so the article names none.
+- Limits: the snapshot is one photo at a time, in live view only; Arlo
+  documents no select-all for snapshots and no auto-download setting, so a
+  photo waits on the camera until you take it by hand. The manual's download
+  step is written for recordings — whether it also downloads a snapshot is
+  not stated by Arlo, so the snapshot's documented home is the library. A
+  photo that only shows inside the Arlo app's library is not a file on the
+  phone — Arlo names no folder for it, so there is no From-picker route for
+  just the Arlo photos, and the gallery check is the only proof the default
+  run sees it. The cloud keeps clips for 7, 14, or 30 days by plan, and a
+  cloud recording is not a file on the phone — it is not a photo backup. The
+  bulk route needs a computer, and the hub's USB drive holds only
+  automatically triggered recordings — a snapshot you take by hand never
+  lands on it. A save that arrives under a generic name is checked by date,
+  not by name. A photo that only shows in the library may still have saved
+  — the end-to-end coverage of library-only saves is untested, and the
+  article states the code's rule rather than a tested result.
+- Honest centre (verified from Arlo's own sources + code at base d0243d6
+  this run): an Arlo photo is not on the phone until the Arlo app saves it
+  — and viewing the camera in the app is viewing the live feed, not a file
+  on the phone. The snapshot is the photo you take — tap the icon in live
+  view, one tap per photo — and it lands in the Arlo library, as Arlo names
+  it: the cloud library inside the app. Unlike Reolink, which names the
+  Reolink folder in internal storage, Arlo names NO folder on the phone —
+  so there is NO From-picker route for just the Arlo photos, and the article
+  says so, rather than claiming a test that never ran. The download is the
+  step that gets a cloud recording onto the phone — Feed, tap a recording,
+  Menu, Download, OK — and the gallery check is the proof it landed as a
+  file. Unlike Thinkware, Arlo takes real still photos with a dedicated step
+  — the snapshot in live view — so the "photos" in the title is literal, and
+  a Feed download is a video clip, kept apart from the still. Sharing sends
+  a saved photo out of the app — it does not save it; there is no
+  auto-download setting to enable; the cloud is clips that expire by plan,
+  not a photo backup. The default run covers a downloaded Arlo photo that
+  shows in the gallery — MediaStore read, no folder filter
+  (app/src/main/java/dev/dzianisv/snapdisk/backup/PhotoQuery.kt:38-60,
+  selection null :60, DATE_TAKEN with DATE_MODIFIED fallback :56-58) —
+  stated WL-246 form, conditional, not asserted outright. The picker route
+  that does exist keeps recognised photo and video extensions (isMediaName
+  :125, extensions incl .jpg :132 and .mp4 :136) and walks the picked tree
+  (PhotoQuery.kt:91, :97) from the system folder picker
+  (MainActivity.kt:61, :70). Pro $9.99 once (ProPrefs.kt:40), 5 GB free per
+  run (:42), no INTERNET (0 in manifest), minSdk 24 (app/build.gradle.kts:12),
+  applicationId dev.dzianisv.snapdisk (:11). No install count for SnapDisk
+  (none exists); no VaultDrive price in the article (comparison link only).
+  Screen-off continuation under battery saver UNVERIFIED — no WakeLock code
+  in the repo (0 WAKE_LOCK matches, verified this run via code search) —
+  stated in TL;DR + "What to avoid" (WL-182 form); no end-to-end Arlo-save
+  backup test exists, marked Untested.
+- Evidence: gap verified with three phrasings (lead, this run, first-hand)
+  plus the supervisor's claim-check phrasings — phrasing 1, "save Arlo
+  camera photos to USB from Android" (lead, this run, first-hand):
+  third-party Arlo guides (surveillanceguides, mefmobile) plus generic
+  phone-to-USB guides — no Arlo-photos-to-USB guide; phrasing 2, "Arlo app
+  downloaded photos where saved phone gallery folder" (lead, this run,
+  first-hand): third-party Arlo guides (the "Save to Device" step, the
+  gallery/Downloads claim) plus Arlo's own community forum (the "downloaded
+  but not found" reports) — the save step and the library live in Arlo's own
+  manual, not in any guide; phrasing 3, "transfer Arlo camera snapshots to
+  USB flash drive Android phone" (lead, this run, first-hand): third-party
+  Arlo guides (the hub USB route, the "Save to Device" step), Arlo's own
+  community forum (the hub USB thread — "Manual recordings and snapshots
+  cannot be saved to the USB only to the arlo cloud library"), generic OTG
+  guides (drfone, thedroidguy) — no joined guide; the supervisor's
+  claim-check phrasings (verified pre-check this run): "save Arlo camera
+  photos to USB from Android" — only our own articles plus generic OTG
+  guides — and "transfer Arlo camera snapshots to USB flash drive Android
+  phone" — Arlo's own manual stops at the library, no USB leg; the
+  third-party guides' USB section is the hub's USB port, not the phone's. No
+  Arlo-photos-to-USB guide exists on any phrasing. Own site (lead, this
+  run, first-hand — not only the supervisor's pre-check): 0 "arlo" hits in
+  WORKLOG.md (whole file, 18,210 lines, read this run at base d0243d6); 0
+  "arlo" hits in searches.md (whole file, 32,556 lines, read this run at
+  base d0243d6 — including the "Not a gap" section, read, no kill); 0
+  "arlo-photos-to-usb" slugs in feed.xml (239 items), sitemap.xml (243
+  urls), blog index, llms.txt, llms-full.txt, searches.md, WORKLOG.md before
+  writing; live URL 404 (arlo-photos-to-usb.html, verified this run via
+  curl, HTTP 404); no docs/arlo-photos-to-usb.html. Article file:
+  docs/arlo-photos-to-usb.html. Never scored, never killed. Arlo is the second security camera in the series (the dashcam
+  frame is closed: DJI LIVE, WL-296; GoPro LIVE, WL-295; Insta360 LIVE,
+  WL-308; 70mai LIVE, WL-328; Nexar LIVE, WL-329; DDPAI LIVE, WL-331; Viofo
+  LIVE, WL-332; Thinkware LIVE, WL-333; Autel + Parrot + Skydio + Garmin
+  KILLED — no step, no folder; the mirrorless-camera frame is closed: Nikon
+  + Sony live; Canon, Fujifilm, Lumix, OM System, Leica, Ricoh/Pentax,
+  Hasselblad killed; Reolink LIVE, WL-334, first security camera). NOT a
+  re-dispatch: the security-camera frame is the camera-to-phone save, not
+  the phone-to-USB copy; the generic phone-to-USB guides and our own
+  videos-to-usb article cover the copy half only. Query 284 stays assigned
+  to this row.
