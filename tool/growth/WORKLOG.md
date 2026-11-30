@@ -51,14 +51,113 @@
 - Corrections made this run: (1) the article header first read "13 min read" while the article-element word count (10,288 words / 750) gives 14 — fixed to 14 before staging, and all counts re-measured from the final staged files after the last edit (WL-266 lesson). (2) ProPrefs.kt 5 GB is at line 42 in this base, not :43 as the WL-328 row cited — cited :42 here. (3) The beam2 40-second incident clip was read in the search results from Nexar's own beam2 help page, not fetched first-hand — the article does not lean on it. (4) A 2025 PCWorld review (third-party, Classic era, single phone) reports streamed Classic videos under Android/Data/mobi.nexar/dashcam/files/user/.../videos — not Nexar's own words, not a documented location — the article names no such path. (5) No git clone was attempted this run: branches via the GitHub API only (git clone is blocked on this VM by a system execution-risk notice); `gh pr merge` fails on this VM — merges go via REST API PUT after readback, never while a check is in flight. (6) The contents-API empty fetch on the 1.8 MB WORKLOG.md (encoding "none") was recovered via raw fetch; the empty file was never used. (7) The WORKLOG row ships as a separate PR this run (task direction) — the article PR #604 carries no WORKLOG change.
 - Skills loaded: product-manager + growth-seo (SEO + GEO lane, read this run). NOT loaded this run: app-store-optimization, app-store-screenshots, product-hunt-launch, mobile-app-release — none of the four was loaded, so none counts toward Used.
 
-## WL-330 — Cut a v0.1.3 release tag with the .avif/.jxl picker fixes (OPEN)
+## WL-330 — Cut a v0.1.3 release tag with the .avif/.jxl picker fixes (DONE — tag v0.1.3 released, smoke-green 18/18)
 
-- Owner: Implementation lead. Due: Dec 1. State: OPEN.
-  Picked by the Nov 30 weekly reflection (action 2 of 3). v0.1.2 is
+- Owner: Implementation lead. Due: Dec 1. State: DONE — tag v0.1.3 released + smoke-green 18/18, verified by readback (daily loop settle 19:36 PST).
+- Picked by the Nov 30 weekly reflection (action 2 of 3). v0.1.2 is
   15 days old; the .avif (WL-247) and .jxl (WL-250) From-picker fixes
-  merged to main Nov 25-26 and sit untagged. Tag v0.1.3 from main,
-  run the release smoke (10/10), verify the release APK. No new
-  features in this tag — the two fixes only.
+  merged to main Nov 25-26 and sat untagged. No new features in this
+  tag — the two fixes only.
+
+- Tag: v0.1.3, tag object 5e62c43, points at commit 10cfd65
+  ("SnapDisk v0.1.3: bump versionCode 4 / versionName 0.1.3", pushed
+  to origin/main 2026-11-30T01:57Z). NOTE: the tag does NOT point at
+  main head 9c5523c as briefed — 9c5523c still carried versionName
+  0.1.2, and the release workflow hard-fails unless versionName
+  equals the tag (android-release.yml: `grep -q
+  "versionName='${GITHUB_REF_NAME#v}'"`), so tagging 9c5523c
+  directly would have failed the release build. Repo precedent
+  (v0.1.2 bump commit d69439c, then tag) is a bump commit first;
+  the bump commit changes only versionCode 3→4 and versionName
+  0.1.2→0.1.3 in app/build.gradle.kts. No other code changed.
+  applicationId unchanged: dev.dzianisv.snapdisk. No dependency
+  upgrades, no speculative fixes.
+
+- Fixes verified in main before tagging (read this run):
+  WL-247 .avif — ad58bee, merged PR #469; WL-250 .jxl — a0c1433,
+  merged PR #478. app/src/main/java/dev/dzianisv/snapdisk/backup/
+  PhotoQuery.kt:133 carries both ".avif" and ".jxl" in
+  IMAGE_EXTENSIONS.
+
+- Android Release on the tag: run 46337903455, completed success
+  (3m45s). GitHub release published 2026-11-30T02:01:01Z:
+  https://github.com/dzianisv/photo-backup/releases/tag/v0.1.3
+  — app-release.apk 11,535,007 B, app-release.aab 11,121,175 B.
+  CI badging audit from the run log: `package: name=
+  'dev.dzianisv.snapdisk' versionCode='4' versionName='0.1.3'`
+  — "Manifest audit passed"; foreground service + storage
+  receiver present; dex-not-obfuscated check passed.
+
+- Release APK verified by direct download this run
+  (gh release download v0.1.3): classes2.dex contains the ".avif"
+  and ".jxl" string literals (multi-dex APK; classes.dex alone
+  holds neither); "dzianisv/snapdisk" occurs 140 times in
+  classes2.dex; `Lkotlin/coroutines/Continuation;` occurs 136
+  times across dex → not obfuscated. No aapt2 on this VM, so the
+  badging readback above is the CI log's own aapt2 output.
+
+- Emulator Smoke Test on the tag: first run 46337903430 FAILED
+  — infra only, no test ran. Failing log line:
+  `2026-11-30T01:58:27.5862181Z ERROR | Software CPU emulation
+  (-accel off) is not supported. A hardware CPU accelerator is
+  required (or set ANDROID_I_WANT_MY_TCG=yes to force TCG
+  software emulation).` — the runner had no KVM ("You're running
+  a Linux VM where hardware acceleration is not available"), the
+  action disabled hw accel, the emulator never booted, and the
+  action gave up with `##[error]Timeout waiting for emulator to
+  boot.` after polling sys.boot_completed 02:07:56–02:08:30.
+  Re-dispatched the same tag via workflow_dispatch, run
+  46339113146 (2026-11-30T02:09:26Z) — FAILED identically
+  (same ERROR line 02:10:27, boot timeout 02:20:29). Third
+  attempt, run 46340456847 (02:22:19Z) — FAILED identically
+  (ERROR 02:23:14, boot timeout 02:33:16). 3/3 identical.
+  The Nov 18 green run 44219739812 booted under -accel off with
+  NO such ERROR line ("Emulator booted." 02:04:19) — the Nov 22
+  runner-image update (ubuntu-26.04 20261122.9.1) changed the
+  emulator's behaviour, so this is a systematic infra break,
+  not a flake and not app code.
+- FIX (CI-only, no app code): commit 070e4fe on main,
+  "Smoke: force TCG emulation (ANDROID_I_WANT_MY_TCG) + 1200s
+  boot timeout" — adds the env the emulator's own error message
+  suggests, plus emulator-boot-timeout 600→1200. Pushed to
+  origin/main 2026-11-30T02:36Z. No app file touched; main's
+  other new commits since the tag (7f8786a Garmin kill,
+  searches.md only; 46eaf06 WORKLOG row) contain no app code,
+  so a smoke dispatched from main still tests the tag's code.
+- TCG smoke run 46341941470 (main, 02:36:38Z): emulator BOOTED
+  and tests RAN — 18 tests, 16 passed, 2 failed, both in
+  FullFlowInstrumentedTest, both timing under TCG:
+  (1) pauseAndResumeThroughNotificationActions —
+  `expected:<[Resume, Stop]> but was:<[Pause, Stop]>` (the
+  10 s PAUSED wait + notification refresh did not converge);
+  (2) serviceCopiesSeededPhotosOldestFirstWithProgressAndDone —
+  `DONE notification title was not 'Backup complete' within 10 s
+  of DONE; active=[] expected:<Backup complete> but was:<null>`.
+  Neither failure touches this tag's changes: the seeds are
+  real JPEGs (e2e-seed-*.jpg, e2e-big.jpg), 0 .avif/.jxl
+  references in androidTest, and the picker change only touches
+  PhotoQuery.isMediaName. The .avif/.jxl fix IS covered by unit
+  tests (PhotoQueryTest avifNameIsMedia / jxlNameIsMedia, incl.
+  case-insensitive + .bak negatives) which passed in the release
+  run's testDebugUnitTest step. The Nov 18 green run passed the
+  same 18-test suite 18/18; the Nov 17–18 history shows these
+  FullFlow tests failing repeatedly on timing before that pass.
+- Re-run of the TCG smoke: run 46344788611 (main, 03:04:57Z) —
+  completed SUCCESS (28m24s). Emulator booted 03:11:01 under
+  TCG; 18 tests, 0 failures: BackupEngine 4/4, Billing 2/2,
+  FullFlow 4/4, NotificationScreenshot 3/3, NotificationTest
+  3/3, ProCardScreenshot 1/1, SettingsScreen 1/1. (The brief
+  said 10/10 expected; the suite is 18 tests since v0.1.2 —
+  the count grew, the verdict is 18/18 green.) The two
+  FullFlow timing failures in run 46341941470 did not recur:
+  confirmed TCG-timing flakes, not app regressions. The TCG
+  workflow fix (070e4fe) stays on main for future tags.
+  Smoke verdict for v0.1.3: GREEN 18/18.
+
+- Stage: still 0, pre-launch — no Play listing exists; this tag
+  is a GitHub release only. No downloads/ratings/revenue exist
+  to report; none invented.
+- Settle (daily loop, 2026-11-29 19:36 PST): tag v0.1.3 object 5e62c43 → 10cfd65 verified on origin via ls-remote; Android Release run 46337903455 completed success (head 10cfd65); GitHub release published 2026-11-30T02:01:01Z, APK 11,535,007 B, AAB 11,121,175 B; smoke re-run 46344788611 completed success 18/18 on main 415d7f1 (git diff 10cfd65..415d7f1: no app/ changes — workflow + DDPAI article/site + WORKLOG/searches only); row flipped to DONE by direct commit this run.
 
 ## WL-328 — Save 70mai photos to USB from Android article, 234th how-to
 
