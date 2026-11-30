@@ -596,16 +596,33 @@ class FullFlowInstrumentedTest {
         // after the ~17 s file verification (runs 44199483316,
         // 44203932318) always sees active=[]. Checking promptly
         // catches it while it is alive.
-        val doneTitleDeadline = System.currentTimeMillis() + 10_000
+        // The 10 s prompt poll was still not enough: smoke run
+        // 46341941470 saw active=[] for the whole 10 s after DONE,
+        // so on this loaded emulator NotificationManagerService can
+        // take longer than 10 s to list a just-posted notification
+        // (the same lag the progress screenshot test already polls
+        // for). Poll 30 s, and log the active set once a second so
+        // the next run shows whether the notification appears late,
+        // appears then vanishes, or never appears at all.
+        val doneTitleDeadline = System.currentTimeMillis() + 30_000
         var doneTitle: String? = null
+        var lastLoggedSecond = -1L
         while (System.currentTimeMillis() < doneTitleDeadline) {
             doneTitle = progressNotification()?.notification?.extras
                 ?.getCharSequence(Notification.EXTRA_TITLE)?.toString()
             if (doneTitle == "Backup complete") break
+            val elapsedSec = (System.currentTimeMillis() - (doneTitleDeadline - 30_000)) / 1000
+            if (elapsedSec != lastLoggedSecond) {
+                lastLoggedSecond = elapsedSec
+                println(
+                    "SMOKE full-flow: DONE poll ${elapsedSec}s: title=$doneTitle " +
+                        "active=${notificationManager.activeNotifications.map { it.id to it.notification.extras.getCharSequence(Notification.EXTRA_TITLE)?.toString() }}",
+                )
+            }
             Thread.sleep(100)
         }
         assertEquals(
-            "DONE notification title was not 'Backup complete' within 10 s of DONE; " +
+            "DONE notification title was not 'Backup complete' within 30 s of DONE; " +
                 "active=${notificationManager.activeNotifications.map { it.id to it.notification.extras.getCharSequence(Notification.EXTRA_TITLE)?.toString() }}",
             "Backup complete",
             doneTitle,
@@ -694,9 +711,24 @@ class FullFlowInstrumentedTest {
         )
         Thread.sleep(500)
         assertEquals("copy progressed while paused", settledSize, part.length())
+        // Poll for the rebuilt actions: the PAUSED state is published
+        // in-process at once, but NotificationManagerService can take
+        // seconds to list the rebuilt notification on a loaded
+        // emulator (the same lag the Cancel-dismissal poll and the
+        // progress screenshot test already tolerate) — an immediate
+        // read still sees the stale [Pause, Stop] (smoke run
+        // 46341941470). The assertion itself is unchanged.
+        val resumeDeadline = System.currentTimeMillis() + 10_000
+        var pausedTitles: List<String> = emptyList()
+        while (System.currentTimeMillis() < resumeDeadline) {
+            pausedTitles = actionTitles(progressNotification())
+            if (pausedTitles == listOf("Resume", "Stop")) break
+            Thread.sleep(100)
+        }
         assertEquals(
+            "paused notification actions never became [Resume, Stop]; last=$pausedTitles",
             listOf("Resume", "Stop"),
-            actionTitles(progressNotification()),
+            pausedTitles,
         )
         println(
             "SMOKE full-flow: pause froze the copy (.part held at " +
