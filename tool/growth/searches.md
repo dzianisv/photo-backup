@@ -34451,3 +34451,214 @@ unchanged (already "Back up photos & videos to a USB disk").
   phone-to-USB copy; the generic phone-to-USB guides and our own
   videos-to-usb article cover the copy half only. Query 291 stays assigned to
   this row.
+### 296. "Save Furbo photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 296 (WL-347).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a Furbo photo on Android, taken in the app while watching live, saved onto the
+  phone, onto a USB drive plugged into the phone, no computer — with the tap
+  step stated (Furbo's own help centre: "While live streaming, click on the
+  camera icon on the lower-left corner of your screen to take a picture." —
+  and "When you take a picture or video, it saves automatically on your mobile
+  device." — and "The pictures and recordings will be saved on your mobile
+  phone's storage."), the destination stated honestly as your phone's storage
+  with NO folder named (Furbo's own help centre names no folder path at all —
+  no DCIM, no folder name of any kind — and your phone's storage is the
+  phone's shared storage, not a folder the picker points at), the capture
+  scope stated (tap the camera icon while live streaming; switch to video mode
+  for a clip of up to 60 seconds each; the icon turns red while recording),
+  the cloud corner stated honestly (Furbo's own help centre article titled
+  "Save a Cloud Recording Clip to Your Phone" gives only Favorites inside the
+  app — capped at 50 videos, deleted if the subscription is canceled — and
+  Share out of it, and neither writes a file to the phone; Furbo's own
+  delete-account page says to "download them to your mobile device first" but
+  no Furbo page gives the steps), the subscription corner stated (Cloud
+  Recording and Doggie Diary are Furbo Dog Nanny subscription features; the
+  live tap needs no subscription), and the bulk route marked as the computer
+  job it is (take the photos live first, then copy to a computer the way you
+  would any photo — and Furbo documents no card route at all).
+- Gate: PASS (Furbo's own sources, read first-hand this run, Dec 1, 2026 —
+  see the gate note below). Furbo's own help centre names the tap step AND
+  the destination as your phone's storage — a destination ON the phone, the
+  same class as Wyze's "phone's album or gallery" and Ring's "mobile device's
+  camera roll", which passed, and stronger than Arlo, whose manual names only
+  the cloud library. But Furbo names NO folder path on its own pages: no DCIM,
+  no folder name of any kind. So the article states the destination as Furbo
+  names it (your phone's storage) and checks by file name and date in the
+  gallery, never by a path or a folder it types. Unlike Reolink, which DOES
+  name a shared folder on the phone, Furbo names nothing — so there is NO
+  From-picker route for just the Furbo photos, and the article says so, rather
+  than claiming a test that never ran.
+- Gate note (verified from Furbo's own sources + code at base 8e96edc7 this
+  run): tap step + destination — Furbo's own help centre on Furbo's own site
+  ("Take Pictures or Video Clips While Live Streaming",
+  help.furbo.com/hc/en-sg/articles/17539574934169-Take-Pictures-or-Video-Clips-While-Live-Streaming,
+  read first-hand this run, crawled 2026-11-30 18:31 UTC): "When you take a
+  picture or video, it saves automatically on your mobile device." — and
+  "Make sure you have enough storage or memory capacity." — and "Make sure
+  that you have allowed the Furbo app to access your mobile phone's storage."
+  — and "While live streaming, click on the camera icon on the lower-left
+  corner of your screen to take a picture." — and "To change from camera mode
+  to video mode, simply click on the switch icon next to the camera icon." —
+  and "Click the video camera icon on the lower-left corner of your screen to
+  record a video. You can record videos up to 60 seconds each." — and "While
+  recording, the icon will turn red. Click on the icon again to stop
+  recording." — and "The preview of the picture or video will be shown on the
+  left-hand side of your screen." — and "The pictures and recordings will be
+  saved on your mobile phone's storage. You can click it to preview and share
+  it." The shop page, first-hand (Furbo's own shop, shopau.furbo.com/pages/app,
+  read first-hand this run, crawled 2026-11-30 18:31 UTC): "See, talk, and
+  toss treats from the Furbo app, even when you're not home." — and "Snap a
+  photo or record a video with one simple click. Photos and videos will be
+  saved automatically on your smartphone." — and "With one tap, you can share
+  all the precious moments with friends on Instagram, Facebook, Twitter or
+  other social media platforms." — and "Furbo sends you a notification on your
+  phone when it detects barking." The cloud article, first-hand (Furbo's own
+  help centre, "Save a Cloud Recording Clip to Your Phone",
+  help.furbo.com/hc/en-sg/articles/17464266780953-Save-a-Cloud-Recording-Clip-to-Your-Phone,
+  read first-hand this run, crawled 2026-11-30 18:30 UTC): "The Favorite
+  Videos feature enables you to save specific video clips from your Video
+  History, making them easily accessible later." — and "Note: If your
+  subscription is canceled, your saved Favorite Videos will be deleted." — and
+  "Once you've saved videos, you can tap the videos icon on the bottom part of
+  the Furbo app homepage, find them in the Favorites tab, located in your Video
+  History, next to the All tab." — and "Tap the ❤ icon on the video thumbnail
+  (in list or player view)." — and "A message will confirm: “Added to
+  Favorite”." — and "Tap the three-dot (⋯) menu on the video." — and "Select
+  “Add to Favorites.”" — and "You can save up to 50 videos." — and "Go to your
+  Furbo app's home screen and select the type of Video History you wish to view
+  (Favorites, All, Barking/Meowing, Activity, Person, Selfie, or Emergency)."
+  — and "Tap the “ELLIPSIS” icon (⋮) that you wish to download on your Furbo
+  app." — and "A pop-up message will appear; tap “Share” to share your Video
+  History." — and "If the video is over 24 hours old, removing it will delete
+  it immediately." The delete-account page, first-hand (Furbo's own help
+  centre, "How to Delete Your Furbo Account",
+  help.furbo.com/hc/en-us/articles/17474692344473-How-to-Delete-Your-Furbo-Account,
+  read first-hand this run, crawled 2026-11-30 18:33 UTC): "If you'd like to
+  keep any saved videos, please download them to your mobile device first.
+  Once your account is deleted, stored videos will no longer be accessible."
+  — and the account data it lists as permanently removed: "Personal details" —
+  "Camera settings" — "Doggie Diary" — "Cloud Recording videos" — "Cancellation
+  of Furbo Dog Nanny Subscription, including the removal of any remaining
+  subscription days" — and "You have 7 days to reactivate your account if you
+  change your mind". ABSENCE (both Furbo help articles read in full first-hand
+  this run, 0 hits each in either article): "DCIM" 0, "folder" 0, "gallery" 0,
+  "camera roll" 0, "microSD" 0 — so the article states no folder path, no
+  gallery name, no camera roll and no card route, because Furbo's own pages
+  name none of them. PROVENANCE NOTES: (1) The 15-second cloud clips and the
+  daily 60-second Doggie Diary highlight are Furbo's own product description as
+  carried on Amazon — third-party reporting, labelled as such, not Furbo's own
+  help-centre words. (2) The "you can download these to keep them permanently"
+  half is third-party reporting (Jugdog) — labelled as such, matching Furbo's
+  own delete-account wording only in the half that says a download exists, not
+  in any step, because Furbo's own pages give none. (3) The "microSD card for
+  local backup" claim is third-party reporting (commercialtoolry) — labelled as
+  such, and Furbo's own pages name no such thing, so the article names no card
+  route. (4) The "phone filled with screenshots and videos captured manually in
+  the app" fact is third-party reporting (Shotkit review) — labelled as such,
+  matching Furbo's own tap-and-save wording. (5) The Dog Selfie auto-capture is
+  third-party reporting (commercialtoolry: "When your dog barks at the camera,
+  Furbo automatically snaps a 'Dog Selfie'") — labelled as such; Furbo's own
+  help centre names Selfie only as a Video History type, and the Play listing
+  names selfies among the moments to catch.
+- Limits: the tap is one photo at a time; Furbo documents no select-all for
+  live photos and no whole-camera step, so a camera with fifty moments is fifty
+  taps, and there is no step in this article that turns it into a folder.
+  Furbo's own help centre names NO auto-save setting — the photo is a tap you
+  make while watching live — so a moment waits on the live stream until you tap
+  it by hand, and a moment you never tapped is gone the moment the stream moves
+  on. The cloud clips have no Furbo-documented save-to-device step at all:
+  Favorites keep a clip in the app, capped at 50 videos, deleted if the
+  subscription is canceled, and Share sends it out of the app — neither writes
+  a file to the phone. Furbo's own delete-account page says to download saved
+  videos to your mobile device first, but no Furbo page gives the steps, so the
+  article invents none. A Favorite over 24 hours old is deleted immediately when
+  removed. The live video tap records up to 60 seconds each. The bulk route is
+  for photos already on the phone, copied to a computer the way you would any
+  photo — clips still in Video History never land on the computer at all.
+  Furbo documents no card route at all. An import that arrives under a generic
+  name is checked by date, not by name. A moment that only shows in the live
+  stream may still need taking — the end-to-end coverage of preview-only takes
+  is untested.
+- Honest centre (verified from Furbo's own sources + code at base 8e96edc7
+  this run): a Furbo photo is not on the phone until you take it in the Furbo
+  app — and watching the live stream is not taking it. The capture is the photo
+  you take while watching live — tap the camera icon on the lower-left corner —
+  and the tap is the step that saves it to your phone's storage, as Furbo names
+  it. Unlike Arlo, which names only the cloud library, Furbo DOES name a
+  destination on the phone — your phone's storage — so the gallery check is
+  stronger here: Furbo itself says the tap saves to "your mobile phone's
+  storage". Unlike Reolink, which names the Reolink folder in internal storage,
+  Furbo names NO folder on the phone — so there is NO From-picker route for
+  just the Furbo photos, and the article says so, rather than claiming a test
+  that never ran. The tap is the step that gets a live moment onto the phone —
+  camera icon, tap — and the gallery check is the proof it landed as a file.
+  Unlike Meta, Furbo documents no auto-import at all — the tap is manual, one
+  photo at a time — and unlike Ring, which gives a download step with a
+  destination for its snapshots, Furbo gives the cloud clips no download step
+  at all: Favorites and Share only. Sharing sends a taken photo out of the app
+  — it does not save it; the live tap saves straight to the phone, so the phone
+  copy is the only copy from the start, and the camera never held it. The
+  default run covers a Furbo photo that shows in the gallery — MediaStore read,
+  no folder filter (app/src/main/java/dev/dzianisv/snapdisk/backup/PhotoQuery.kt:38-60,
+  selection null :60, DATE_TAKEN with DATE_MODIFIED fallback :56-58) — stated
+  WL-246 form, conditional, not asserted outright. The picker route that does
+  exist keeps recognised photo and video extensions (isMediaName :125,
+  extensions incl .jpg :132 and .mp4 :136) and walks the picked tree
+  (PhotoQuery.kt:90, :97) from the system folder picker
+  (MainActivity.kt:168, :169). Pro $9.99 once (ProPrefs.kt:40), 5 GB free per
+  run (:42), no INTERNET (0 in manifest), no WAKE_LOCK (0 in manifest),
+  minSdk 24 (app/build.gradle.kts:12), applicationId dev.dzianisv.snapdisk
+  (:11), versionName 0.1.3 (:15). No install count for SnapDisk (none
+  exists); no VaultDrive price in the article (comparison link only).
+  Screen-off continuation under battery saver UNVERIFIED — no WakeLock code in
+  the repo (0 WAKE_LOCK matches, verified this run via code search) — stated in
+  TL;DR + "What to avoid" (WL-182 form); no end-to-end Furbo live-capture
+  backup test exists, marked Untested.
+- What the search results actually offer: three phrasings, scored live this
+  run, plus the supervisor's claim-check phrasings. Phrasing 1, "save Furbo
+  photos to USB from Android" (lead, this run, first-hand): our own SnapDisk
+  articles (transfer-photos-to-usb-automatically) plus generic phone-to-USB
+  guides (thedroidguy, YouTube, Dr.Fone, itechfaqs) — no Furbo guide, no joined
+  guide. Phrasing 2, "Furbo app photos where saved phone gallery folder" (lead,
+  this run, first-hand): third-party reviews (commercialtoolry, Shotkit,
+  Jugdog, GearWeare) plus Furbo's own shop page plus the Furbo app listings —
+  the tap step and your phone's storage live in Furbo's own pages, not in any
+  guide, and no guide joins them to a USB drive. Phrasing 3, "transfer Furbo
+  photos to USB flash drive Android phone" (lead, this run, first-hand):
+  generic phone-to-USB guides only (YouTube, eyefi, askfilo, groovypost,
+  thedroidguy) — no Furbo-photos-to-USB guide at all, no joined guide. The
+  supervisor's claim-check phrasings: "save Furbo photos to USB from Android"
+  — Furbo's own help centre says "The pictures and recordings will be saved on
+  your mobile phone's storage." — and "transfer Furbo photos to USB flash drive
+  Android phone" — Furbo's own pages stop at your phone's storage, no USB leg.
+  No Furbo-photos-to-USB guide exists on any phrasing. Own site (lead, this
+  run, first-hand — not only the supervisor's pre-check): 0 "furbo" hits in
+  WORKLOG.md (whole file, 18,276 lines, read this run at base 8e96edc7); 0
+  "furbo" hits in searches.md (whole file, 34,453 lines, read this run at base
+  8e96edc7 — including the "Not a gap" section, lines 5871–22905, 0 hits there
+  too, read, no kill — checked for furbo, pet camera and pet cam, all 0); 0
+  "furbo-photos-to-usb" slugs in feed.xml (245 items), sitemap.xml (249 urls),
+  blog index, llms.txt, llms-full.txt, searches.md, WORKLOG.md before writing;
+  live URL 404 (furbo-photos-to-usb.html, verified this run via curl, HTTP 404);
+  no docs/furbo-photos-to-usb.html. Article file: docs/furbo-photos-to-usb.html.
+  Never scored, never killed. (Claim-check note: the "Not a gap" section is
+  lines 5871–22905 — it ends at "## Winners and what changed" — and it holds 0
+  "furbo", 0 "pet camera" and 0 "pet cam" hits, read this run, no kill. There
+  are no "pet camera" mentions anywhere else in the file either.) Furbo is the first pet camera in the
+  series (the dashcam frame is closed: DJI LIVE, WL-296; GoPro LIVE, WL-295;
+  Insta360 LIVE, WL-308; 70mai LIVE, WL-328; Nexar LIVE, WL-329; DDPAI LIVE,
+  WL-331; Viofo LIVE, WL-332; Thinkware LIVE, WL-333; Autel + Parrot + Skydio
+  + Garmin KILLED — no step, no folder; the mirrorless-camera frame is closed:
+  Nikon + Sony live; Canon, Fujifilm, Lumix, OM System, Leica, Ricoh/Pentax,
+  Hasselblad killed; Reolink LIVE, WL-334, first security camera; Arlo LIVE,
+  WL-335, second security camera; Wyze LIVE, WL-338, third security camera;
+  Ring LIVE, WL-339, fourth security camera; Eufy KILLED, Query 285, WL-336 —
+  video-only, no photo step, no folder; Blink KILLED, Query 286, WL-337 — no
+  photo step, no folder in Blink's own sources; the smart-glasses frame holds
+  three live: Ray-Ban Meta LIVE, WL-340, Query 289, first; Oakley Meta LIVE,
+  WL-341, Query 290, second; Rokid Glasses LIVE, WL-342, Query 291, third;
+  Vuzix KILLED, Query 292, WL-343; SPYPOINT KILLED, Query 293, WL-344;
+  Moultrie KILLED, Query 294, WL-345; Nanit KILLED, Query 295, WL-346). NOT a
+  re-dispatch: the pet-camera frame is the live-tap-to-phone capture, not the
+  phone-to-USB copy; the generic phone-to-USB guides and our own videos-to-usb
+  article cover the copy half only. Query 296 stays assigned to this row.
