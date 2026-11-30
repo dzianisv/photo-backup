@@ -35369,3 +35369,88 @@ unchanged (already "Back up photos & videos to a USB disk").
   Un-kill only if TP-Link removes the Screenshot step and the Download-page
   export from its own pages AND no current guide joins the query.
   Do not re-dispatch. Query 300 stays assigned to this row.
+### 301. "Save Nest Doorbell photos to USB from Android" — NOT a gap — KILLED Dec 1, 2026 (WL-355)
+- Volume: unknown (Play publishes no volume). Briefed as Query 301 (WL-355).
+- Gate: FAIL — Google's own sources name only the VIDEO-CLIP half for
+  PHOTOS: no still-photo/snapshot download step from the Google Home app
+  or the Nest app to the phone anywhere in Google's own help. The video
+  half exists and the photo half does not: every Google download sentence
+  is video-clip-only, and the one Google page that names snapshots names
+  them only to delete them, never to download them.
+- Gate evidence (verified first-hand this run, Dec 1, 2026): Google's own
+  support page "How to create, save, and download video clips"
+  (support.google.com/googlehome/answer/9207572, read first-hand this
+  run, crawled 2026-11-30 23:34 UTC): "With the Google Home app or Google
+  Home for web, you can access your camera or doorbell's video history.
+  You can save these events as video clips to your phone or computer." —
+  and the Google Home app step: "Tap Download to save the entire video
+  clip on your device." — and the Nest app step: "Tap Save to photos to
+  download the clip to your phone or tablet." — the page's download table
+  lists "Download clips" only (Google Home app Yes; Google Home for web
+  Yes, up to 5 minutes per clip; Nest app Yes, up to 2 minutes and 30
+  seconds per clip; Nest app for web Yes, up to 1 hour per clip) plus
+  "Create timelapses" (Nest app for web only, up to 24 hours) — no
+  still-photo or snapshot row, no snapshot download step anywhere on the
+  page. Google's own support page "Delete video history and snapshots"
+  (support.google.com/googlehome/answer/9219185, read first-hand this
+  run, crawled 2026-11-30 23:34 UTC): "You can delete your Google Nest
+  camera or doorbell's entire video history at any time. This will also
+  delete any photo snapshots in video history." — snapshots exist in
+  video history, but the page names NO way to download or save one; the
+  only preservation route it names is "If you'd like to keep any part of
+  your video history, create and save video clips." — video clips again,
+  and the no-subscription note is about history expiry (up to 6 hours of
+  activity; 3rd-gen doorbells up to 6 hours of Event Video Previews with
+  up to 10 second clips), not about a photo download.
+- Third-party does NOT pass the gate: 9to5Google ("View and download
+  your Google Nest device recordings", 2022) — clip downloads only:
+  "Your video will immediately be saved to your Movies folder in Google
+  Photos if you're using an Android device." — a video destination, not
+  a photo step; copyprogramming.com ("Nest Camera Images: How to Get a
+  Single Snapshot in 2026") — its app method is "use your phone's
+  screenshot tool for an instant still image", a phone screenshot, not
+  a Nest photo download, and its event-snapshot step is third-party
+  wording Google's own pages do not carry; umatechnology.org — clip
+  downloads only ("export a specific event clip"). No third-party guide
+  shows a Google-named still-photo download step, and third-party does
+  not pass the gate alone.
+- Search phrasings (scored first-hand this run): phrasing 1, "Google Home
+  app Nest doorbell take snapshot download photo support.google.com" —
+  Google's own clip-download page, the "Control your camera or doorbell"
+  topic page, the "Get started with your Nest doorbell" page, plus the
+  copyprogramming snapshot piece (phone screenshot) and 9to5Google's clip
+  guide — no Google-named photo step, no joined guide; phrasing 2, "Nest
+  camera save snapshot still image to phone Google support" — Google's
+  own clip-download page plus the copyprogramming and umatechnology
+  pieces — no Google-named photo step, no joined guide. Supervisor
+  pre-check this run, two further phrasings — no joined
+  Nest-Doorbell-photos-to-USB guide exists anywhere; only generic
+  phone-to-USB guides, our own transfer-photos-to-usb-automatically.html,
+  and third-party Nest footage guides. No dedicated
+  Nest-Doorbell-photos-to-USB guide exists on any phrasing — but the
+  gate fails first, so the absence of a guide does not save it.
+- Own site: 0 "nest doorbell" hits in WORKLOG.md (whole file, 18,341
+  lines, read this run at base 64dea4a, md5 69e03ba8); 0 "nest doorbell"
+  hits in searches.md whole file (35,371 lines, md5 bc57c2cf; "Not a
+  gap" section lines 5871–22905, read — the single word-boundary "nest"
+  hit in the whole file is line 35186, Birdfy Nest feeder passing text
+  inside the WL-352 kill entry, read, not a kill); 0
+  "nest-doorbell-photos-to-usb" slugs in feed.xml (249 items),
+  sitemap.xml (253 urls), blog index, llms.txt, llms-full.txt,
+  searches.md, WORKLOG.md before writing; live slug
+  nest-doorbell-photos-to-usb.html 404 (verified this run via curl,
+  HTTP 404; bird-buddy and tapo live URLs return 200 as controls); no
+  docs/nest-doorbell-photos-to-usb.html. Never scored, never killed.
+  Nest Doorbell is the first video-doorbell camera in the series (Ring
+  LIVE, WL-339, Query 288, was scored in the security-camera frame).
+- NOT a re-dispatch: the video-doorbell frame is the
+  download-to-phone capture, not the phone-to-USB copy; the generic
+  phone-to-USB guides and our own transfer article cover the copy half
+  only. The phone-screenshot route in third-party guides is a screenshot
+  of the live view, not a Nest photo download, and Google names no such
+  step — it does not close the gap.
+  Un-kill only if Google documents a still-photo/snapshot download step
+  from the Google Home app or the Nest app to the phone AND names the
+  on-phone destination (gallery, album, or folder), and no current guide
+  joins the query.
+  Do not re-dispatch. Query 301 stays unassigned.
