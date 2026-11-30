@@ -33331,3 +33331,221 @@ unchanged (already "Back up photos & videos to a USB disk").
   camera-to-phone save, not the phone-to-USB copy; the generic phone-to-USB
   guides and our own videos-to-usb article cover the copy half only. Query
   288 stays assigned to this row.
+### 289. "Save Ray-Ban Meta photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 289 (WL-340).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a Ray-Ban Meta photo on Android, taken on the glasses, imported onto the
+  phone, onto a USB drive plugged into the phone, no computer — with the import
+  step stated (Meta's own share page: "Importing transfers media you capture
+  from your glasses to your phone's photo app using the Meta AI mobile app." —
+  and "If you have unimported captures on your glasses, an Import button will
+  appear next to Photos. Tap Import to begin importing media."), the destination
+  stated honestly as your phone's photo app with NO folder named (Meta's own
+  pages name no folder path at all — no DCIM, no Meta AI folder, no Downloads
+  folder — and the phone's photo app is the phone's shared gallery, not a folder
+  the picker points at), the capture scope stated (press the capture button once
+  and the glasses store the photo until you import it; JPEG on Android, MP4
+  video), the import-removes fact stated (the import removes the photo from the
+  glasses, so the phone copy is the only copy after the import — and deleting in
+  the Meta AI app deletes it from the phone's photo app too), the cloud corner
+  stated (voice sharing sends the photo to Meta's cloud, kept 30 days then
+  automatically deleted; a photo asked about to Meta AI is stored and used to
+  train Meta AI with trained reviewers — and no subscription is needed for any
+  of it, unlike Ring), the auto-import fact stated (on by default on Android 13
+  and later, off until turned on below that), and the bulk route marked as the
+  computer job it is (import to the phone first, then copy to a computer the way
+  you would any photo — and Meta documents no card route at all).
+- Gate: PASS (Meta's own sources, read first-hand this run, Nov 30, 2026 —
+  see the gate note below). Meta's own sources name the import step AND the
+  destination as your phone's photo app — a destination ON the phone, the same
+  class as Wyze's "phone's album or gallery" and Ring's "mobile device's camera
+  roll", which passed, and stronger than Arlo, whose manual names only the cloud
+  library. But Meta names NO folder path on its own pages: no DCIM, no Meta AI
+  folder, no Downloads folder. So the article states the destination as Meta
+  names it (the phone's photo app) and checks by file name and date in the
+  gallery, never by a path or a folder it types. Unlike Reolink, which DOES name
+  a shared folder on the phone, Meta names nothing — so there is NO From-picker
+  route for just the Ray-Ban Meta photos, and the article says so, rather than
+  claiming a test that never ran.
+- Gate note (verified from Meta's own sources + code at base 0abe8547 this
+  run): import step — Meta's own "How to share photos and videos with AI
+  glasses" page on Meta's own help site
+  (meta.com/help/ai-glasses/683425686669295/, read first-hand this run,
+  crawled 2026-11-30 11:18 UTC): "You can share photos and videos you capture
+  with your glasses from the Meta AI mobile app. Before sharing media, it must
+  be imported from your glasses." — and "Importing transfers media you capture
+  from your glasses to your phone's photo app using the Meta AI mobile app." —
+  and "To manually import media: 1. Ensure you have enabled Bluetooth on your
+  phone and paired your glasses and phone using the Meta AI mobile app. 2. From
+  the Meta AI mobile app, tap Glasses in the top right. 3. If you have
+  unimported captures on your glasses, an Import button will appear next to
+  Photos. Tap Import to begin importing media." The same step from Ray-Ban's
+  own Meta FAQ (ray-ban.com/asean/c/frequently-asked-questions-ray-ban-meta-smart-glasses,
+  read first-hand this run, crawled 2026-11-30 11:28 UTC): "Enable Bluetooth on
+  your phone and pair your glasses and phone via the Meta AI app." — and "Tap
+  the circular download button in the lower right hand corner of the app home
+  screen, which shows how many captures are available for download." — and
+  "For things that require a fast connection to download, like import and
+  firmware updates, your glasses will temporarily connect to their internal
+  Wi-Fi network." The destination, first-hand (same Ray-Ban FAQ): "Once you're
+  in the Meta AI app, select a photo or video and tap on the share icon. You'll
+  see different ways to share your captures or save them to your phone's camera
+  roll or gallery." The import-removes fact, first-hand (Meta's own "How media
+  storage works with AI glasses and the Meta AI mobile app",
+  meta.com/help/ai-glasses/1427588664906909/, read first-hand this run,
+  crawled 2026-11-30 09:48 UTC): "Media is removed from your glasses and saved
+  to your phone's photos app after importing." — and "Media in the Meta AI
+  mobile app Photos is displayed by accessing your phone's photo app with your
+  permission." — and "Deleting media from the Meta AI mobile app deletes the
+  media from your phone's photo app." — and Meta's own "How to capture photos
+  and videos with AI glasses" (meta.com/help/ai-glasses/272319252352130/, read
+  first-hand this run, crawled 2026-11-30 10:01 UTC): "Media is transferred to
+  your phone's photo app and is automatically removed from your glasses during
+  import." — and the formats: "Photo: JPEG (Android) / HEIC (iOS)" — and
+  "Video: MP4 (Android) / HEVC (iOS)." The auto-import, first-hand (Meta's own
+  "How to use auto-import with the Meta AI mobile app",
+  meta.com/help/ai-glasses/1510723473009423/, read first-hand this run,
+  crawled 2026-11-30 11:12 UTC): "The Meta AI mobile app automatically
+  transfers media captures from your glasses to your phone's photo app with
+  auto-import. Auto-import is on by default for Android (13+) and iOS phones."
+  — and "Auto-import will occur when your glasses are switched on and are in
+  the charging case or their hinges are closed, and your phone's Bluetooth and
+  Wi-Fi are on." The cloud corner, first-hand (Meta's own "Learn more about
+  cloud media on AI glasses", meta.com/help/ai-glasses/734190441863923/, read
+  first-hand this run, crawled 2026-11-30 10:25 UTC): "Certain features, like
+  sharing from your glasses using your voice ("Hey Meta, send a photo"), may
+  require sending your photos and videos to Meta's cloud for processing and
+  temporary storage. Your media will be temporarily stored in the cloud for 30
+  days before being automatically deleted." — and the AI-processing line,
+  first-hand (same Ray-Ban FAQ): "When you ask Meta AI questions about what
+  you're looking at, your glasses will send a photo to Meta's cloud to be
+  processed with AI." — and "All photos processed with AI are stored and used
+  to improve Meta products, and will be used to train Meta's AI with help from
+  trained reviewers." The Import-button conditions, first-hand (same Ray-Ban
+  FAQ): "The Import button should be visible if the glasses are paired with the
+  app, the glasses are on, the phone's Wi-FI and Bluetooth are on, and there
+  are pending captures." The factory-reset rule, first-hand (same Ray-Ban FAQ):
+  "When Ray-Ban Meta glasses go through a factory reset, it permanently erases
+  all captures and any associations between the glasses and your Meta Account."
+  Meta's own pages name NO folder path: no DCIM, no Meta AI folder, no
+  Downloads folder is named anywhere in the six Meta/Ray-Ban sources read
+  first-hand this run. PROVENANCE NOTES: (1) The "Meta AI folder" landing spot
+  is third-party reporting (arcompare, "How to Get Photos Off Meta Glasses":
+  "The photos and videos move to your phone's gallery, into a folder called
+  Meta AI, and are deleted from the glasses." — and allmycameras, "Export Photos
+  and Videos From Ray-Ban Meta Glasses", and oxivue, "Meta Glasses App") —
+  labelled as such, and it matches Meta's own phone's-photo-app wording only in
+  the gallery half, not in the folder name — so the article does not present the
+  folder as Meta's step and builds no picker route on it. (2) The "copy them to
+  a computer the way you would any photo" bulk route is third-party reporting
+  (arcompare) — labelled as such, and it matches Meta's own import-to-phone
+  wording. (3) The fixed-internal-storage, no-card-route fact is third-party
+  reporting (umatechnology, "Meta VR Glasses Storage") — labelled as such, and
+  Meta's own pages document no card route at all — no microSD card in the
+  glasses, no card-reader step — so the article names none, and the bulk route
+  is the phone copy, a computer job. (4) The capture itself is Meta's own
+  words: Ray-Ban's own FAQ, "To take a photo, press the capture button once."
+- Limits: the import is one tap per pending batch; Meta documents no select-all
+  for captures and no whole-glasses step, so glasses with fifty moments are one
+  Import tap for the batch, and there is no step in this article that turns it
+  into a folder. Auto-import is on by default only on Android 13 and later; on
+  Android 12 and earlier it is off until turned on in Settings, App Settings,
+  Gallery — so a capture waits on the glasses until you import it by hand. The
+  import removes the photo from the glasses, so the phone copy is the only copy
+  after the import — and deleting in the Meta AI app deletes it from the phone's
+  photo app too. Voice sharing sends the photo to Meta's cloud first, kept 30
+  days then automatically deleted; a photo asked about to Meta AI is stored and
+  used to train Meta AI with trained reviewers. No subscription is needed for
+  the import, the cloud media, or the AI processing — unlike Ring, whose
+  snapshots require one. A capture that shows in the app's Photos view is a view
+  of the phone's photo app, not a separate file — the gallery check is the only
+  proof the default run sees it. The bulk route is for photos already on the
+  phone, copied to a computer the way you would any photo — captures still on
+  the glasses never land on the computer at all. A factory reset permanently
+  erases all captures on the glasses. An import that arrives under a generic
+  name is checked by date, not by name. A capture that only shows in the app
+  may still need importing — the end-to-end coverage of photo-app-only imports
+  is untested.
+- Honest centre (verified from Meta's own sources + code at base 0abe8547
+  this run): a Ray-Ban Meta photo is not on the phone until the Meta AI app
+  imports it — and taking a photo with the glasses is taking it onto the
+  glasses, not onto the phone. The capture is the photo the glasses took — press
+  the capture button once — and the import is the step that moves it off the
+  glasses: tap Glasses in the top right, tap Import next to Photos, and it lands
+  in your phone's photo app, as Meta names it. Unlike Arlo, which names only
+  the cloud library, Meta DOES name a destination on the phone — the phone's
+  photo app — so the gallery check is stronger here: Meta itself says the import
+  lands in "your phone's photo app". Unlike Reolink, which names the Reolink
+  folder in internal storage, Meta names NO folder on the phone — so there is NO
+  From-picker route for just the Ray-Ban Meta photos, and the article says so,
+  rather than claiming a test that never ran. The import is the step that gets a
+  glasses capture onto the phone — Glasses, Import — and the gallery check is
+  the proof it landed as a file. Unlike Ring, Meta takes the photo you tap
+  yourself — press the capture button once — and unlike Ring, there is no
+  subscription behind the import at all. Sharing sends an imported photo out of
+  the app — it does not save it; voice sharing sends it to Meta's cloud first,
+  kept 30 days; auto-import is on by default on Android 13 and later, so a
+  photo may already be on the phone without a tap; the import removes the
+  glasses' copy, so the phone copy is the only copy after it. The default run
+  covers an imported Ray-Ban Meta photo that shows in the gallery — MediaStore
+  read, no folder filter (app/src/main/java/dev/dzianisv/snapdisk/backup/PhotoQuery.kt:38-60,
+  selection null :60, DATE_TAKEN with DATE_MODIFIED fallback :56-58) — stated
+  WL-246 form, conditional, not asserted outright. The picker route that does
+  exist keeps recognised photo and video extensions (isMediaName :125,
+  extensions incl .jpg :132 and .mp4 :136) and walks the picked tree
+  (PhotoQuery.kt:91, :97) from the system folder picker
+  (MainActivity.kt:62, :71). Pro $9.99 once (ProPrefs.kt:40), 5 GB free per
+  run (:42), no INTERNET (0 in manifest), no WAKE_LOCK (0 in manifest),
+  minSdk 24 (app/build.gradle.kts:12), applicationId dev.dzianisv.snapdisk
+  (:11), versionName 0.1.3 (:15). No install count for SnapDisk (none
+  exists); no VaultDrive price in the article (comparison link only).
+  Screen-off continuation under battery saver UNVERIFIED — no WakeLock code
+  in the repo (0 WAKE_LOCK matches, verified this run via code search) —
+  stated in TL;DR + "What to avoid" (WL-182 form); no end-to-end Ray-Ban Meta
+  import backup test exists, marked Untested.
+- Evidence: gap verified with three phrasings (lead, this run, first-hand)
+  plus the supervisor's claim-check phrasings — phrasing 1, "save Ray-Ban Meta
+  photos to USB from Android" (lead, this run, first-hand): Ray-Ban's own Meta
+  FAQ plus third-party import guides (arcompare, evezone) plus the Meta
+  community import thread plus one Play Store app (Photos to USB: OTG Backup)
+  — no joined guide; phrasing 2, "Ray-Ban Meta app imported photos where saved
+  phone gallery folder" (lead, this run, first-hand): third-party import guides
+  (arcompare, allmycameras, oxivue) plus Meta's own help pages (media storage,
+  capture, visual data) plus Meta's own "AI Glasses: Your Questions Answered"
+  post — the import step and the phone's photo app live in Meta's own pages,
+  not in any guide, and no guide joins them to a USB drive; phrasing 3,
+  "transfer Ray-Ban Meta glasses photos to USB flash drive Android phone"
+  (lead, this run, first-hand): third-party storage guides (umatechnology) plus
+  the Meta community import thread plus Meta's own capture help page — no
+  Ray-Ban-Meta-photos-to-USB guide at all, no joined guide; the supervisor's
+  claim-check phrasings (verified pre-check this run): "save Ray-Ban Meta
+  photos to USB from Android" — Ray-Ban's own FAQ says "save them to your
+  phone's camera roll or gallery" — and "transfer Ray-Ban Meta glasses photos
+  to USB flash drive Android phone" — Meta's own pages stop at the phone's
+  photo app, no USB leg. No Ray-Ban-Meta-photos-to-USB guide exists on any
+  phrasing. Own site (lead, this run, first-hand — not only the supervisor's
+  pre-check): 0 "ray-ban" word-boundary hits in WORKLOG.md (whole file, 18,243
+  lines, read this run at base 0abe8547); 0 "ray-ban" word-boundary hits in
+  searches.md (whole file, 33,333 lines, read this run at base 0abe8547 —
+  including the "Not a gap" section, from line 5871 to line 22618, 0 hits there
+  too, read, no kill — checked for ray-ban, rayban, smart glasses, Meta AI app
+  and Meta glasses, all 0); 0 "ray-ban-meta-photos-to-usb" slugs in feed.xml
+  (242 items), sitemap.xml (246 urls), blog index, llms.txt, llms-full.txt,
+  searches.md, WORKLOG.md before writing; live URL 404
+  (ray-ban-meta-photos-to-usb.html, verified this run via curl, HTTP 404); no
+  docs/ray-ban-meta-photos-to-usb.html. Article file:
+  docs/ray-ban-meta-photos-to-usb.html. Never scored, never killed. Ray-Ban
+  Meta is the first smart glasses / AI glasses in the series (the dashcam frame
+  is closed: DJI LIVE, WL-296; GoPro LIVE, WL-295; Insta360 LIVE, WL-308; 70mai
+  LIVE, WL-328; Nexar LIVE, WL-329; DDPAI LIVE, WL-331; Viofo LIVE, WL-332;
+  Thinkware LIVE, WL-333; Autel + Parrot + Skydio + Garmin KILLED — no step,
+  no folder; the mirrorless-camera frame is closed: Nikon + Sony live; Canon,
+  Fujifilm, Lumix, OM System, Leica, Ricoh/Pentax, Hasselblad killed; Reolink
+  LIVE, WL-334, first security camera; Arlo LIVE, WL-335, second security
+  camera; Wyze LIVE, WL-338, third security camera; Ring LIVE, WL-339, fourth
+  security camera; Eufy KILLED, Query 285, WL-336 — video-only, no photo step,
+  no folder; Blink KILLED, Query 286, WL-337 — no photo step, no folder in
+  Blink's own sources). NOT a re-dispatch: the smart-glasses frame is the
+  glasses-to-phone import, not the phone-to-USB copy; the generic phone-to-USB
+  guides and our own videos-to-usb article cover the copy half only. Query
+  289 stays assigned to this row.
