@@ -22518,6 +22518,104 @@ demand is read off competitor install velocity instead (see
   Security app AND names the on-phone destination folder or gallery
   album, and no current guide joins the query. Do not re-dispatch.
 
+- "save Blink photos to USB from Android" /
+  "transfer Blink camera photos to USB drive Android phone"
+  (briefed as Query 286, Nov 30, 2026): NOT a gap — KILLED Nov 30, 2026
+  (WL-337). Gate FAIL: Blink's own sources name NEITHER required half
+  for photos — no photo download/save step from the Blink app to the
+  phone, and no on-phone destination folder or gallery album named
+  anywhere. The video half exists and the photo half does not: every
+  Blink support answer about saving to the phone is video-only, and
+  the one Blink-named Android destination ("your Feed") is the in-app
+  feed, not a named on-phone folder.
+  Gate evidence (verified first-hand this run, Nov 30, 2026): Blink's
+  own Photo Capture FAQ (support.blinkforhome.com, read first-hand
+  this run, crawled 2026-11-30 08:29 UTC): "Photo Capture is a Blink
+  Subscription feature that creates daily video summaries by taking
+  automatic hourly snapshots over a 24-hour period." — "Your camera
+  will take automatic snapshots every hour." — "These hourly snapshots
+  will be compiled into a single video clip." — "The compiled video
+  clip will be available in your clip list approximately every 24
+  hours." — snapshots are compiled into a clip; no step downloads a
+  still photo to the phone, and no folder is named. Blink's own "How
+  to share or save Clips in the Blink App" (support.blinkforhome.com,
+  read first-hand this run, crawled 2026-11-30 08:29 UTC): "You can
+  share or save video clips captured by your Blink cameras directly
+  from the Blink app. Share a clip with a contact via email or
+  messaging, or save it to your device for later." — clips only, and
+  "save it to your device" names no folder. Blink staff on the Amazon
+  forum (amazonforum.com, staff answer by RIJO, Amazon Staff, read
+  first-hand this run, crawled 2026-11-30 08:29 UTC): "You can save
+  the video clip to your Photos folder on iOS devices or your Feed on
+  Android devices." — clips only; on Android the destination is "your
+  Feed", the in-app feed, not a named on-phone folder. "iOS devices
+  allow you to save clips directly from your Share screen by tapping
+  on the Save Video icon and on Android devices clips can be saved by
+  tapping on the Download icon in the upper left of the screen." —
+  again clips, and no Android folder. Blink's own Subscription Plan
+  Features page (support.blinkforhome.com, read in the search results
+  this run): "Photo capture automatically takes hourly snapshots
+  throughout the day and compiles them into a 24-hour video summary."
+  — and "Manual Thumbnail Refresh: Manually update your camera's
+  preview image on the Blink app Home Screen with a screenshot from
+  the current live view." — the thumbnail lives in the app, not on
+  the phone. A site: support.blinkforhome.com search for "download
+  photo image save to phone gallery" returns no photo-download page —
+  the only "download them to your mobile device" hits are the camera
+  tech-spec pages, and they are about videos: "To keep important
+  videos beyond this period, download them to your mobile device."
+  The Sync Module 2 USB local-storage route is a separate leg, not
+  the phone route: Blink's own Storage Options page — "Local storage
+  using: USB flash drive (sold separately) with Sync Module 2" — saves
+  clips to a USB drive at the hub; it is not the phone-to-USB copy
+  this article is about.
+  Third-party does NOT pass the gate: blinksandbuttons.net ("Snap Away:
+  A Comprehensive Guide to Capturing Pictures with Your Blink Camera",
+  read in the search results this run): "Tap on the camera icon. The
+  app will capture the current view and automatically save it to your
+  device's gallery." — third-party, and names no folder. The same
+  site's second guide ("Mastering Your Blink Camera"): "To capture an
+  image, simply tap the camera icon that appears on screen. The image
+  will be saved to your phone's storage or your Blink account." —
+  third-party, no named folder. surveillanceguides.com ("Can Blink Ip
+  Camera Store to External Hard Drive", read in the search results this
+  run) is a computer/NAS workaround guide for clips, not a
+  phone-to-USB photo route. digitaltrends.com ("How to save Blink
+  videos to USB", read in the search results this run) is the Sync
+  Module 2 leg for videos. storables.com ("How To Store Blink Clips
+  On Usb", read in the search results this run) is clips to the Sync
+  Module 2 USB drive. None of them is Blink's own source, none of them
+  is about still photos, and none names an on-phone photo folder.
+  Search phrasings (first-hand this run): phrasing 1, "save Blink
+  photos to USB from Android" — third-party Blink-clips-to-USB guides
+  (surveillanceguides, digitaltrends, storables — videos, Sync Module
+  2 leg) plus the Amazon forum staff answer (clips to "your Feed" on
+  Android) — no joined Blink-photos-to-USB guide; phrasing 2,
+  "transfer Blink camera photos to USB drive Android phone" — the same
+  clips-to-USB guides plus our own sd-card-photos-to-usb article — no
+  joined guide. No dedicated Blink-photos-to-USB guide exists on any
+  phrasing — but the gate fails first, so the absence of a guide does
+  not save it.
+  Own site: 0 "blink" hits in WORKLOG.md (whole file, 18,221 lines,
+  read this run — the single "blink" hit is "blinks rapidly" in the
+  Thinkware WL-333 row, passing text); 0 "blink" hits in searches.md
+  (whole file, 32,820 lines, read this run at base 5b307db3 —
+  including the "Not a gap" section, read, no kill; the only hit is
+  line 32270, "blinks rapidly" in the Thinkware row, passing text);
+  0 "blink" hits in feed.xml (240 items) and sitemap.xml (244 urls),
+  read this run; live slug blink-photos-to-usb.html 404 (curl, this
+  run, HTTP 404); no docs/blink-photos-to-usb.html. Never scored,
+  never killed. Blink is the fourth security camera in the series
+  (Reolink LIVE, WL-334, first security camera; Arlo LIVE, WL-335,
+  second; Eufy KILLED, WL-336, third). NOT a re-dispatch: the
+  security-camera frame is the camera-to-phone save, not the
+  phone-to-USB copy; the generic phone-to-USB guides and our own
+  videos-to-usb article cover the copy half only. Query 286 stays
+  unassigned.
+  Un-kill only if Blink documents a photo download/save step in the
+  Blink app AND names the on-phone destination folder or gallery
+  album, and no current guide joins the query. Do not re-dispatch.
+
 ## Winners and what changed
 
 Winners: "photos to usb", "photo backup to usb" (tied top),
