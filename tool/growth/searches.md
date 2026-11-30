@@ -22336,6 +22336,110 @@ demand is read off competitor install velocity instead (see
   location prompt), and no current guide joins the query. Query 274
   stays unassigned.
 
+- "save Garmin Drive photos to USB from Android" /
+  "transfer Garmin dashcam videos photos to USB drive Android phone"
+  (briefed as Query 279, Nov 29, 2026): NOT a gap — KILLED Nov 29, 2026
+  (WL-330). Gate FAIL: Garmin's own sources name NEITHER required half
+  for photos — no photo download/export step in the Garmin Drive app,
+  and no on-phone destination folder named anywhere. The video half
+  exists and the photo half does not: every Garmin manual's export
+  section is video-only, and the current X210 manual (2024) has no photo
+  feature at all. The Nexar WL-329 shape in reverse — Nexar passed
+  because its own blog and help named both the download step and the
+  camera roll; Garmin names the video export and no photo step and no
+  folder, so there is no honest centre to write the article on.
+  Gate evidence (verified first-hand this run, Nov 29–30, 2026):
+  Garmin Dash Cam X210 Owner's Manual (garmin.com, © 2024, read
+  first-hand this run, crawled 2026-11-30 01:53 UTC; PDF downloaded and
+  text-extracted this run): the string "photo" occurs only twice in the
+  whole manual, both times in the legal notice ("Some jurisdictions may
+  prohibit or regulate recording audio and video, or taking
+  photographs" / "take photographs") — no photo feature, no photo
+  viewing on the phone, no photo export. The table of contents is
+  "Viewing Videos", "Saving a Video Recording", "Editing and Exporting
+  a Video" — video only. The pairing page: "The Garmin Drive app
+  allows you to set up a multiple-camera network, change camera
+  settings, and view, edit, and save videos" — photos dropped entirely,
+  against the older manuals' "view, edit, and save photos and videos".
+  The export step: "You can trim the length of your video to remove
+  unnecessary footage before exporting it to the Vault" — "The app
+  exports the trimmed video." — "To save the video to your phone,
+  select Save to Phone." — videos only, and no folder named: "Save to
+  Phone" names no Gallery, no Photos, no DCIM, no path. The camera's
+  own Gallery menu is "view and manage recorded videos" — videos only.
+  Garmin Dash Cam Tandem Owner's Manual (garmin.com, read in the search
+  results this run): "Saving Videos and Photos" saves ON the camera —
+  press the button and "The device takes a photo and saves the video
+  footage before, during, and after you select" it, onto the memory
+  card — and the export it points to is video-only: "After you save a
+  video recording, you should export the recording to your smartphone
+  (Editing and Exporting a Video)" — "While viewing a video, you can
+  trim and export the video to save it to your phone or share it with
+  others" — "The app exports the trimmed video to your smartphone."
+  "Viewing Videos and Photos on Your Smartphone" is viewing, not
+  saving: select Videos and Photos in the app, pick a file, view it —
+  no download step for a photo. The computer route names the card
+  folders (100EVENT / 101PHOTO / 102SAVED / 103PARKM / 104UNSVD on the
+  memory card's DCIM) — card folders, not phone folders, and a computer
+  job, not a phone job.
+  Garmin Dash Cam Mini / 47/57/67W / DriveCam 76 manuals (garmin.com,
+  read in the search results this run): the same video-only export —
+  "Select Export. NOTE: You must keep the app in the foreground when
+  exporting a video. The app exports the trimmed video to your
+  smartphone." — and the 47/57/67W form exports to the Vault and saves
+  the video to the smartphone, again with no folder named.
+  Third-party does NOT pass the gate: bgblur, "Download Garmin Dashcam
+  Videos by WiFi, SD Card & App" (third-party, read in the search
+  results this run): "Videos save to your phone's Photos (iPhone) or
+  Gallery (Android)" — third-party, and videos only; it stops at the
+  phone, with no USB-drive leg. autostereoguide, "How To Get Dash Cam
+  Footage" (third-party, read in the search results this run): "Garmin
+  Drive can export compatible clips to the phone's Photos library" —
+  third-party, clips only. gumtree, "How to Save Dash Cam Footage to
+  Your Phone?" (third-party, generic): "Download the video or image
+  files to your phone's gallery" — generic, no Garmin step, no Garmin
+  folder. The 45/55/65W manual's VIRB-app route (Gallery > Share
+  Gallery) is a different, retired app, not Garmin Drive — and it
+  shares saved photos and video to the phone, it does not document a
+  per-photo save-to-phone step in Garmin Drive.
+  Search phrasings (three, first-hand this run): phrasing 1, "save
+  Garmin Drive dashcam photos to USB flash drive from Android phone no
+  computer" (supervisor's phrasing, re-run first-hand): our own
+  transfer-photos-to-usb-automatically and sd-card-photos-to-usb
+  articles, askfilo generic phone-to-USB guide, mefmobile generic
+  phone-to-USB guide — no Garmin guide, no joined guide; phrasing 2,
+  "transfer Garmin dashcam videos photos to USB drive Android phone"
+  (supervisor's phrasing, re-run first-hand): gumtree generic
+  dashcam-to-phone, autostereoguide generic footage guide, bgblur
+  Garmin download guide (stops at the phone, no USB leg), cansonic
+  generic OTG, garmin.com manuals — no dedicated joined guide;
+  phrasing 3, "how to download photos from Garmin dashcam to phone
+  gallery without computer" (lead, this run): the 45/55/65W VIRB manual,
+  a wrong-product Mini 02 manual (Yeestek, not Garmin), the Dash Cam
+  Mini manual (video export only), the Tandem manual (video export
+  only) — no dedicated joined Garmin-photos-to-USB guide on any
+  phrasing. No dedicated guide exists — but the gate fails first, so
+  the absence of a guide does not save it.
+  Own site: 0 "garmin" matches in docs/, feed.xml (235 items),
+  sitemap.xml (239 urls), blog index, llms.txt, llms-full.txt (whole
+  files, read this run at base 10cfd65); the only "garmin" hits in the
+  repo are the WL-328 queue lines — searches.md lines 31434 and 31636
+  ("queued names, NOT started here: ... Garmin Drive, DDPAI, Viofo,
+  Thinkware") and WORKLOG.md line 17 (same queue line) — passing text,
+  read this run, not kills; no "### 279", no "Query 279" anywhere in
+  the file; live slug garmin-drive-photos-to-usb.html 404 (curl, this
+  run, HTTP 404). Never scored, never killed. Garmin is the sixth
+  dashcam name in the series (DJI LIVE, WL-296; GoPro LIVE, WL-295;
+  Insta360 LIVE, WL-308; 70mai LIVE, WL-328; Nexar LIVE, WL-329; Autel
+  + Parrot + Skydio KILLED — no step, no folder). NOT a re-dispatch:
+  the dashcam frame is the camera-to-phone download, not the
+  phone-to-USB copy; the generic phone-to-USB guides (askfilo,
+  mefmobile) and our own videos-to-usb article cover the copy half
+  only. Query 279 stays unassigned.
+  Un-kill only if Garmin documents a photo download/export step in the
+  Garmin Drive app AND names the on-phone destination folder, and no
+  current guide joins the query. Do not re-dispatch.
+
 ## Winners and what changed
 
 Winners: "photos to usb", "photo backup to usb" (tied top),
