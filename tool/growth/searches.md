@@ -35242,3 +35242,130 @@ unchanged (already "Back up photos & videos to a USB disk").
   Birdfy app to the phone AND names the on-phone destination (gallery,
   album, or folder), and no current guide joins the query.
   Do not re-dispatch. Query 299 stays unassigned.
+### 300. "Save Tapo photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 300 (WL-354).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a Tapo photo on Android, taken in the app, saved onto the phone, onto a USB
+  drive plugged into the phone, no computer — with the screenshot step stated
+  (TP-Link's own app guide: the live-view Screenshot button, "Take a
+  screenshot and save captures to Download"), the destination stated honestly
+  as your phone's album with NO folder named (TP-Link's own FAQ 3610:
+  "Select and download the videos or pictures that you want to download. The
+  files will be saved to your phone's album." — and the same page's export
+  step: "To export them to your phone's memory or share them, go to Playback
+  and Download, then select Download and save to your phone's album."), the
+  capture scope stated (take the screenshot in live view, export it from the
+  Download page; the manually recorded clip saves to Playback & Download and
+  your phone's gallery automatically, the screenshot does not), the cloud
+  corner stated honestly (TP-Link's own FAQ 2742: the Rich Notifications with
+  Snapshots feature, which takes a snapshot whenever a person is detected,
+  needs a Tapo Care subscription — and TP-Link's own Tapo Care page prices it:
+  Cloud $3.49 a month, Cloud Advanced $11.99 a month, Cloud Advanced AI
+  $19.99 a month, 30 days free for new users; cloud video is time-limited by
+  plan and expired cloud videos cannot be retrieved), and the bulk route
+  marked as the computer job it is (TP-Link's own FAQ 3610 Option 1: remove
+  the SD card, read it on a computer with a card reader — and the Clip &
+  Download feature trims 1–10 minute segments from continuous or
+  motion-detection footage, saved in the app first, then exported).
+- Gate: PASS (TP-Link's own sources, read first-hand this run, Nov 30,
+  2026 — see the gate note below). TP-Link's own app guide names the
+  screenshot step AND the Download page as its destination — a destination
+  ON the phone, the same class as Wyze's "phone's album or gallery" and
+  Ring's "mobile device's camera roll", which passed, and stronger than
+  Furbo, whose help centre names only your phone's storage with no gallery
+  word. But TP-Link names NO folder path on its own pages at all — no DCIM,
+  no folder name of any kind. So the article states the destination as
+  TP-Link names it (your phone's album) and checks by file name and date in
+  the gallery, never by a path or a folder it types. Unlike Reolink, which
+  DOES name a shared folder on the phone, TP-Link names nothing — so there
+  is NO From-picker route for just the Tapo photos, and the article says so,
+  rather than claiming a test that never ran. And unlike Petcube, whose cloud
+  clips need a Care subscription to save, Tapo's manual screenshot needs no
+  subscription at all — only the automatic Rich Notifications snapshot does
+  — so the article states that, instead of claiming the screenshot is
+  paywalled.
+- Gate note (verified from TP-Link's own sources + code at base 0b96552
+  this run): screenshot step + destination — TP-Link's own Tapo App Guide
+  for Solar & Battery Cameras (tp-link.com/us/document/123874/, read
+  first-hand this run, crawled 2026-11-30 22:35 UTC): the live-view icon
+  table — "Screenshot | Take a screenshot and save captures to Download." —
+  and the Playback & Download section — "Play back recordings stored in your
+  cloud or on a microSD card. You can also download any photos or videos you
+  have captured." — and TP-Link's own FAQ 3610 "How to Download/Delete Videos
+  from Your Tapo Camera or Doorbell" (tp-link.com/us/support/faq/3610/, read
+  first-hand this run, crawled 2026-11-30 22:34 UTC, updated 2026-11-24):
+  "Select and download the videos or pictures that you want to download. The
+  files will be saved to your phone's album." — and "To export them to your
+  phone's memory or share them, go to Playback and Download, then select
+  Download and save to your phone's album." — and the manual-record step —
+  "The recorded video clips will be saved in Playback & Download and your
+  mobile phone's gallery." — with the storage-permission note. The
+  subscription half — TP-Link's own FAQ 2742 "Tapo Cameras: Setup, Features
+  and Settings" (tp-link.com/us/support/faq/2742/, read first-hand this run,
+  crawled 2026-11-30 22:34 UTC, updated 2026-11-19), Part 2 Q2: "Does the
+  Tapo camera capture photos when a person is detected? Yes, with a Tapo Care
+  subscription, you can use the Rich Notifications with Snapshots feature,
+  which takes a snapshot whenever a person is detected." — and the same page's
+  Q7: "Go to the Download section. From there, you can select Share to send
+  the video or Download to save it to your phone's photo library." — and
+  TP-Link's own Tapo Care page (tp-link.com/tapocare/, read first-hand this
+  run, crawled 2026-11-30 22:38 UTC): Cloud $3.49/mo (up to 2 devices, 30
+  days of cloud storage, Snapshot Notifications), Cloud Advanced $11.99/mo
+  (unlimited devices, 180 days), Cloud Advanced AI $19.99/mo — try 30 days
+  free, new users only. The wired-camera half — TP-Link's own community
+  staff reply (community.tp-link.com/us/smart-home/forum/topic/681120, read
+  first-hand this run, crawled 2026-11-30 22:38 UTC): "It is possible to snap
+  pictures and save them to the SD card/your phone from the Tapo app, but not
+  from the network." — with the battery-camera caveat: snapshot features are
+  "not available on battery cameras due to the power these features require"
+  (the C402 KIT in that thread) — while the app guide's own C660 example
+  does show a Screenshot button, so the article states the model-varies
+  caveat both ways. The expiry half — TP-Link's own FAQ 3610: "Cloud video
+  storage is time-limited based on your Tapo Care plan. Expired cloud videos
+  cannot be retrieved, so export important clips before they expire." — and
+  the cache half — "Clearing the Tapo APP cache will cause all files
+  downloaded to the APP to be deleted." — so a screenshot never exported is
+  gone with the cache. The SD half — TP-Link's own FAQ 3610 Option 1:
+  "Remove the SD card from the camera, read and download the videos on a
+  computer with an SD card reader." — and the Clip & Download feature trims
+  1–10 minute segments — and the same-Wi-Fi rule: "For most Wi-Fi cameras,
+  make sure your phone is connected to the same Wi-Fi network as the
+  camera." — with remote downloading only on the models its Q3 table lists.
+- Search phrasings (scored first-hand this run): phrasing 1, "save Tapo
+  photos to USB from Android" — TP-Link's own FAQ 3610 plus an Instagram
+  reel about the Tapo H500 hub (USB Access menu, a hub step, not a phone
+  step, promotional with a commission disclosure) plus generic phone-to-USB
+  videos (Facebook, Instagram) — no Tapo-photos-to-USB guide, no joined
+  guide; phrasing 2, "Tapo app save photos to phone gallery download" —
+  TP-Link's own FAQ 2742 + FAQ 3610 + Tapo's own store pages (TC70, TC72,
+  TC60 — the three download ways, manual record to Playback & Download and
+  your phone's gallery, cloud video through Tapo Care, SD card through
+  detection events or Clip & Download) — the download step and your phone's
+  album live in TP-Link's own pages, not in any guide, and no guide joins
+  them to a USB drive; phrasing 3, "transfer Tapo photos to USB flash drive
+  Android phone" — generic phone-to-USB guides only (YouTube, askfilo,
+  howtogeek, eyefi, Dr.Fone) plus our own SnapDisk transfer article — no
+  Tapo guide at all, no joined guide. No Tapo-photos-to-USB guide exists on
+  any phrasing.
+- Own site: 0 "tapo" hits in WORKLOG.md (whole file, 18,332 lines, read
+  this run at base 0b96552); 0 "tapo" hits in searches.md "Not a gap"
+  section (lines 5871–22905, read — the section ends at "## Winners and
+  what changed"); 0 "tapo-photos-to-usb" slugs in feed.xml (248 items),
+  sitemap.xml (252 urls), blog index, llms.txt, llms-full.txt, searches.md,
+  WORKLOG.md before writing; live slug tapo-photos-to-usb.html 404; live
+  URL 404 (tapo-photos-to-usb.html, verified this run via curl, HTTP 404;
+  bird-buddy live URL returns 200 as a control); no
+  docs/tapo-photos-to-usb.html. Article file:
+  docs/tapo-photos-to-usb.html. Never scored, never killed.
+  Tapo is the fifth security camera in the series (Reolink LIVE, WL-334,
+  Query 239; Arlo LIVE, WL-335, Query 240; Wyze LIVE, WL-338, Query 241;
+  Ring LIVE, WL-339, Query 242; Eufy KILLED, WL-336; Blink KILLED,
+  WL-337).
+- NOT a re-dispatch: the security-camera frame is the live-tap/screenshot-
+  to-phone capture, not the phone-to-USB copy; the generic phone-to-USB
+  guides and our own transfer article cover the copy half only. The H500
+  hub USB Access step in the social video is a hub step, not a phone step,
+  and TP-Link's own pages name no such step — it does not close the gap.
+  Un-kill only if TP-Link removes the Screenshot step and the Download-page
+  export from its own pages AND no current guide joins the query.
+  Do not re-dispatch. Query 300 stays assigned to this row.
