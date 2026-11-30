@@ -31433,3 +31433,204 @@ unchanged (already "Back up photos & videos to a USB disk").
 - Queued next: the dashcam series continues on the supervisor's brief —
   queued names, NOT started here: Nexar, Garmin Drive, DDPAI, Viofo,
   Thinkware.
+### 278. "Save Nexar photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 278 (WL-329).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a Nexar dashcam clip on Android, downloaded in the Nexar app into the
+  camera roll, onto a USB drive plugged into the phone, no computer — with
+  the download step stated (Nexar's own blog: "Tap the download icon to
+  download the clip to your phone's camera roll as an .mp4 file" — and
+  Nexar's own help: "Direct Camera Access lets you download entire videos
+  with no duration limits. By connecting directly to your camera via WiFi,
+  you can stream full-quality footage to your phone, trim the parts you
+  need, and save them to your camera roll"), the destination named honestly
+  (the camera roll — Nexar's own blog and help, same quotes; the
+  local-download steps end "Once the download is finished, tap Done to
+  return to the Activity tab or Open Camera Roll to watch the video"), the
+  star rule stated (Nexar's own blog: the star saves the clip to the
+  starred collection so it is not rolled over — it does not download it),
+  the watch-vs-download wall stated (Nexar's own help: in Connect the
+  drives "appear as time-lapse previews, not full recordings" and "Full
+  footage is not automatically stored on your phone" — and "Direct Access
+  reads from the camera, not your phone"), the cloud-path caveat stated
+  (Nexar's own cloud help ends the download steps at "Tap Got it to return
+  to the drive's timeline" with no camera-roll destination named for that
+  path), the no-still-photos fact stated (Nexar's own docs describe no
+  take-photo step and no still-photo download — a parking alert carries
+  only "a thumbnail from the triggering frame"), and the computer bulk
+  route marked as the computer job it is (Nexar's own Play listing: the
+  footage "can also be accessed directly from the dash cam's SD card" —
+  pull the card, read it on a computer; the Nexar One stores footage in
+  the camera's internal storage, in Nexar's own words, and is reached
+  through Direct Access — no card to pull).
+- Gate: PASS (Nexar's own sources, read first-hand this run, Nov 29–30,
+  2026 — see the gate note below). Nexar's own sources name BOTH halves:
+  the download-to-phone step in the Nexar app AND the on-phone destination
+  (the camera roll, as an .mp4). Nexar names no filesystem path and no
+  folder name for that destination — so the article states the destination
+  as Nexar names it and checks by file name and date, never by folder
+  name. No From-picker route for just the Nexar clips: Nexar names no
+  shared folder on the phone — so the article offers the default run for a
+  downloaded clip that shows in the gallery, and says so, rather than
+  claiming a test that never ran.
+- Gate note (verified from Nexar's own sources + code at base baefea2e this
+  run): download step — Nexar's own blog on its own site
+  (getnexar.com/EN-US/blog/how-to-view-dash-cam-footage-on-phone-nexar-app,
+  published 2026-04-02, read first-hand this run, crawled 2026-11-30
+  01:30 UTC): "Tap the download icon to download the clip to your
+  phone's camera roll as an .mp4 file." Destination — the same page, same
+  sentence: the camera roll. Second own-source confirmation: Nexar's own
+  help centre (help.getnexar.com/en/articles/17272481-accessing-drive-
+  videos-and-creating-clips, updated 2026-10-06, read first-hand this run,
+  crawled 2026-11-30 01:30 UTC): "Direct Camera Access lets you download
+  entire videos with no duration limits. By connecting directly to your
+  camera via WiFi, you can stream full-quality footage to your phone, trim
+  the parts you need, and save them to your camera roll." — and "Remote
+  Download lets you save high-resolution clips from your dash cam without
+  a direct connection. Each clip can be up to five minutes long" — and
+  "Local Download lets you save up to 40-minute clips by connecting
+  directly to the dash cam's WiFi." Third own-source confirmation:
+  Nexar's own help (help.getnexar.com/en/articles/9218136-setting-up-
+  nexar-one-s-recording-resolution, updated 2025-11-16, read first-hand
+  this run, crawled 2026-11-30 01:31 UTC): the Local download steps end
+  "Once the download is finished, tap Done to return to the Activity tab
+  or Open Camera Roll to watch the video" — and "Remain connected to the
+  dash cam's WiFi until the video transfer to your device is complete" —
+  and "Recording a 1-minute video at 1080p uses 63MB of storage, while
+  the same clip at 4K uses about 300MB of storage in your Nexar Connected
+  dash cam's internal memory." The watch-vs-download wall, first-hand:
+  Nexar's own help (help.getnexar.com/en/articles/14090790-nexar-one-
+  transition-from-nexar-classic-to-nexar-connect, written March 20, 2026,
+  read first-hand this run, crawled 2026-11-30 01:32 UTC): "Drives appear
+  as time-lapse previews, not full recordings" — "Full footage is not
+  automatically stored on your phone" — "Direct Access reads from the
+  camera, not your phone" — "If the footage is still on your camera's
+  internal storage, you can access it using Direct Access" — "If the
+  footage was not backed up and has already been overwritten, it cannot
+  be recovered" — and the Classic window: "Nexar One videos in the Nexar
+  Classic app will remain available for 30 days from the release of the
+  latest app update (March 17, 2026)" — "This means you will have access
+  to your videos until April 16, 2026." The cloud-path caveat, first-hand:
+  Nexar's own help (help.getnexar.com/en/articles/8485562-accessing-your-
+  videos-from-the-nexar-cloud, updated 2026-02-07, read first-hand this
+  run, crawled 2026-11-30 01:31 UTC): the cloud-saved clip download steps
+  end "Tap Got it to return to the drive's timeline" with no camera-roll
+  destination named — and "Only clips that have either been automatically
+  or manually created are uploaded to the cloud." The two apps, from
+  Nexar's own Play listing (read in the search results, not fetched
+  first-hand): "Nexar Classic is the operational app of Nexar's WiFi dash
+  cams: Nexar Beam, Nexar Pro, and other compatible models. For nexarOne
+  and beam2 LTE dash cams, look for the Nexar Connect app." — and "Your
+  drives are saved to your phone based on available space." PROVENANCE
+  NOTES: (1) The 40-second incident clip for the beam2 ("a 40-second clip
+  (of footage before and after the incident) is immediately sent to the
+  connected smartphone") was read in the search results from Nexar's own
+  beam2 help page — the page was not fetched first-hand this run — so the
+  article does not lean on it. (2) A 2025 PCWorld review (third-party,
+  single-phone report, Classic era) says streamed Classic videos on a
+  Pixel 4 sat under Android/Data/mobi.nexar/dashcam/files/user/.../videos
+  — not Nexar's own words, not a documented location — so the article
+  does not lean on it and names no such path. (3) The "camera roll" is
+  Nexar's wording; on Android it means the clip shows in the gallery app
+  — Nexar names no folder and no path, and the article states the
+  destination as Nexar names it.
+- Limits: the download is one clip at a time — Nexar documents no batch
+  download and no auto-download; the bulk route needs a computer. A
+  trimmed download of a picked span is the picked clip, not the whole
+  drive. A Remote Download clip is up to five minutes; a Local Download
+  clip is up to 40 minutes; Direct Camera Access has no duration limit
+  (Nexar's own help). Only clips are uploaded to the cloud — a full drive
+  is not in the cloud unless a clip was created from it (Nexar's own
+  help). Without a subscription the Activity tab may appear empty while
+  the camera keeps recording normally — Direct Access still works
+  (Nexar's own help). The Nexar One moved to Nexar Connect; its Classic
+  videos were available only until April 16, 2026 (Nexar's own help).
+  Nexar makes video clips, not still photos — no take-photo step in
+  Nexar's own docs; a parking alert carries only a thumbnail from the
+  triggering frame. A download that arrives under a generic name is
+  checked by date, not by name. A downloaded clip that does not show in
+  the gallery may still have downloaded — the end-to-end coverage of
+  gallery-invisible downloads is untested, and the article states the
+  code's rule rather than a tested result.
+- Honest centre (verified from Nexar's own sources + code at base
+  baefea2e this run): a Nexar clip is not on the phone until the Nexar
+  app downloads it — and watching it in the app is watching the camera
+  over Wi-Fi, not a file on the phone. The download is the clip you
+  picked — tap the download icon, and it lands in the camera roll as an
+  .mp4 — or the trimmed clip from Get High Resolution Clip, by Remote
+  Download (up to five minutes), Local Download (up to 40 minutes), or
+  Direct Camera Access (no duration limit). The destination is the camera
+  roll, as Nexar names it — no path, no folder name, never invented; the
+  cloud-saved clip steps name no destination of their own, so the article
+  states them as Nexar states them. Starring saves a clip to the starred
+  collection so it is not rolled over — it does not download it. In
+  Connect the drives appear as time-lapse previews and full footage is
+  not automatically stored on the phone — Direct Access reads from the
+  camera, not the phone. Nexar makes video clips, not still photos — the
+  "photos" in the title follows the series title shape, and the article
+  says so in the TL;DR. The default run covers a downloaded Nexar clip
+  that shows in the gallery — MediaStore read, no folder filter
+  (app/src/main/java/dev/dzianisv/snapdisk/backup/PhotoQuery.kt:38-60,
+  selection null :60, DATE_TAKEN with DATE_MODIFIED fallback :56-58) —
+  stated WL-246 form, conditional, not asserted outright. Unlike the NAS
+  cases and unlike Samsung Internet (Downloads), Nexar names NO shared
+  folder on the phone — so there is NO From-picker route for just the
+  Nexar clips (the camera roll is the phone's shared gallery, not a
+  folder the picker points at), and the article says so rather than
+  claiming a test that never ran. The picker route that does exist keeps
+  recognised photo and video extensions (isMediaName :125, extensions
+  incl .mp4 :135-137). Pro $9.99 once (ProPrefs.kt:40), 5 GB free per run
+  (:42), no INTERNET (0 in manifest), minSdk 24
+  (app/build.gradle.kts:12), applicationId dev.dzianisv.snapdisk (:11).
+  No install count for SnapDisk (none exists); no VaultDrive price in the
+  article (comparison link only). Screen-off continuation under battery
+  saver UNVERIFIED — no WakeLock code in the repo (0 WAKE_LOCK matches,
+  verified this run via code search) — stated in TL;DR + "What to avoid"
+  (WL-182 form); no end-to-end Nexar-download backup test exists, marked
+  Untested.
+- Evidence: gap verified with four phrasings — phrasing 1, "save Nexar
+  dashcam photos to USB from Android" (lead, this run, first-hand):
+  generic phone-to-USB guides (thedroidguy — plug a USB drive into the
+  phone and copy the photo folder over; Photos to USB app listing), our
+  own transfer-photos-to-usb-automatically and
+  backup-photos-to-external-drive articles, and the PCWorld Nexar One Pro
+  review (offload problems, no USB join) — no Nexar-photos-to-USB guide;
+  phrasing 2, "transfer Nexar dashcam videos to USB flash drive Android
+  phone" (lead, this run, first-hand): generic OTG guides (howtogeek;
+  thedroidguy; Samsung community), our own videos-to-usb article, and
+  YouTube OTG videos — no Nexar guide; phrasing 3, "Nexar app downloaded
+  photos where saved phone gallery folder" (lead, this run, first-hand):
+  Nexar's own Play listing (drives saved to the phone based on available
+  space; footage accessible from the dash cam's SD card) plus APKMirror
+  and apppage.net mirrors of the same listing — all stop at the phone, no
+  joined guide, no folder named; phrasing 4, Nexar's own sources
+  (site:getnexar.com help download video phone + Nexar blog, lead, this
+  run, first-hand): Nexar's own blog (the download icon and the camera
+  roll as an .mp4) and its own help centre (Direct Camera Access and the
+  camera roll; Local download and Open Camera Roll; the cloud steps ending
+  at Got it; the time-lapse previews and Direct Access reading from the
+  camera) — the download step and the camera roll live in Nexar's own
+  pages, not in any guide. No Nexar-photos-to-USB guide exists on any
+  phrasing. Own site: 0 dedicated "nexar" rows in WORKLOG.md (whole file,
+  18,016 lines, read this run at base baefea2e — the 1 "nexar" hit is
+  passing text inside the WL-328 row's queue line); 0 "nexar" matches in
+  searches.md (whole file, 31,435 lines, read this run at base baefea2e —
+  including the "Not a gap" section, lines 5871–22338, read, no kill —
+  the only "nexar" hit in the whole file is the WL-328 queue line at
+  31434); 0 "nexar-photos-to-usb" slugs in feed.xml (234 items),
+  sitemap.xml (238 urls), blog index, llms.txt, llms-full.txt,
+  searches.md, WORKLOG.md before writing; live URL 404
+  (nexar-photos-to-usb.html, verified this run via browser.open,
+  HTTP 404); no docs/nexar-photos-to-usb.html. Never scored,
+  never killed. Nexar is the fifth dashcam in the series (DJI LIVE,
+  WL-296; GoPro LIVE, WL-295; Insta360 LIVE, WL-308; 70mai LIVE, WL-328;
+  Autel + Parrot + Skydio KILLED — no step, no folder). NOT a
+  re-dispatch: the dashcam frame is the camera-to-phone download, not the
+  phone-to-USB copy; the generic phone-to-USB guides (thedroidguy,
+  howtogeek) and our own videos-to-usb article cover the copy half only.
+  Query 278 stays assigned to this row.
+- Counts now (once merged): 235 articles, 234 scored queries; recent kills:
+  none since Opera Query 274 (WL-325, merged Nov 29); WL-327 was a STOP
+  re-dispatch, not a kill.
+- Queued next: the dashcam series continues on the supervisor's brief —
+  queued names, NOT started here: Garmin Drive, DDPAI, Viofo, Thinkware.
