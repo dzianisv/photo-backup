@@ -22440,6 +22440,84 @@ demand is read off competitor install velocity instead (see
   Garmin Drive app AND names the on-phone destination folder, and no
   current guide joins the query. Do not re-dispatch.
 
+- "save Eufy photos to USB from Android" /
+  "transfer Eufy camera photos to USB drive Android phone"
+  (briefed as Query 285, Nov 30, 2026): NOT a gap — KILLED Nov 30, 2026
+  (WL-336). Gate FAIL: Eufy's own sources name NEITHER required half
+  for photos — no photo download/save step in the Eufy Security app,
+  and no on-phone destination folder or gallery album named anywhere.
+  The video half exists and the photo half does not: every Eufy support
+  answer about downloading is video-only, and the one Eufy-named
+  destination ("your phone's album") is attached to videos, not photos.
+  Gate evidence (verified first-hand this run, Nov 30, 2026): Eufy's
+  own Video Doorbell Dual FAQ (service.eufy.com, read first-hand this
+  run, crawled 2026-11-30 07:28 UTC): "Can I download the recorded
+  videos and save them? Yes. You can download the videos to your
+  phone's album via the Anker eufy app in MP4 format." — videos only,
+  and "phone's album" is generic, not a named folder or album. Eufy's
+  own Privacy Commitment (eufy.com): "Your videos can be downloaded as
+  decrypted files from your local storage to a device such as a computer
+  or phone using your eufy Security account" and "You can access and
+  view your stored videos, download them, and delete them via the eufy
+  Security app" — videos only, no photo step, no destination. Eufy's
+  own new-app introduction (service.eufy.com): "Event Streaming: For
+  camera devices, users can view the video streams related to specific
+  events and perform actions such as downloading, recording, sharing,
+  reviewing playback, and deleting." — downloading is listed for video
+  events; no photo download. A site:service.eufy.com search for
+  "screenshot save photo album" returns no results. Eufy does name a
+  photo feature — "24/7 snapshot" on the eufyCam S3 Pro product page
+  (eufy.com): "The Snapshot feature allows you to keep an eye on
+  activities between motion-triggered events by capturing periodic photo
+  snapshots throughout the day." — but no Eufy source names a step to
+  get those snapshots onto the phone, or a destination for them. The
+  HomeBase Archive-to-USB route is a separate leg, not the phone route:
+  Eufy's own FAQ names it for videos only — "You can back up your
+  footage by plugging in a USB Stick via USB port 1 on the back of the
+  HomeBase. The backup videos will be converted to MP4 format."
+  Third-party does NOT pass the gate: smarteufy.com ("How to Download
+  Eufy Camera Footage") describes app downloads of video clips to "your
+  phone's gallery" — third-party, videos only; acciyo.com ("Does eufy
+  Work With Live Feed") lists a "Snapshot Button: Take a still photo of
+  the current live feed" — third-party, and names no destination for the
+  snapshot; dvrcms.com ("eufySecurity App V4 Full Guide") gives the
+  video download steps ("Download it to your phone's album") —
+  third-party, videos only. The only named folder anywhere, "EufyPicDir",
+  comes from a Best Buy user review ("If I manually record or take a
+  picture while using app on my phone it saves it to my internal storage
+  creating an EufyPicDir folder") — a review, not Eufy's own source, so
+  it does not pass. The T84001W1 user manual as hosted on manualsfile.com
+  (third-party host) is video-only too: "Tap "Download". The selected
+  video will be downloaded and saved to your photo album." — its only
+  "screenshot" mention is in the delete section.
+  Search phrasings (supervisor's claim-check phrasings, verified
+  pre-check this run): phrasing 1, "save Eufy photos to USB from
+  Android" — third-party download guides (smarteufy/acciyo) plus generic
+  OTG guides plus our own transfer-photos-to-usb-automatically article
+  — no joined Eufy-photos-to-USB guide; phrasing 2, "transfer Eufy
+  camera photos to USB drive Android phone" — smarteufy download-to-gallery
+  claims (video-heavy, "Downloads" or "Eufy" folder, third-party) and one
+  Best Buy review mentioning an "EufyPicDir" folder for manual snapshots
+  (a review, not Eufy's own source) — no joined guide. No dedicated
+  Eufy-photos-to-USB guide exists on any phrasing — but the gate fails
+  first, so the absence of a guide does not save it.
+  Own site: 0 "eufy" hits in WORKLOG.md (whole file, 18,221 lines, read
+  this run at base a6a4e3e); 0 "eufy" hits in searches.md (whole file,
+  32,742 lines, read this run at base a6a4e3e — including the "Not a gap"
+  section, read, no kill); 0 "eufy-photos-to-usb" slugs in feed.xml (240
+  items), sitemap.xml (244 urls), blog index, llms.txt, llms-full.txt,
+  searches.md, WORKLOG.md before writing; live slug
+  eufy-photos-to-usb.html 404 (supervisor-verified this run, HTTP 404);
+  no docs/eufy-photos-to-usb.html. Never scored, never killed. Eufy is
+  the third security camera in the series (Reolink LIVE, WL-334, first
+  security camera; Arlo LIVE, WL-335, second). NOT a re-dispatch: the
+  security-camera frame is the camera-to-phone save, not the phone-to-USB
+  copy; the generic phone-to-USB guides and our own videos-to-usb article
+  cover the copy half only. Query 285 stays unassigned.
+  Un-kill only if Eufy documents a photo download/save step in the Eufy
+  Security app AND names the on-phone destination folder or gallery
+  album, and no current guide joins the query. Do not re-dispatch.
+
 ## Winners and what changed
 
 Winners: "photos to usb", "photo backup to usb" (tied top),
