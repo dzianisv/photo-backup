@@ -22815,6 +22815,93 @@ demand is read off competitor install velocity instead (see
   roll, photo app, or folder), and no current guide joins the query. Do
   not re-dispatch.
 
+- "save Nanit photos to USB from Android" /
+  "transfer Nanit camera photos to USB drive Android phone"
+  (briefed as Query 295, Dec 1, 2026): NOT a gap — KILLED Dec 1, 2026
+  (WL-346). Gate FAIL: Nanit's own sources name NEITHER required half
+  for photos — no photo download/save step from the Nanit app to the
+  phone, and no on-phone destination (camera roll, gallery, photo app,
+  folder, DCIM) named anywhere. The save that Nanit does document
+  lands in-app, not on the phone: Clips save to Memories inside the
+  Nanit app, and the Video History page's "download cute moments to
+  keep forever" names no step and no destination. Without a named
+  on-phone destination there is no honest centre: the article cannot
+  say where a saved Nanit photo is on the phone, so it cannot say
+  which file SnapDisk should copy.
+  Gate evidence (verified first-hand this run, Nov 30, 2026): Nanit's
+  own "Nanit Clips are here!" (nanit.com blog, read first-hand this
+  run, crawled 2026-11-30 17:28 UTC): "With a Memories or Milestones
+  Insights Plan, every moment your Nanit smart baby video monitor
+  camera captures can now be effortlessly saved and shared with our
+  latest Clips feature, allowing you to build your personal baby book
+  right within the Nanit app." — and the five steps: "1. Head to the
+  Activity tab to access Video History" — "2. Scroll to select the
+  moment you want to save and trim your Clip (up to 1-minute)" —
+  "3. Create your own caption" — "4. Save the Clip to your Memories,
+  right in the Nanit app" — "5. Share the clip to the group chat or
+  across your socials in seconds" — the only destination named is
+  Memories, in the app; step 5 is sharing, not saving to the phone.
+  The same page's only camera-roll mention is the opposite of a save
+  destination: "Their cutest firsts never happen on cue, and even if
+  they do, the video gets buried in your phone's camera roll. With
+  Clips, every memorable moment lives in one place" — the camera roll
+  is where videos get buried, not where Nanit saves them. Nanit's own
+  Video History page (nanit.com, read first-hand this run, crawled
+  2026-11-30 17:28 UTC): "download cute moments to keep forever" —
+  a download verb with no step and no destination named — and "Build
+  a virtual baby book with moments captured by Nanit. Trim, save, and
+  share personalized Clips directly from your baby's Video History."
+  — save and share inside the app. Nanit's own Insights plan support
+  article (support.nanit.com, read in the search results this run):
+  "Save up to 200 Memories with Memories Plan or unlimited Memories
+  with Milestones Plan!" — Memories saved to the in-app baby album,
+  not to the phone. A site:support.nanit.com search for "download save
+  clip video" returns no download/save-to-device article — the only
+  hit is that Insights plan article.
+  Contrast with the live rows: Meta's own pages say "Media is
+  transferred to your phone's photo app and is automatically removed
+  from your glasses during import" (Ray-Ban Meta WL-340, Oakley Meta
+  WL-341) and Rokid's own help centre says "Media is transferred to
+  your phone's photo app" (WL-342); Wyze names "phone's album or
+  gallery", Ring names "mobile device's camera roll", Reolink names a
+  shared folder on the phone. Nanit has no equivalent sentence
+  anywhere in its own sources.
+  Third-party does NOT pass the gate: Wirecutter's "manually download
+  to your device's camera roll" is third-party, not Nanit's own source.
+  A user post on Nanit's own community forum (community.nanit.com,
+  read in the search results this run) asks "How do I save or download
+  videos with sound?" and says "Previous versions allowed direct
+  download of the videos through the Share feature, seems like that's
+  no longer available" — user-generated, not a Nanit source, and it
+  suggests the download-to-device path was removed rather than
+  documented. Nanit Memories is a cloud upload, not a phone
+  destination.
+  Search phrasings (first-hand this run): phrasing 1, "save Nanit
+  photos to USB from Android" — generic Android-to-USB guides
+  (groovypost, Dr.Fone, YouTube) plus our own
+  transfer-photos-to-usb-automatically article — no joined
+  Nanit-photos-to-USB guide; phrasing 2, "transfer Nanit camera photos
+  to USB drive Android phone" — our own transfer-photos-to-usb-automatically
+  and sd-card-photos-to-usb articles plus the same generic guides —
+  no joined guide. No dedicated Nanit-photos-to-USB guide exists on
+  any phrasing — but the gate fails first, so the absence of a guide
+  does not save it.
+  Own site: 0 "nanit" hits in WORKLOG.md (whole file, 18,276 lines,
+  read this run at base 39c1871); 0 "nanit" hits in searches.md (whole
+  file, 34,366 lines, read this run at base 39c1871 — including the
+  "Not a gap" section, lines 5871–22817, read, no kill); 0 "nanit" hits
+  in feed.xml (245 items) and sitemap.xml (249 urls), read this run;
+  live slug nanit-photos-to-usb.html 404 (curl, this run, HTTP 404);
+  no docs/nanit-photos-to-usb.html. Never scored, never killed. Nanit
+  is the first baby-monitor name tested. NOT a re-dispatch: the
+  baby-monitor frame is the camera-to-phone save, not the phone-to-USB
+  copy; the generic phone-to-USB guides and our own videos-to-usb article
+  cover the copy half only. Query 295 stays unassigned.
+  Un-kill only if Nanit documents a photo download/save step in the
+  Nanit app AND names the on-phone destination (camera roll, gallery,
+  photo app, or folder), and no current guide joins the query. Do not
+  re-dispatch.
+
 ## Winners and what changed
 - "save Moultrie photos to USB from Android" /
   "transfer Moultrie trail camera photos to USB drive Android phone"
