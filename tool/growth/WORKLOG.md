@@ -1,3 +1,12 @@
+## WL-330 — Cut a v0.1.3 release tag with the .avif/.jxl picker fixes (OPEN)
+
+- Owner: Implementation lead. Due: Dec 1. State: OPEN.
+  Picked by the Nov 30 weekly reflection (action 2 of 3). v0.1.2 is
+  15 days old; the .avif (WL-247) and .jxl (WL-250) From-picker fixes
+  merged to main Nov 25-26 and sit untagged. Tag v0.1.3 from main,
+  run the release smoke (10/10), verify the release APK. No new
+  features in this tag — the two fixes only.
+
 ## WL-328 — Save 70mai photos to USB from Android article, 234th how-to
 
 - Owner: SEO/GEO lane lead. State: DONE — article PR #602 MERGED (85583486, 2026-11-30T01:03:59Z; build pass), row PR #603 MERGED (c71207ee, 2026-11-30T01:04:17Z; build pass); post-merge main CI all success on c71207ee (Android PR 46332641723 + pages 46332641919; #602 merge run 46332610759 success). Live verified by the supervisor: 70mai-photos-to-usb.html 200 (67,794 B, byte-identical to staged, correct title), feed.xml 234 items, sitemap.xml 238 urls, landing 200. Supervisor reproduced the canonical checker independently (50 PASS / 0 FAIL) and spot-verified the gate first-hand against 70mai's own user guide (help.70mai.asia/173.html, crawled 2026-11-30 00:36 UTC — download step and phone album verbatim: "You can play or download the videos and photos when you enter a specific list"; "Click the 'take photo' button to take a picture. When you hear a shutter sound and voice prompt 'Photo was saved', the photo has been taken and saved in both albums of the dash cam and cellphone.").
@@ -17367,7 +17376,7 @@ state, evidence, date.
 
 ## WL-31 — Resolve Play Console sign-in, verify/upload SnapDisk (OPEN, owner-gated)
 
-- Owner: Dzianis. Due: Nov 16. State: OPEN.
+- Owner: Dzianis. Due: Nov 30 (re-dated by the Nov 30 weekly reflection; was Nov 16). State: OPEN.
   Google rejected the saved password twice Nov 15 (15:33 and 16:22
   UTC); the Console was never reached, so his claimed SnapDisk push
   stays unverified. Paths: re-enter the password carefully, or sign
@@ -17394,7 +17403,7 @@ state, evidence, date.
 
 ## WL-33 — Medium publication + cross-post the 10 articles (OPEN, blocked on owner account)
 
-- Owner: Growth lead (publication: Dzianis). Due: Nov 19. State: OPEN.
+- Owner: Growth lead (publication: Dzianis). Due: Dec 2 (re-dated by the Nov 30 weekly reflection; was Nov 19). State: OPEN.
   Blog home + RSS live at https://dzianisv.github.io/photo-backup/blog/
   with 10 articles; Medium recommended over Substack (import sets
   canonical back to GitHub Pages). Needs him to create a Medium
