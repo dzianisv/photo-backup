@@ -35166,3 +35166,79 @@ unchanged (already "Back up photos & videos to a USB disk").
   our own videos-to-usb article cover the copy half only. Bluebird WL-96
   is a phone, not a bird feeder; no bird-feeder frame exists yet. Query
   298 stays assigned to this row.
+### 299. "Save Birdfy photos to USB from Android" — NOT a gap — KILLED Nov 30, 2026 (WL-352)
+- Volume: unknown (Play publishes no volume). Briefed as Query 299 (WL-352).
+- Gate: FAIL — Birdfy's own sources name NEITHER required half for
+  PHOTOS: no photo download/save step from the Birdfy app to the phone,
+  and no on-phone destination (gallery, album, folder, or device) named
+  anywhere. The video half exists and the photo half does not: every
+  Birdfy download sentence is video-only, and no Birdfy page names a
+  destination for anything it downloads.
+- Gate evidence (verified first-hand this run, Nov 30, 2026): Birdfy's
+  own Help Center FAQ (support.birdfy.com, read first-hand this run,
+  crawled 2026-11-30 21:31 UTC) — Q5/Q6 "Where are my bird videos and
+  photos saved?": "Your bird videos and photos are stored in the cloud,
+  so no need to worry about using up your local storage (phew!). Birdfy
+  provides FREE unlimited cloud storage for the duration of the current
+  story. Once the story ends, you'll have 30 days to download your
+  videos before they are permanently deleted." — the download step is
+  named for videos only, and no destination is named at all. The same
+  wording on the Nest, Nest Wood C, and Nest Cyan/Ebony FAQs. The
+  Feeder Rookie, Feeder Wood, and Feeder Rookie B FAQs name NO download
+  step at all — only cloud storage, a 30-day retention period, and a
+  storage-upgrade link. Birdfy's own Membership page
+  (support.birdfy.com/membership/, read first-hand this run, crawled
+  2026-11-30 21:32 UTC): "Saved videos in your Collection will be kept
+  for 1 year and can still be downloaded, but you won't be able to add
+  new ones." — videos only, destination unnamed. A
+  site:support.birdfy.com search for download/save-photo returns only
+  the FAQ and Membership pages above — Birdfy's own Help Center holds
+  no article about downloading or saving photos to the phone.
+- Third-party does NOT pass the gate: betterwithbirds.com review
+  ("Netvue Birdfy Review") — live-stream snapshot "saves a 1280px
+  image directly to your phone" and the Share icon saves a clip
+  "directly to your phone" — a review, not Birdfy's own source;
+  Chewy.com Q&A — "you're able to save the videos (with sound) to your
+  phone" and "photos to be taken and downloaded" — customer answers,
+  videos plus an unnamed photo claim, no destination; the Birdfy user
+  manual as hosted on manuals.plus — "You can download clips to your
+  local device or save favorite moments in the Birdfy app (5GB
+  included)." — clips (videos), and manuals.plus is a third-party host,
+  not Birdfy's own page; TechRadar Bird Bath Pro review — "you're free
+  to download the files at any point" — a review, destination unnamed.
+  The microSD card route appears only in third-party reviews ("These
+  clips get saved directly to a micro SD card", betterwithbirds) — a
+  card route, not the phone route, and not Birdfy's own words.
+- Search phrasings (scored first-hand this run): phrasing 1, "save
+  Birdfy photos to USB from Android" — the manuals.plus manual plus
+  generic phone-to-USB guides (groovypost, YouTube, thedroidguy,
+  askfilo) plus appcracy/apkpure listings — no Birdfy-photos-to-USB
+  guide, no joined guide; phrasing 2, "Birdfy app save photos to phone
+  gallery download" — the betterwithbirds review (snapshot to phone),
+  the manuals.plus manual, the TechRadar review, the Chewy Q&A, and
+  Birdfy's own FAQ (videos only) — no joined guide; phrasing 3,
+  "transfer Birdfy photos to USB flash drive Android phone" — generic
+  phone-to-USB guides only (askfilo, YouTube, groovypost, eyefi) — no
+  Birdfy guide at all. No dedicated Birdfy-photos-to-USB guide exists
+  on any phrasing — but the gate fails first, so the absence of a guide
+  does not save it.
+- Own site: 0 "birdfy" hits in WORKLOG.md (whole file, 18,324 lines,
+  read this run at base 2e0773a6); 0 "birdfy" hits in searches.md "Not
+  a gap" section (lines 5871–22905, read — the single "birdfy" hit in
+  the whole file is the passing-text mention in the Query 298
+  claim-check line 35133, not a kill); 0 "birdfy-photos-to-usb" slugs
+  in feed.xml (248 items), sitemap.xml (252 urls), blog index,
+  llms.txt, llms-full.txt, searches.md, WORKLOG.md before writing;
+  live slug birdfy-photos-to-usb.html 404 (verified this run via curl,
+  HTTP 404; bird-buddy live URL returns 200 as a control); no
+  docs/birdfy-photos-to-usb.html. Never scored, never killed. Birdfy
+  is the second bird-feeder camera in the series (Bird Buddy LIVE,
+  WL-351, Query 298, first).
+- NOT a re-dispatch: the bird-feeder-camera frame is the
+  live-tap/download-to-phone capture, not the phone-to-USB copy; the
+  generic phone-to-USB guides and our own transfer article cover the
+  copy half only. Bluebird WL-96 is a phone, not a bird feeder.
+  Un-kill only if Birdfy documents a photo download/save step from the
+  Birdfy app to the phone AND names the on-phone destination (gallery,
+  album, or folder), and no current guide joins the query.
+  Do not re-dispatch. Query 299 stays unassigned.
