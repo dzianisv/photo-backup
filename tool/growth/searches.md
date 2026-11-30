@@ -22712,6 +22712,109 @@ demand is read off competitor install velocity instead (see
   roll, photo app, or folder), and no current guide joins the query. Do
   not re-dispatch.
 
+- "save SPYPOINT photos to USB from Android" /
+  "transfer SPYPOINT trail camera photos to USB drive Android phone"
+  (briefed as Query 293, Nov 30, 2026): NOT a gap — KILLED Nov 30, 2026
+  (WL-344). Gate FAIL: SPYPOINT's own sources name the transfer step but
+  name NO on-phone destination for the transferred photo. The app route
+  (the SPYPOINT app receives the camera's photos; the Play listing names
+  "Save photos and videos"; the FLEX product page names "Download your
+  HD photos and videos easily from the app or the microSD card") never
+  says where on the phone a saved photo lands — no gallery, no camera
+  roll, no photo app, no folder, no DCIM — and the manual's only
+  file-transfer section names a computer as the other end, not a phone.
+  Without a named on-phone destination there is no honest centre: the
+  article cannot say where a saved SPYPOINT photo is on the phone, so
+  it cannot say which file SnapDisk should copy.
+  Gate evidence (verified first-hand this run, Nov 30, 2026): SPYPOINT's
+  own FLEX Series user manual v1.2 (spypoint.com, read first-hand this
+  run, crawled 2026-11-30 15:49 UTC): "Please note that all photos and
+  videos in their original format are kept on the card. The files sent
+  to your SPYPOINT app are lighter versions." — and "You can retrieve
+  the original versions at any time by removing the card from the camera
+  and transferring the contents to another device, such as a computer."
+  — the transfer step, with the other end a computer. The same manual's
+  only file-transfer section is "Transferring files to a computer": "The
+  computer will recognize the microSD card." — and "Locate your device
+  under "Removable Disk" and click to access it. Then, click on "DCIM"
+  and "100DSCIM" to find all saved photos and videos." — DCIM on the
+  card, on a PC or Mac, not on the phone. The manual's single "gallery"
+  hit is the in-app camera gallery: "The number of users the camera
+  gallery is being shared with." — a sharing count (Insiders Club), not
+  a phone destination; "camera roll" appears nowhere in the manual (0
+  hits across 2,114 lines, read this run). SPYPOINT's own LINK-MICRO
+  FAQ (spypoint.com support article, read first-hand this run, crawled
+  2026-11-30 15:55 UTC): "No, this camera sends photos to our app." —
+  and "How do I view the photos from this camera? ... you will be able
+  to see your photos on the app. Alternatively, you can remove the SD
+  card from the camera and place it into a computer or other compatible
+  device." — on the app, or on a computer; never the phone's gallery or
+  a folder. The SPYPOINT app's own Google Play listing (play.google.com,
+  read first-hand this run, crawled 2026-11-30 16:00 UTC): "The SPYPOINT
+  app allows you to receive high-quality photos and videos from your
+  SPYPOINT cellular trail camera directly to your smartphone or tablet."
+  — and "Save photos and videos" — and "500 photos or videos to save in
+  your own favorites filter" — favorites inside the app, not a phone
+  destination; the free plan is "100 photos per month, per camera".
+  SPYPOINT's own FLEX-DARK product page (spypoint.com, read first-hand
+  this run, crawled 2026-11-30 16:00 UTC): "Download your HD photos and
+  videos easily from the app or the microSD card, ensuring everything
+  stays backed up." — a download step with no destination named; the
+  page's GALLERY is an in-app tab (CAMERAS, WEATHER, MAPS, GALLERY).
+  SPYPOINT's own support home (support.spypoint.com, read first-hand
+  this run, crawled 2026-11-30 15:46 UTC) lists a product finder and two
+  video tutorials only; the "Understanding the Basic Settings in the
+  SPYPOINT Mobile App" article is a YouTube embed with no text. A search
+  of SPYPOINT's own site for "save to your phone" / "camera roll" /
+  "phone's gallery" returns no SPYPOINT-owned hit.
+  Contrast with the live rows: Meta's own pages say "Media is
+  transferred to your phone's photo app and is automatically removed
+  from your glasses during import" (Ray-Ban Meta WL-340, Oakley Meta
+  WL-341) and Rokid's own help centre says "Media is transferred to
+  your phone's photo app" (WL-342); Wyze names "phone's album or
+  gallery", Ring names "mobile device's camera roll", Reolink names a
+  shared folder on the phone. SPYPOINT has no equivalent sentence
+  anywhere in its own sources.
+  Third-party does NOT pass the gate, and no third-party source read
+  this run names a phone folder for a SPYPOINT save either: the
+  Binomania LINK-MICRO review (read in the search results this run)
+  says a downloaded photo arrives "in a compressed format that's easily
+  shareable on social media using the 'Share' button" — Share, not
+  save-to-gallery; the yearofdeer.com how-to (read in the search
+  results this run) says only that the app lets you "download images",
+  with no destination; ViaAPK says only "receive photos directly to
+  your phone", with no folder or gallery named. Facebook screenshots of
+  the app show its own GALLERY tab — photos live IN the app.
+  Search phrasings (first-hand this run): phrasing 1, "SPYPOINT app save
+  photos to phone gallery camera roll download HD photos" — SPYPOINT's
+  own FLEX page and Play listing, a retailer page, and a review blog —
+  no joined SPYPOINT-photos-to-USB guide; phrasing 2, "SPYPOINT support
+  how to download photos from app to phone "save" gallery" — SPYPOINT's
+  own manuals and Play listing — no joined guide; phrasing 3,
+  ""SPYPOINT" photos "save to your phone" OR "saved to your phone" OR
+  "camera roll" OR "phone's gallery"" — manuals and the Play listing, no
+  SPYPOINT-owned destination hit; phrasing 4, "SPYPOINT FLEX FAQ support
+  article "save" photos app phone gallery download" — manual mirrors
+  only — no joined guide. No dedicated SPYPOINT-photos-to-USB guide
+  exists on any phrasing — but the gate fails first, so the absence of a
+  guide does not save it.
+  Own site: 0 "spypoint" hits in WORKLOG.md (whole file, 18,276 lines,
+  read this run at base 7b4e9a62); 0 "spypoint" hits in searches.md
+  (whole file, 34,151 lines, read this run at base 7b4e9a62 — including
+  the "Not a gap" section, lines 5871–22714, read, no kill); 0 "spypoint"
+  hits in feed.xml (245 items) and sitemap.xml (249 urls), read this
+  run; live slug spypoint-photos-to-usb.html 404 (curl, this run, HTTP
+  404); no docs/spypoint-photos-to-usb.html. Never scored, never
+  killed. SPYPOINT is the first trail-camera name tested. NOT a
+  re-dispatch: the trail-camera frame is the camera-to-phone save, not
+  the phone-to-USB copy; the generic phone-to-USB guides and our own
+  videos-to-usb article cover the copy half only. Query 293 stays
+  unassigned.
+  Un-kill only if SPYPOINT documents a photo download/save step in the
+  SPYPOINT app AND names the on-phone destination (gallery, camera
+  roll, photo app, or folder), and no current guide joins the query. Do
+  not re-dispatch.
+
 ## Winners and what changed
 
 Winners: "photos to usb", "photo backup to usb" (tied top),
