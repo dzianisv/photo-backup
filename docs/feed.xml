@@ -1637,5 +1637,12 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <description>A photo in Samsung Internet isn't on your phone until you download it. Long-press it, tap Save image — it lands in Downloads. Then back it up to USB.</description>
     </item>
+    <item>
+      <title>Save 70mai photos to USB from Android — SnapDisk</title>
+      <link>https://dzianisv.github.io/photo-backup/70mai-photos-to-usb.html</link>
+      <guid>https://dzianisv.github.io/photo-backup/70mai-photos-to-usb.html</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A 70mai dashcam photo isn't on your phone until you download it in the 70mai app — it lands in your phone album. Then back it up to USB.</description>
+    </item>
 </channel>
 </rss>

@@ -31230,3 +31230,206 @@ unchanged (already "Back up photos & videos to a USB disk").
 - Queued next: none briefed this run — the browser series (Chrome WL-321,
   Firefox WL-322, Samsung Internet WL-326) is complete; the next gap comes
   from the supervisor's brief.
+### 277. "Save 70mai photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 277 (WL-328).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a 70mai dashcam photo on Android, downloaded in the 70mai app into the
+  phone album, onto a USB drive plugged into the phone, no computer — with
+  the download step stated (70mai's own user guide: open the device album,
+  enter a list, "You can play or download the videos and photos when you
+  enter a specific list" — and 70mai's own manuals: "You can download the
+  video/photo file that is being played back to your smartphone. During
+  playback, tap Download or Download video"), the destination named honestly
+  (the phone album and the local album of the 70mai app — 70mai's own
+  manuals: "The downloaded videos and photos can be viewed in the album of
+  your smartphone or local album of the 70mai app" — and 70mai's own
+  official-store support pages: "Download the video clips from the dash cam
+  to the local album in APP. Enter the local album"), the front-and-rear
+  rule stated (70mai's own manual: front and rear camera files cannot be
+  downloaded together — download them separately), the loop-overwrite trap
+  stated (70mai's own manual: download a video to the phone to prevent it
+  from being overwritten — the card overwrites the oldest files first),
+  the take-photo trap stated (70mai's own user guide: the take-photo button
+  saves "in both albums of the dash cam and cellphone" — no download step
+  needed for a still taken in the app), the HEVC trap stated (70mai's own
+  support pages: high-compression video needs HEVC decoding, and 1-minute
+  recording segments download more quickly), and the computer bulk routes
+  marked as the computer job they are (70mai's own manuals: "Backing Up
+  Videos/Photos to Your Computer" — microSD card into the computer, or the
+  dash cam connected by data cable; the Omni has eMMC, no card slot).
+- Gate: PASS (70mai's own sources, read first-hand this run, Nov 29–30,
+  2026 — see the gate note below). 70mai's own sources name BOTH halves:
+  the download-to-phone step in the 70mai app AND the on-phone folder
+  (the phone album / mobile system album + the app's local album). The
+  "70mai folder in Gallery" is third-party only (bgblur, carcody) — 70mai
+  itself names no folder name and no filesystem path — so the article
+  states the destination as 70mai names it and checks by file name and
+  date, never by folder name. No From-picker route for just the 70mai
+  photos: 70mai names no shared folder on the phone, and the app's local
+  album is app-private storage the system picker cannot reach — so the
+  article offers the default run for a downloaded photo that shows in the
+  gallery, and says so, rather than claiming a test that never ran.
+- Gate note (verified from 70mai's own sources + code at base 0fb801a this
+  run): download step — 70mai's own user guide on its own help site
+  (help.70mai.asia/173.html, read first-hand this run, crawled 2026-11-30
+  00:36 UTC): "You can play or download the videos and photos when you
+  enter a specific list" (device album: Normal / Event / Photo) — and
+  "Click the 'take photo' button to take a picture. When you hear a
+  shutter sound and voice prompt 'Photo was saved', the photo has been
+  taken and saved in both albums of the dash cam and cellphone." The
+  download step in 70mai's own manual words, read via the manuals.plus
+  mirrors of 70mai's own A410 / A810S-2 / A900 / T800E manuals (same
+  treatment as GoPro's HERO13 manual via the ManualsLib mirror, WL-295):
+  "You can download the video/photo file that is being played back to your
+  smartphone. During playback, tap Download or Download video" — and on
+  the Timeline screen, "tap Download and select the duration of the video
+  clip that you want to download" — and "Videos recorded by the front and
+  rear cameras cannot be downloaded together. Download them separately."
+  Destination — the same manuals: "The downloaded videos and photos can be
+  viewed in the album of your smartphone or local album of the 70mai app"
+  and "Downloaded video and photo files will be saved in your phone album
+  and the local album of the 70mai app." Second own-source confirmation:
+  70mai's own official-store support pages, read first-hand this run —
+  support/Omni (70mai.store/pages/support-omni, crawled 2026-11-30 00:35
+  UTC): "Download the video clips from the dash cam to the local album in
+  APP. Enter the local album" — and "You would be able to find the RS
+  video in the mobile system album" — and "You can download the video to
+  the local album in APP to solve this problem"; FAQs for 4K Omni
+  (70mai.store/pages/support-4k-omni, crawled 2026-11-30 00:36 UTC):
+  "downloading the video to your local album using the app to view it" —
+  and "download the dash cam video to the in-app local album". The A200
+  manual on 70mai's own CDN (cdn-www.70mai.com, crawled 2026-11-30 00:34
+  UTC) does NOT pass the gate on its own — it is a short hardware manual
+  with no album or download section at all (0 "album" matches) — so the
+  article does not lean on it. PROVENANCE NOTES: (1) the "dash cam stops
+  recording while you browse the album" line was read via the manuals.plus
+  mirror of 70mai's own A410 manual (garbled OCR: "tap [the album icon],
+  the dash cam stops recording and [displays the album]") — the article
+  states it as the manual's rule with that provenance. (2) The computer
+  bulk-route wording ("insert the microSD card into your computer or
+  directly connect the dash cam to the computer with the included data
+  transfer cable") was read in the search results from 70mai's own A900
+  manual — the fetched manual page rendered the section heading only — so
+  the article names the route and its section title, not a first-hand
+  quote. (3) The "70mai folder in Gallery" claim rests on third-party
+  guides only (bgblur: Android Gallery, "70mai" folder or "Videos" folder;
+  carcody: the phone's "70mai" system album) — 70mai's own pages name no
+  such folder, and the article marks the claim third-party.
+- Limits: the download is one file at a time — 70mai documents no batch
+  download and no auto-download; the bulk routes need a computer. A
+  Timeline download of a picked duration is the picked clip, not the whole
+  recording. The dash cam stops recording while you browse the album in
+  the app (70mai's own manual, mirror provenance above). High-compression
+  (H.265/HEVC) video may not play on a phone without HEVC decoding —
+  entry-level Android phones from 2018 onward handle it; set low
+  compression for future recordings (70mai's own support pages). The
+  camera holds up to 300 photos — a full photo store needs old photos
+  deleted by hand (70mai's own user guide). The Omni has built-in eMMC
+  storage and no card slot (70mai's own Omni support page). Voice commands
+  do not work while the phone is connected to the app (70mai's own manual).
+  The device album folders (Normal / Event / Photo) are on the memory card,
+  not on the phone — do not confuse them with phone folders. A downloaded
+  photo that shows only in the app's Local Album, and not in the gallery,
+  is app-private — the default run may not see it, and the picker cannot
+  reach it. The app download makes no byte-for-byte originality claim in
+  70mai's own words, so the article makes none. The cloud album is the
+  cloud direction, not the camera direction — a clip that lives only on the
+  card is not in the cloud.
+- Support-page gap: No gap: 70mai's own sources document the download step
+  and name the phone album and the app's local album. What 70mai does NOT
+  document is the joined job — no 70mai page joins the download to a USB
+  drive plugged into the phone, and no 70mai page names a filesystem path
+  or a folder name for the phone album. Third-party guides present the
+  "70mai folder in Gallery" as the destination; 70mai's own pages name
+  only the phone album and the local album. Third-party guides present the
+  card folders (NORMAL / EMERGENCY / PARKING / PHOTO) as phone folders;
+  70mai's own user guide names Normal / Event / Photo as the device album
+  folders on the card.
+- Traps: watching a clip in the app is streaming it from the card over
+  Wi-Fi, not a file on the phone; sharing hands the file to another app,
+  it writes no second copy; the download is one file at a time, front and
+  rear separately; a Timeline download is the picked clip only; loop
+  recording overwrites the oldest files first — download what matters
+  before the card erases it; the dash cam stops recording while you browse
+  the album; a high-compression video may not play without HEVC decoding;
+  a slow download is usually the clip length — 70mai recommends 1-minute
+  segments; the card-reader and USB-cable routes are computer routes, not
+  phone routes; the Omni takes no memory card; the take-photo button takes
+  a still of the live view, not a frame from a recording; the photo store
+  holds 300 photos; voice commands do not work while connected; the cloud
+  album does not download clips from the card; a downloaded photo may sit
+  in the app's Local Album without showing in the gallery; the device
+  album folders are card folders, not phone folders; the "70mai folder"
+  is a third-party claim, not 70mai's; a download under a generic name is
+  checked by date, not by name; screen-off continuation under battery
+  saver is unverified; FAT32 cannot hold a single file over 4 GB.
+- Honest centre (verified from 70mai's own sources + code at base 0fb801a
+  this run): a 70mai photo is not on the phone until the 70mai app
+  downloads it — and watching it in the app is watching the dash cam's
+  card over Wi-Fi, not a file on the phone. The download is the file being
+  played back — play it, tap Download or Download video — or on the
+  Timeline screen, tap Download and pick the clip duration. The
+  destinations are the phone album and the app's local album, as 70mai
+  names them — no path, no folder name, never invented. The take-photo
+  button saves to both albums at once, with no download step. Front and
+  rear downloads are separate. The default run covers a downloaded 70mai
+  photo that shows in the gallery — MediaStore read, no folder filter
+  (app/src/main/java/dev/dzianisv/snapdisk/backup/PhotoQuery.kt:38-60,
+  selection null :60, DATE_TAKEN with DATE_MODIFIED fallback :56-58) —
+  stated WL-246 form, conditional, not asserted outright. Unlike the NAS
+  cases and unlike Samsung Internet (Downloads), 70mai names NO shared
+  folder on the phone — so there is NO From-picker route for just the
+  70mai photos (the app's local album is app-private storage, and the
+  picker can only point at folders the system picker can reach), and the
+  article says so rather than claiming a test that never ran. The picker
+  route that does exist keeps recognised photo and video extensions
+  (isMediaName :125, extensions incl .mp4 :135-137). Pro $9.99 once
+  (ProPrefs.kt:40), 5 GB free per run (:43), no INTERNET (0 in manifest),
+  minSdk 24 (app/build.gradle.kts:12), applicationId dev.dzianisv.snapdisk
+  (:11). No install count for SnapDisk (none exists); no VaultDrive price
+  in the article (comparison link only). Screen-off continuation under
+  battery saver UNVERIFIED — no WakeLock code in the repo (0 WAKE_LOCK
+  matches, verified this run) — stated in TL;DR + "What to avoid" (WL-182
+  form); no end-to-end 70mai-download backup test exists, marked Untested.
+- Evidence: gap verified with four phrasings — phrasing 1, "save 70mai
+  dashcam photos to USB from Android" (lead, this run, first-hand):
+  generic phone-to-USB guides (thedroidguy — plug a USB drive into the
+  phone and copy the photo folder over; Photos to USB app listing), 70mai's
+  own A410 manual (the download step and the phone album, read via the
+  mirror), and our own VeraCrypt/BitLocker article — no 70mai-photos-to-USB
+  guide; phrasing 2, "transfer 70mai dashcam videos to USB flash drive
+  Android phone" (lead, this run, first-hand): generic OTG guides
+  (howtogeek; thedroidguy; Samsung community), our own videos-to-usb
+  article, and YouTube OTG videos — no 70mai guide; phrasing 3, "70mai app
+  downloaded photos where saved phone gallery folder" (lead, this run,
+  first-hand): 70mai's own manuals (A410, A810S-2, A900 — the download step
+  and the phone album, read via mirrors) plus third-party download guides
+  (bgblur — the "70mai" folder claim, third-party; mytrendyphone A800S
+  manual) — all stop at the phone, no joined guide; phrasing 4, 70mai's own
+  sources (site:70mai.store support download local album + help.70mai.asia
+  download album, lead, this run, first-hand): 70mai's own Omni and 4K Omni
+  support pages and its own user guide (the download step and the local
+  album / mobile system album) — the download step and the folder live in
+  70mai's own support pages, not in any guide. No 70mai-photos-to-USB guide
+  exists on any phrasing. Own site: 0 dedicated "70mai" rows in WORKLOG.md
+  (whole file, 18,005 lines, read this run at base 0fb801a); 0 "70mai"
+  matches in searches.md (whole file, 31,232 lines, read this run at base
+  0fb801a — including the "Not a gap" section, lines 5871–22338, read, no
+  kill); 0 "70mai-photos-to-usb" slugs in feed.xml (233 items),
+  sitemap.xml (237 urls), blog index, llms.txt, llms-full.txt,
+  searches.md, WORKLOG.md before writing; live URL 404
+  (70mai-photos-to-usb.html, verified this run via browser.open,
+  HTTP 404); no docs/70mai-photos-to-usb.html. Never scored,
+  never killed. 70mai is the fourth dashcam in the series (DJI LIVE,
+  WL-296; GoPro LIVE, WL-295; Insta360 LIVE, WL-308; Autel + Parrot +
+  Skydio KILLED — no step, no folder). NOT a re-dispatch: the dashcam
+  frame is the camera-to-phone download, not the phone-to-USB copy; the
+  generic phone-to-USB guides (thedroidguy, howtogeek) and our own
+  videos-to-usb article cover the copy half only. Query 277 stays
+  assigned to this row.
+- Counts now (once merged): 234 articles, 233 scored queries; recent kills:
+  none since Opera Query 274 (WL-325, merged Nov 29); WL-327 was a STOP
+  re-dispatch, not a kill.
+- Queued next: the dashcam series continues on the supervisor's brief —
+  queued names, NOT started here: Nexar, Garmin Drive, DDPAI, Viofo,
+  Thinkware.
