@@ -32332,3 +32332,225 @@ unchanged (already "Back up photos & videos to a USB disk").
   Garmin Query 279 (WL-330, merged Nov 29).
 - Queued next: none — no ninth dashcam name was briefed this run; the
   supervisor names the next test.
+### 283. "Save Reolink photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 283 (WL-334).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a Reolink camera photo on Android, taken in the Reolink app, saved into the
+  Reolink folder, onto a USB drive plugged into the phone, no computer — with
+  the save step stated (Reolink's own support pages: "On the Live View page,
+  tap the [snapshot] icon to take a snapshot of the current camera view. The
+  image will be automatically saved to your phone."), the destination named
+  honestly (the Reolink folder — Reolink's own support pages: "Navigate to
+  your phone's Internal Storage (or Phone Storage) and find the Reolink
+  folder" — and "Open the Reolink folder to access your manually captured
+  photos and recorded videos" — with the honest caveat that the folder is
+  where manually captured snapshots land, and a playback clip you download
+  lands in your phone's album instead, and that Reolink publishes no
+  absolute path for the folder), the still-photo half stated (the snapshot
+  is a still of the live view, taken by hand in Live View only), the cloud
+  corner stated (Reolink Cloud stores motion event videos only, not
+  continuous recording, and every cloud recording carries a countdown to
+  being overwritten — not a photo backup), the no-auto-download fact stated
+  (Reolink's own settings list names no auto-download setting, and its own
+  pages say only videos recorded manually can be saved to your phone), and
+  the computer bulk route marked as the computer job it is (Reolink's own
+  Home Hub article: power off the hub, take out the microSD card, use a
+  card reader to connect it to your computer — and the Home Hub Pro's own
+  USB export is at the hub, not the phone).
+- Gate: PASS (Reolink's own sources, read first-hand this run, Nov 29–30,
+  2026 — see the gate note below). Reolink's own sources name BOTH halves:
+  the save-to-phone step in the Reolink app AND the on-phone destination
+  (the Reolink folder in internal storage). Reolink publishes no absolute
+  path for that destination — so the article states the destination as
+  Reolink names it and checks by file name and date, never by a path it
+  types. Unlike every dashcam in the series, Reolink DOES name a shared
+  folder on the phone — so the article offers a From-picker route for just
+  the Reolink photos (point the picker at the Reolink folder), and says so,
+  rather than claiming a test that never ran.
+- Gate note (verified from Reolink's own sources + code at base 88b667e0
+  this run): save step — Reolink's own support pages on its own site
+  (support.reolink.com/articles/60024073195545-How-to-Record-and-Capture-Manually-on-the-Reolink-App,
+  "How to Record and Capture Manually on the Reolink App", read first-hand
+  this run, crawled 2026-11-30 05:32 UTC): "When viewing your camera in the
+  Reolink App, you can manually take snapshots or record video clips at any
+  time during Live View. The captured photos and recorded videos are saved
+  locally on your mobile device for easy viewing and sharing." — and "On the
+  Live View page, tap the [snapshot] icon to take a snapshot of the current
+  camera view. The image will be automatically saved to your phone. And you
+  could click Share to send to others." — and "Manual snapshots and
+  recordings can only be captured while viewing the camera in Live View." —
+  and "Make sure the Reolink App has permission to access your device's
+  storage or Photos library; otherwise, the files may not be saved
+  successfully." Destination — Reolink's own support pages
+  (support.reolink.com/articles/360025691814-How-to-Find-Manually-Captured-Photos-and-Recorded-Videos-on-Android,
+  "How to Find Manually Captured Photos and Recorded Videos on Android",
+  read first-hand this run, crawled 2026-11-30 05:32 UTC): "When you
+  manually take a snapshot or start a recording from Live View in the
+  Reolink App, the files are saved locally on your Android phone instead of
+  your camera, microSD card, Home Hub, or NVR." — and "This article only
+  applies to snapshots and recordings captured manually from Live View in
+  the Reolink App. It does not apply to playback recordings stored on a
+  microSD card, Home Hub, NVR, FTP server, or Reolink Cloud." — and
+  "Navigate to your phone's Internal Storage (or Phone Storage) and find the
+  Reolink folder." — and "Open the Reolink folder to access your manually
+  captured photos and recorded videos." — and "The storage path may vary
+  slightly depending on your Android device and system version." The
+  Storage Path check, first-hand
+  (support.reolink.com/articles/360014964074-How-to-Set-up-Reolink-App-Settings,
+  "How to Set up Reolink App Settings", read first-hand this run, crawled
+  2026-11-30 05:33 UTC): "Storage Path: ONLY available for Android phones.
+  — Android phones: You can view the save location for manually captured
+  snapshots and recordings from the camera preview interface, as well as the
+  location for video files downloaded from the SD card or HDD." — and the
+  path-finding article
+  (support.reolink.com/articles/900000582963-How-to-Find-the-Record-Capture-Path-via-Reolink-App-on-Android-Phone,
+  read first-hand this run, crawled 2026-11-30 05:33 UTC): "Launch Reolink
+  APP, tap [icon] and then tap Album, you will find your captures and
+  recordings gathered here." — and "Launch Reolink APP, tap [icon], then tap
+  Settings, tap Storage Path and you will find the record/capture path on
+  your Android Phone." The playback download, first-hand
+  (support.reolink.com/articles/360004049294-How-to-Download-Recordings-via-Reolink-App,
+  "How to Download Recordings via Reolink App", read first-hand this run,
+  crawled 2026-11-30 05:34 UTC): "You can download recordings saved on your
+  camera and Home Hub's microSD card or Home Hub Pro and NVR's HDD via the
+  Reolink App." — and "Check and select the recording you need to download
+  and tap the Download icon in the top right corner." — and "Move the
+  timeline or the time range to adjust the length of the recording and tap
+  Download to start." — and "The video is downloaded successfully. Go to
+  your phone's library to view the downloaded file." — and "If you want to
+  download the recordings with higher quality, switch the stream mode to
+  Clear. Otherwise, the recordings will be downloaded in Fluent mode by
+  default." The Home Hub routes, first-hand
+  (support.reolink.com/articles/31622924916761-How-to-Download-Clips-from-Reolink-Home-Hub-Devices,
+  "How to Download Clips from Reolink Home Hub Devices", read first-hand
+  this run, crawled 2026-11-30 05:35 UTC): "Select the desired recording and
+  download. The clip will be saved to your phone's album." — and "Option 3.
+  Export Recordings to USB (Only for Home Hub Pro): Insert a USB flash drive
+  into the USB port on the Home Hub Pro." — and "Open the Storage page in the
+  app and tap Export Recordings." — and "Power off the Home Hub to safely
+  remove the microSD card." — and "Take out the microSD card and use an SD
+  card reader to connect it to your computer." The cloud corner, first-hand
+  (support.reolink.com/articles/360015912514-How-to-Play-Back-and-Download-Reolink-Cloud-Recordings,
+  read first-hand this run, crawled 2026-11-30 05:34 UTC): "Reolink Cloud
+  service allows you to securely store, playback, and download your
+  recordings anytime." — and "A red countdown icon at the top right of each
+  recording shows how many days remain before it is overwritten. Download
+  important files promptly to avoid losing them." — and "In the playback
+  interface, tap the download icon (top right) to save the recording. The
+  video will be stored in your phone's album." — and "If you had a cloud
+  subscription before, but it has expired, you can still download recordings
+  as long as the recordings have not yet expired. However, uploading to the
+  cloud requires an active subscription." — and the cloud introduction
+  (support.reolink.com/articles/900000641926-Introduction-to-Reolink-Cloud,
+  read first-hand this run, crawled 2026-11-30 05:34 UTC): "Reolink Cloud can
+  store motion event videos, but it doesn't support continuous recording." —
+  and "Four Reolink Cloud plans are available for your choice: Basic,
+  Standard, Premier, and Business Plans." — and "the Reolink Cloud service is
+  not compulsory but optional." — and the cameras that support cloud,
+  first-hand (support.reolink.com/articles/360012226514-Where-can-I-Record-Videos-for-Reolink-Cameras,
+  read in the search results this run): "Among Reolink IP cameras, Reolink
+  Lumus, E1, E1 Pro, E1 Zoom, E1 Outdoor, and Video Doorbell WiFi can support
+  Cloud storage." — and "Record to a Phone: Please kindly note that only
+  videos that are recorded manually can be saved to your phone, refer to How
+  to Manually Capture/Record via Reolink App." PROVENANCE NOTES: (1) The
+  Argus manual wording ("Note: The videos recorded manually and snapshots
+  will be saved to your mobile devices: iOS (Album) Android
+  (Storage/Internal Storage/Reolink).") is the Argus manual as mirrored on
+  manuals.plus — mirror text, not support.reolink.com text — the article
+  names it as a mirror and leans on the support pages instead. (2) The
+  billshometech manual's USB section (plug a flash drive into the recorder,
+  export on the recorder's screen) is third-party, not Reolink's own words —
+  the article names the hub USB export only from Reolink's own Home Hub
+  article. (3) The Play listing's "Capture single and multiple images to save
+  on your mobile device" is the store listing's text, used as corroboration
+  only. (4) Reolink's own pages name no card folder layout — unlike
+  Thinkware, whose own RADAR article names the card folders — so the article
+  names none.
+- Limits: the snapshot is one photo at a time, in Live View only; Reolink
+  documents no select-all for snapshots and no auto-download setting, so a
+  photo waits on the camera until you take it by hand. A playback download
+  is a video clip, not a still — Reolink documents no frame-grab step for a
+  still out of a clip. A saved photo that does not show in the gallery may
+  not be in the media index — check the Reolink folder in the Files app, and
+  if the file is there, the From picker is the route, because the picker
+  walks the folder itself. The cloud keeps motion event videos that expire
+  on a countdown, with uploads needing an active subscription, and only some
+  cameras support it — it is not a photo backup. The bulk route needs a
+  computer, except the Home Hub Pro's USB export at the hub. A save that
+  arrives under a generic name is checked by date, not by name. A saved
+  photo that does not show in the gallery may still have saved — the
+  end-to-end coverage of gallery-invisible saves is untested, and the
+  article states the code's rule rather than a tested result.
+- Honest centre (verified from Reolink's own sources + code at base 88b667e0
+  this run): a Reolink photo is not on the phone until the Reolink app saves
+  it — and viewing the camera in the app is viewing the live feed, not a
+  file on the phone. The snapshot is the photo you take — tap the icon in
+  Live View, one tap per photo — and it lands in the Reolink folder, as
+  Reolink names it: the folder in your phone's internal storage. Unlike
+  every dashcam in the series, Reolink names a real shared folder on the
+  phone — so there IS a From-picker route for just the Reolink photos (point
+  the picker at the Reolink folder), and the article says so, rather than
+  claiming a test that never ran. The picker route does not need the media
+  index — it walks the folder itself — so a photo in the folder that does not
+  show in the gallery still copies through the picker. Unlike Thinkware,
+  Reolink takes real still photos with a dedicated step — the snapshot icon
+  in Live View — so the "photos" in the title is literal, and a playback
+  download is a video clip, kept apart from the still. Sharing sends a saved
+  photo out of the app — it does not save it; there is no auto-download
+  setting to enable; the cloud is motion event videos that expire, not a
+  photo backup. The default run covers a saved Reolink photo that shows in
+  the gallery — MediaStore read, no folder filter
+  (app/src/main/java/dev/dzianisv/snapdisk/backup/PhotoQuery.kt:38-60,
+  selection null :60, DATE_TAKEN with DATE_MODIFIED fallback :56-58) —
+  stated WL-246 form, conditional, not asserted outright. The picker route
+  that does exist keeps recognised photo and video extensions (isMediaName
+  :125, extensions incl .jpg :132 and .mp4 :136) and walks the picked tree
+  (PhotoQuery.kt:91, :97) from the system folder picker
+  (MainActivity.kt:62, :71). Pro $9.99 once (ProPrefs.kt:40), 5 GB free per
+  run (:42), no INTERNET (0 in manifest), minSdk 24 (app/build.gradle.kts:12),
+  applicationId dev.dzianisv.snapdisk (:11). No install count for SnapDisk
+  (none exists); no VaultDrive price in the article (comparison link only).
+  Screen-off continuation under battery saver UNVERIFIED — no WakeLock code
+  in the repo (0 WAKE_LOCK matches, verified this run via code search) —
+  stated in TL;DR + "What to avoid" (WL-182 form); no end-to-end Reolink-save
+  backup test exists, marked Untested.
+- Evidence: gap verified with three phrasings (lead, this run, first-hand)
+  plus the supervisor's claim-check phrasings — phrasing 1, "save Reolink
+  camera photos to USB from Android" (lead, this run, first-hand): generic
+  phone-to-USB guides (thedroidguy), a third-party Reolink/NVR manual
+  (billshometech), an installer guide (certifiedsecuritysystems), manual
+  mirrors (manua.ls) — no Reolink-photos-to-USB guide; phrasing 2, "Reolink
+  app downloaded photos where saved phone gallery folder" (lead, this run,
+  first-hand): Reolink's own support pages (the manual-capture article, the
+  find-your-files article, the app-settings article) plus the Play listing —
+  the save step and the Reolink folder live in Reolink's own pages, not in
+  any guide; phrasing 3, "transfer Reolink camera snapshots to USB flash
+  drive Android phone" (lead, this run, first-hand): Reolink's own Home Hub
+  download article (app download saves to the phone's album; USB export is
+  at the Home Hub Pro; card-reader route is a computer job), generic OTG
+  guides (askfilo, YouTube), a manual mirror (Argus), a Home Assistant
+  thread — no joined guide; the supervisor's claim-check phrasings (verified
+  pre-check this run): "save Reolink camera photos to USB from Android" —
+  only our own articles plus generic OTG guides — and "transfer Reolink
+  camera snapshots to USB flash drive Android phone" — Reolink's own Home Hub
+  article stops at the phone, no USB leg; the billshometech manual's USB
+  section is the recorder's USB port, not the phone's. No
+  Reolink-photos-to-USB guide exists on any phrasing. Own site (lead, this
+  run, first-hand — not only the supervisor's pre-check): 0 "reolink" hits in
+  WORKLOG.md (whole file, 18,199 lines, read this run at base 88b667e0); 0
+  "reolink" hits in searches.md (whole file, 32,334 lines, read this run at
+  base 88b667e0 — including the "Not a gap" section, read, no kill); 0
+  "reolink-photos-to-usb" slugs in feed.xml (238 items), sitemap.xml (242
+  urls), blog index, llms.txt, llms-full.txt, searches.md, WORKLOG.md before
+  writing; live URL 404 (reolink-photos-to-usb.html, verified this run via
+  curl, HTTP 404); no docs/reolink-photos-to-usb.html. Article file:
+  docs/reolink-photos-to-usb.html. Never scored, never killed. Reolink is the first security camera in the series (the dashcam
+  frame is closed: DJI LIVE, WL-296; GoPro LIVE, WL-295; Insta360 LIVE,
+  WL-308; 70mai LIVE, WL-328; Nexar LIVE, WL-329; DDPAI LIVE, WL-331; Viofo
+  LIVE, WL-332; Thinkware LIVE, WL-333; Autel + Parrot + Skydio + Garmin
+  KILLED — no step, no folder; the mirrorless-camera frame is closed: Nikon
+  + Sony live; Canon, Fujifilm, Lumix, OM System, Leica, Ricoh/Pentax,
+  Hasselblad killed). NOT a re-dispatch: the security-camera frame is the
+  camera-to-phone save, not the phone-to-USB copy; the generic phone-to-USB
+  guides and our own videos-to-usb article cover the copy half only. Query
+  283 stays assigned to this row.
