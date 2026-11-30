@@ -31738,3 +31738,196 @@ unchanged (already "Back up photos & videos to a USB disk").
   re-dispatch, not a kill.
 - Queued next: the dashcam series continues on the supervisor's brief —
   queued names, NOT started here: Garmin Drive, DDPAI, Viofo, Thinkware.
+### 280. "Save DDPAI photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 280 (WL-331).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a DDPAI dashcam photo on Android, downloaded in the DDPAI app into the
+  local album, onto a USB drive plugged into the phone, no computer — with
+  the download step stated (DDPAI's own N3 Pro manual: "You can not only
+  take photos on the APP, but also download these photos and videos directly
+  to the smartphone, avoiding dismantling the TF memory card on the N3 Pro
+  many times" — and "After downloading, the file will be saved to the local
+  album and can be shared or deleted"), the destination named honestly (the
+  local album — DDPAI's own N3 Pro manual defines it: "The local album is
+  the storage of DDpai App in your phone, where you can save videos,
+  snapshots, and emergency downloaded from DDpai App" — and the N4T manual
+  says it a second way: "Please connect your smartphone to the dash cam via
+  the DDPAI App to view or download these files to your local gallery"),
+  the auto-download settings stated (DDPAI's own manuals: "Automatically
+  download snapshot files" / "Automatically download emergency files" in Me
+  > APP Settings — the N3 Pro manual says the emergency-images one "is
+  enabled by default, and downloaded images will be automatically synced to
+  the local album"), the photo-modes fact stated (DDPAI's own N4T manual:
+  collision detection, app snapshot, voice snapshot "Take Photo" — and every
+  collision or voice photo also generates a 10-second associated video, so a
+  downloaded photo usually arrives with its video), the watch-vs-download
+  wall stated (DDPAI's own N4T manual: "Video and photo files are stored on
+  the dash cam and are not automatically downloaded to your phone"), the
+  app-storage caveat stated (DDPAI's own N3 Pro manual: "The local album
+  refers to the storage space of the App on your smartphone" — so a photo
+  that only shows inside the app's Local Album may not be in the media
+  index, and the gallery check is the proof), and the computer bulk route
+  marked as the computer job it is (DDPAI's own manuals: pull the memory
+  card, open the DCIM folder on a computer — 200video, 201photo, 202emergency
+  — the photos live in 201photo).
+- Gate: PASS (DDPAI's own sources, read first-hand this run, Nov 29–30,
+  2026 — see the gate note below). DDPAI's own sources name BOTH halves:
+  the download-to-phone step in the DDPAI app AND the on-phone destination
+  (the local album — and the N4T manual's second wording, the local gallery).
+  DDPAI names no filesystem path and no folder name for that destination —
+  so the article states the destination as DDPAI names it and checks by file
+  name and date, never by folder name. No From-picker route for just the
+  DDPAI photos: DDPAI names no shared folder on the phone — so the article
+  offers the default run for a downloaded photo that shows in the gallery,
+  and says so, rather than claiming a test that never ran.
+- Gate note (verified from DDPAI's own sources + code at base 7f8786a68ca8
+  this run): download step — DDPAI's own N3 Pro user manual on its own site
+  (ddpai.com/en-iq/pages/n3-pro-original-user-manual, read first-hand this
+  run, crawled 2026-11-30 02:31 UTC): "You can not only take photos on the
+  APP, but also download these photos and videos directly to the smartphone,
+  avoiding dismantling the TF memory card on the N3 Pro many times." — and
+  the Emergency download: "Long-press the file in the list to enter the
+  selection state, and then select files to download." — and the timeline
+  download: "After downloading the video segment, tap Complete to finish
+  downloading. After downloading, the file will be saved to the local album
+  and can be shared or deleted." Destination — the same manual, same page:
+  "The local album is the storage of DDpai App in your phone, where you can
+  save videos, snapshots, and emergency downloaded from DDpai App." Second
+  own-source confirmation: DDPAI's own N4T user manual
+  (ddpai.com/pages/n4t-user-manual, read first-hand this run, crawled
+  2026-11-30 02:32 UTC): "Video and photo files are stored on the dash cam
+  and are not automatically downloaded to your phone. Please connect your
+  smartphone to the dash cam via the DDPAI App to view or download these
+  files to your local gallery." — and "When the captured photos/videos on
+  the device are downloaded to the local album of your phone, they will be
+  moved to the mobile phone for storage, and can be viewed without
+  connecting the mobile phone to the Dash Cam." — and Method 2: "Hold the
+  video/photo file you want to download to enter the selection state.
+  Select the video file you want to download and tap Download." — and the
+  auto-download settings: "You can choose to automatically download
+  snapshot/emergency files to the local album after connecting the device.
+  Launch the app, tap "Me" > "APP Settings", and enable "Automatically
+  download snapshot files" / "Automatically download emergency files"
+  function." Third own-source confirmation, same N4T manual: the photo
+  modes — "Collision Detection: The Dash Cam automatically captures photos
+  when it detects a collision or sudden braking." — "App Snapshot: Open the
+  live preview screen in the app, then tap [camera icon] to take a photo."
+  — "Voice Snapshot: Say "Take Photo" to the Dash Cam." — and "Collision
+  Detection and Voice Snapshot also generate an associated video (default
+  duration: 10 seconds) when a photo is taken. Photos and associated videos
+  are saved under the Snap or Emergency tab in the Device Album." The
+  app-storage definition, first-hand (N3 Pro manual): "The local album
+  refers to the storage space of the App on your smartphone." The card
+  folders, first-hand (N3 Pro manual): "open the DCIM folder in the storage
+  card... 200video... 201photo: includes voice-activated photos and photos
+  generated by collision detection. Normal photos start with "N", while
+  collision detection photos start with "G". 202emergency: includes
+  emergency video files saved when a collision occurs." — and the loop
+  protection, first-hand (N4T manual): emergency photos and videos "will
+  not get deleted by loop recording function." The 4G cloud, first-hand
+  (N4T manual): with the 4G Cloud Box fitted and a SIM in it, the dash cam
+  enables "cloud storage for critical files (captured photos or associated
+  videos)". PROVENANCE NOTES: (1) The N1 Dual, Z60 Pro, MINI3X, MINI Pro,
+  MINI Vision, MINI2X, and Z50 Pro manuals repeat the same local-album
+  wording — read in the search results, not fetched first-hand this run —
+  so the article leans on the two manuals read first-hand and names the
+  others only as consistent. (2) A third-party guide (carinterior.alibaba.com,
+  read in the search results) claims the video "will be saved to your
+  phone's gallery or internal storage folder named "DDPAI"" — third-party,
+  not DDPAI's own words, not a documented location — so the article does
+  not lean on it and names no such folder. (3) The "local gallery" is
+  DDPAI's wording in the N4T manual; on Android it means the photo shows in
+  the gallery app — DDPAI names no folder and no path, and the article
+  states the destination as DDPAI names it.
+- Limits: the download is one photo — or one selected set — at a time;
+  DDPAI documents no select-all that downloads the whole camera in one tap,
+  and the auto-download settings cover only snapshots and emergency files
+  that arrive after they are enabled. A photo that only shows inside the
+  DDPAI app's Local Album and not in the phone gallery may not be in the
+  media index — share it out of the app first, then check the gallery. Every
+  collision or voice photo also generates a 10-second associated video — the
+  download that matters is usually two files, not one. The 4G cloud holds
+  critical files only, and only with the 4G Cloud Box fitted and a SIM in
+  it. Emergency files are protected from loop recording; normal recordings
+  are the ones loop recording reclaims. The bulk route needs a computer.
+  A download that arrives under a generic name is checked by date, not by
+  name. A downloaded photo that does not show in the gallery may still have
+  downloaded — the end-to-end coverage of gallery-invisible downloads is
+  untested, and the article states the code's rule rather than a tested
+  result.
+- Honest centre (verified from DDPAI's own sources + code at base
+  7f8786a68ca8 this run): a DDPAI photo is not on the phone until the DDPAI
+  app downloads it — and viewing it in the app is viewing the camera over
+  Wi-Fi, not a file on the phone. The download is the photo you picked —
+  hold it, select it, tap Download — or the set you selected in the
+  Emergency list — and it lands in the local album, as DDPAI names it: the
+  storage space of the app on your phone. Unlike Nexar, DDPAI does take
+  real still photos — collision, app snapshot, voice snapshot — so the
+  "photos" in the title is literal, and a downloaded photo usually arrives
+  with its 10-second associated video. The destination is the local album,
+  as DDPAI names it — no path, no folder name, never invented; the
+  app-storage definition is DDPAI's own, so the article states it and
+  checks by file name and date, never by folder name. Sharing sends a
+  downloaded photo out of the app — it does not download it; the
+  auto-download settings cover only snapshots and emergency files, and only
+  once enabled. The default run covers a downloaded DDPAI photo that shows
+  in the gallery — MediaStore read, no folder filter
+  (app/src/main/java/dev/dzianisv/snapdisk/backup/PhotoQuery.kt:38-60,
+  selection null :60, DATE_TAKEN with DATE_MODIFIED fallback :56-58) —
+  stated WL-246 form, conditional, not asserted outright. Unlike the NAS
+  cases and unlike Samsung Internet (Downloads), DDPAI names NO shared
+  folder on the phone — so there is NO From-picker route for just the
+  DDPAI photos (the local album is the app's own storage, not a folder the
+  picker points at), and the article says so rather than claiming a test
+  that never ran. The picker route that does exist keeps recognised photo
+  and video extensions (isMediaName :125, extensions incl .jpg :132 and
+  .mp4 :136). Pro $9.99 once (ProPrefs.kt:40), 5 GB free per run
+  (:42), no INTERNET (0 in manifest), minSdk 24
+  (app/build.gradle.kts:12), applicationId dev.dzianisv.snapdisk (:11).
+  No install count for SnapDisk (none exists); no VaultDrive price in the
+  article (comparison link only). Screen-off continuation under battery
+  saver UNVERIFIED — no WakeLock code in the repo (0 WAKE_LOCK matches,
+  verified this run via code search) — stated in TL;DR + "What to avoid"
+  (WL-182 form); no end-to-end DDPAI-download backup test exists, marked
+  Untested.
+- Evidence: gap verified with four phrasings — phrasing 1, "save DDPAI
+  dashcam photos to USB from Android" (lead, this run, first-hand):
+  generic phone-to-USB guides (YouTube OTG walkthroughs, askfilo), our own
+  transfer-photos-to-usb-automatically and sd-card-photos-to-usb articles —
+  no DDPAI-photos-to-USB guide; phrasing 2, "transfer DDPAI dashcam videos
+  to USB flash drive Android phone" (lead, this run, first-hand): generic
+  OTG guides (howtogeek; thedroidguy; YouTube), our own videos-to-usb
+  article — no DDPAI guide; phrasing 3, "DDPAI app downloaded photos where
+  saved phone gallery folder" (lead, this run, first-hand): DDPAI's own N4T
+  and N3 Pro manuals (the local album / local gallery) plus manuals.plus
+  mirrors of the N1 Dual and N5 Dual manuals, and the Alibaba third-party
+  guide claiming a "DDPAI" folder — all stop at the phone, no joined guide,
+  no folder named by DDPAI; phrasing 4, DDPAI's own sources
+  (site:ddpai.com "local album" download save phone + site:ddpai.com
+  download photos phone app, lead, this run, first-hand): DDPAI's own N3
+  Pro and N4T manuals — the download step and the local album live in
+  DDPAI's own pages, not in any guide. No DDPAI-photos-to-USB guide exists
+  on any phrasing. Own site: 0 dedicated "ddpai" rows in WORKLOG.md (whole
+  file, 18,067 lines, read this run at base 7f8786a68ca8 — the 2 "ddpai" hits
+  are passing text inside the WL-328 and WL-329 queue lines); 0 "ddpai"
+  matches in searches.md (whole file, 31,740 lines, read this run at base
+  7f8786a68ca8 — including the "Not a gap" section, lines 5871–22442, read,
+  no kill — the only "ddpai" hits in the whole file are the WL-328/WL-329
+  queue lines at 31538 and 31740 and passing text inside the Garmin Query
+  279 kill entry at 22427); 0 "ddpai-photos-to-usb" slugs in feed.xml (235
+  items), sitemap.xml (239 urls), blog index, llms.txt, llms-full.txt,
+  searches.md, WORKLOG.md before writing; live URL 404
+  (ddpai-photos-to-usb.html, verified this run via curl, HTTP 404); no
+  docs/ddpai-photos-to-usb.html. Never scored, never killed. DDPAI is the
+  sixth dashcam in the series (DJI LIVE, WL-296; GoPro LIVE, WL-295;
+  Insta360 LIVE, WL-308; 70mai LIVE, WL-328; Nexar LIVE, WL-329; Autel +
+  Parrot + Skydio + Garmin KILLED — no step, no folder). NOT a
+  re-dispatch: the dashcam frame is the camera-to-phone download, not the
+  phone-to-USB copy; the generic phone-to-USB guides (thedroidguy,
+  howtogeek) and our own videos-to-usb article cover the copy half only.
+  Query 280 stays assigned to this row.
+- Counts now (once merged): 236 articles, 235 scored queries; recent kills:
+  Garmin Query 279 (WL-330, merged Nov 29); WL-327 was a STOP re-dispatch,
+  not a kill.
+- Queued next: the dashcam series continues on the supervisor's brief —
+  queued names, NOT started here: Viofo, Thinkware.

@@ -1651,5 +1651,12 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <description>A Nexar dashcam clip isn't on your phone until you download it in the Nexar app — it lands in your camera roll as an .mp4. Then back it up to USB.</description>
     </item>
+    <item>
+      <title>Save DDPAI photos to USB from Android — SnapDisk</title>
+      <link>https://dzianisv.github.io/photo-backup/ddpai-photos-to-usb.html</link>
+      <guid>https://dzianisv.github.io/photo-backup/ddpai-photos-to-usb.html</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A DDPAI dashcam photo isn't on your phone until you download it in the DDPAI app — it lands in the local album. Then back it up to USB.</description>
+    </item>
 </channel>
 </rss>
