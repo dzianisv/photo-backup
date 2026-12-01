@@ -22902,6 +22902,174 @@ demand is read off competitor install velocity instead (see
   photo app, or folder), and no current guide joins the query. Do not
   re-dispatch.
 
+- "save Xbox photos to USB from Android" /
+  "transfer Xbox photos to USB drive Android phone"
+  (briefed as Query 306, Dec 1, 2026): NOT a gap — KILLED Dec 1, 2026
+  (WL-360). Gate FAIL: Microsoft's own support pages name the Save
+  step but name NO on-phone destination for it. Half (a) is the
+  closest of any kill so far: Microsoft's own "Back up your game
+  captures" page names the step — "Back up your captures by saving to
+  a mobile device" — "Open the Xbox mobile app. Go to My Library.
+  Select a capture you wish to save and click Save." — in an article
+  whose scope is "game clips or screenshots" throughout, the same
+  generic-"capture" wording Sony's passed gate used (WL-359). But
+  half (b) fails outright: no Microsoft page names where the Save
+  lands — no camera roll, no photo library, no "your device", no
+  gallery, no folder of any kind. The Save step ends at "click Save"
+  with no destination. Contrast with every live row: Sony names "your
+  device" and "your mobile device's internal storage" (WL-359),
+  Nintendo names "sent to the smart device" with its Save verb
+  (WL-357), Meta names "Tap Download to save the media to your
+  phone." (WL-358), Ring names "mobile device's camera roll", Wyze
+  names "phone's album or gallery". Microsoft has no equivalent
+  sentence anywhere in its own sources.
+  Gate evidence (verified first-hand this run, Dec 1, 2026,
+  03:34–03:37 UTC): Microsoft's own "Back up your game captures"
+  (support.xbox.com/en-US/help/games-apps/my-games-apps/back-up-game-clips,
+  read first-hand this run via Microsoft's own content API — see the
+  method note below — crawled 2026-12-01 03:35 UTC): "Game clips and
+  screenshots that are uploaded to the Xbox network may be deleted
+  after 90 days. Be sure to back up the captures that you want to keep
+  indefinitely." — and the mobile section — "Back up your captures by
+  saving to a mobile device" — "Note If you have captures you want to
+  back up, and you don't have a console, you'll need to back up your
+  clips to your mobile device through the Xbox mobile app. The Xbox app
+  is available through the Apple App Store or the Google Play Store."
+  — "To back up your captures to your mobile device:" — "Open the Xbox
+  mobile app." — "Go to My Library." — "Select a capture you wish to
+  save and click Save." — no destination follows the Save anywhere in
+  the article. The same article's console bulk routes, for contrast:
+  "When you select one or more captures, you'll see a list of backup
+  options. To back up the captures you've selected, choose Upload to
+  OneDrive." — and "To back up the captures you've selected, choose
+  Copy to external storage." — "Note that the USB drive you use must
+  be formatted as NTFS." — and "You can manually select captures to
+  upload to OneDrive, or choose Select all to move them all at once."
+  — and the OneDrive folder names — "Screenshots will appear in
+  Pictures, while game clips will appear in Videos. Note that your
+  captures will be in the subfolder labeled Xbox Screenshots under
+  Pictures and Xbox Game DVR under Videos." — OneDrive folders, not a
+  phone destination. Microsoft's own "Manage your game clips and
+  screenshots" (support.xbox.com/en-US/help/games-apps/my-games-apps/
+  manage-clips-with-upload-studio, crawled 2026-12-01 03:34 UTC):
+  "Find your game clips on mobile devices" — "Launch the Xbox app on
+  your iOS or Android device." — "At the bottom of the screen, select
+  My Library > Captures." — "When you select a capture, select Share
+  to review your available options." — Share, not Save, and no
+  destination; and "Game clips or screenshots that you've uploaded to
+  the Xbox network might be deleted after 90 days." — and "You can
+  upload up to 10 GB of captures to the Xbox network." — and "Captures
+  that are uploaded to OneDrive will not delete after 90 days. You can
+  store up to 5 GB on your OneDrive for free." Microsoft's own
+  "Capture game clips and screenshots"
+  (support.xbox.com/en-US/help/friends-social-activity/share-socialize/
+  capture-game-clips-and-screenshots, crawled 2026-12-01 03:35 UTC):
+  "Once taken, captures can be edited and uploaded to the Xbox
+  network, where you can enjoy them everywhere you use Xbox: console,
+  phone and mobile device, and Windows devices." — "Captures made on
+  Xbox consoles get automatically uploaded to the Xbox network. If
+  you're using the Xbox mobile app, you'll get a notification there
+  when your latest capture is ready to view and share." — view and
+  share, not save; and the subscription scope note — "Note Saving and
+  sharing screenshots on Xbox consoles requires Xbox Game Pass. If you
+  don't have a subscription, you can take screenshots on another home
+  Xbox as long as someone with Xbox Game Pass is signed in."
+  Microsoft's own "Share game clips and screenshots"
+  (support.xbox.com/en-US/help/games-apps/my-games-apps/
+  share-clips-xbox-one, crawled 2026-12-01 03:35 UTC): "Share from
+  your phone" — "Launch the Xbox app on mobile." — "At the bottom of
+  the screen, select My Library > Captures." — "Select a game clip or
+  screenshot." — "Select Copy link to paste the link in a social media
+  account, or Share and choose a destination." — a share destination,
+  not a save destination. Microsoft's own "All about the Xbox app on
+  mobile" (support.xbox.com/en-US/help/games-apps/game-setup-and-play/
+  all-about-the-xbox-mobile-app, crawled 2026-12-01 03:36 UTC): the
+  only "photo library" on any Microsoft page read this run is the
+  opposite direction — "Or select the photo library icon, and then
+  select a photo from your mobile device." — picking a photo FROM the
+  phone as a gamerpic, phone → Xbox, not a save to the phone — and
+  the only other "Save" in that article is the same gamerpic flow:
+  "Select one of the available images that are displayed, and then
+  select Save." Microsoft's own "Capture Xbox game clips to external
+  storage" (support.xbox.com/en-US/help/games-apps/game-setup-and-play/
+  capturing-xbox-one-game-clips-to-external-storage, crawled
+  2026-12-01 03:35 UTC) is the console-side capture-location route
+  only — no phone step at all. Microsoft's own "Introducing the Xbox
+  mobile apps", "How do I get the Xbox app?", "Which mobile apps do I
+  need, and where do I get them?", "Read game posts in the Xbox app on
+  mobile", and "Troubleshoot issues in the Xbox mobile app" (all read
+  first-hand this run, crawled 2026-12-01 03:35–03:37 UTC) name no
+  capture Save step and no destination at all. A grep across all
+  eleven Microsoft articles read this run finds zero occurrences of
+  "camera roll", zero of "photo library" as a save destination, zero
+  of "save to your device", "save to your phone", or "your phone's
+  gallery".
+  Method note: support.xbox.com renders as a JavaScript shell —
+  browser.open returns only "loading" — so the articles were read
+  first-hand from Microsoft's own content API
+  (content.support.xboxlive.com/content, the endpoint the
+  support.xbox.com app itself fetches, path /SXC/ + the path after
+  /help/), with the article URLs taken verbatim from support.xbox.com's
+  own en-US sitemap (fetched this run). Every quote above is the
+  article's own text as served by that API.
+  Third-party does NOT pass the gate: gameranx ("Xbox Series X: How
+  to Save Screenshots and Videos to Your Phone", read in the search
+  results this run): "Select your capture and then select the 'Save'
+  button in the bottom thrid of the screen. Once you do, the capture
+  will save to your device's camera roll." — third-party, and the
+  camera-roll destination is its claim, not Microsoft's.
+  androidheadlines ("How To Transfer Your Xbox Series X|S Captures To
+  Your Phone", read in the search results this run): "tap the save
+  button to download that capture to your phone. Any downloads will
+  save automatically into Google Photos." — third-party.
+  gameslearningsociety ("How do I export my Xbox screenshots?", read
+  in the search results this run): "Select the screenshot you want and
+  tap the 'Download' button. It will save directly to your device's
+  photo library." — third-party. laptopmag ("Xbox is deleting your
+  game screenshots and clips on May 30, so here's how to save them",
+  read in the search results this run) gives the same mobile Save —
+  "Open the Xbox mobile app. Navigate to My Library. Select the
+  screenshot or clip you want, then hit Save." — third-party, and
+  names no destination either.
+  Search phrasings (first-hand this run): phrasing 1, "save Xbox
+  photos to USB from Android" — third-party transfer guides
+  (gameslearningsociety, umatechnology, laptopmag, technobezz) that
+  describe the phone save and then go to OneDrive, a computer, or the
+  console's own USB drive — no Xbox-photos-to-USB guide, no joined
+  guide; phrasing 2, "Xbox screenshots download to phone gallery
+  export USB drive" — the same third-party guides plus sekin.in, all
+  phone-save then computer/OneDrive/console-USB — no joined guide;
+  phrasing 3, "how to transfer Xbox photos videos to USB drive
+  Android phone" — umatechnology, robots.net, gameslearningsociety,
+  vintageisthenewold — the phone save and the console USB copy, never
+  a USB drive plugged into the phone — no joined guide. No dedicated
+  Xbox-photos-to-USB guide exists on any phrasing — but the gate fails
+  first, so the absence of a guide does not save it.
+  Own site: 0 "xbox" hits in WORKLOG.md (whole file, 18,365 lines,
+  read this run at base 23d7454); 0 "xbox" hits in searches.md (whole
+  file, 36,075 lines, read this run at base 23d7454 — including the
+  "Not a gap" section, lines 5871–22904, read, no kill); 0
+  "xbox-photos-to-usb" slugs in feed.xml (253 items), sitemap.xml (257
+  urls), blog index, llms.txt, llms-full.txt, searches.md, WORKLOG.md
+  before writing; live slug xbox-photos-to-usb.html 404 (curl, this
+  run, HTTP 404; playstation-5-photos-to-usb.html returns 200 and
+  nintendo-switch-photos-to-usb.html returns 200 as controls); no
+  docs/xbox-photos-to-usb.html. Never scored, never killed. Xbox is
+  the fourth game console in the series (Nintendo Switch WL-357 is
+  the first game console, Meta Quest WL-358 the second and the first
+  VR headset, PlayStation 5 WL-359 the third; six security cameras
+  live — Reolink WL-334, Arlo WL-335, Wyze WL-338, Ring WL-339, Tapo
+  WL-354, Aqara WL-356 — plus Eufy KILLED WL-336, Blink KILLED
+  WL-337, Nest Doorbell KILLED WL-355). NOT a re-dispatch: the
+  game-console frame is the console-to-phone download, not the
+  phone-to-USB copy; the generic phone-to-USB guides and our own
+  transfer-photos-to-usb-automatically article cover the copy half
+  only. Query 306 stays unassigned.
+  Un-kill only if Microsoft documents a photo download/save step in
+  the Xbox app AND names the on-phone destination (camera roll, photo
+  library, gallery, or folder), and no current guide joins the query.
+  Do not re-dispatch.
+
 ## Winners and what changed
 - "save Moultrie photos to USB from Android" /
   "transfer Moultrie trail camera photos to USB drive Android phone"
