@@ -1784,5 +1784,12 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <description>A Deck screenshot isn't on your phone until you send it — Valve names the step: send it to your phone via the Steam app.</description>
     </item>
+    <item>
+      <title>Save Instax photos to USB from Android — SnapDisk</title>
+      <link>https://dzianisv.github.io/photo-backup/instax-photos-to-usb.html</link>
+      <guid>https://dzianisv.github.io/photo-backup/instax-photos-to-usb.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A Pal 2 photo isn't on your phone until you save it — Fujifilm names the step: save it to the camera roll on your phone.</description>
+    </item>
 </channel>
 </rss>
