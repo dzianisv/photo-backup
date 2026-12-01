@@ -35767,3 +35767,142 @@ unchanged (already "Back up photos & videos to a USB disk").
   Un-kill only if Nintendo removes the Send to Smartphone step and the
   smart-device save from its own pages AND no current guide joins the query.
   Do not re-dispatch. Query 303 stays assigned to this row.
+### 304. "Save Meta Quest photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 304 (WL-358).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a Quest photo on Android, synced from the headset, downloaded onto the phone,
+  onto a USB drive plugged into the phone, no computer — with the sync step stated
+  (Meta's own help: Settings → Camera → Sync photos and videos toggle on, then in
+  the Meta Horizon app Menu → Gallery → tap the media → "Tap Download to save the
+  media to your phone."), the destination stated honestly as your phone with NO
+  folder named (Meta's own pages name no folder path at all — no DCIM, no
+  Downloads, no folder name of any kind — and your phone is the phone itself, not
+  a folder the picker points at), the capture scope stated (sync the capture from
+  the headset Gallery; the headset must be on and idle, and the sync fails if you
+  open another app, if the headset disconnects from Wi-Fi, or if the headset turns
+  off; videos over a minute long need to be synced individually; media takes no
+  phone space until downloaded), the headset-side route kept separate (the Quest
+  Files app, Meta's own Files page — USB drives appear automatically when
+  connected, Copy/Paste in the context menu — a headset job, not a phone job),
+  and the bulk routes marked as the computer jobs they are (meta.com/gallery
+  download — Meta's own page — plus the USB-C copy to a computer, third-party
+  only, with the Oculus/Screenshots and Oculus/VideoShots folder names
+  third-party-reported).
+- Gate: PASS (Meta's own sources, read first-hand this run, Dec 1,
+  2026 — see the gate note below). Meta's own help names the sync step AND
+  your phone as its destination — a destination ON the phone, the same
+  class as Furbo's "saves automatically on your mobile device" and "saved on your
+  mobile phone's storage", which passed, and the Switch's "sent to the smart
+  device", which passed — and the Quest half is stronger still: Meta's own page
+  gives the Download verb and the no-space warning together — "Tap Download to
+  save the media to your phone." — and "Media will not take up space on your phone
+  unless you download it from the Meta Horizon app." But Meta names NO folder path
+  on its own pages: no DCIM, no Downloads, no folder name of any kind. So the
+  article states the destination as Meta names it (your phone) and checks by file
+  name and date in the gallery, never by a path or a folder it types. Unlike
+  Reolink, which DOES name a shared folder on the phone, Meta names nothing — so
+  there is NO From-picker route for just the Quest photos, and the article says so,
+  rather than claiming a test that never ran. And unlike the camera cases, where
+  the screenshot saves straight to the phone, the Quest photo has to be synced
+  AND downloaded — a photo that is only synced is a thumbnail in the app, not a
+  file — so the article states the Download tap as the step, instead of claiming
+  the sync alone lands the file.
+- Gate note (verified from Meta's own sources + code at base a98cf7f
+  this run): sync step + destination — Meta's own help page "Sync media between
+  Meta Quest, Meta Horizon mobile app and browser" (meta.com/help/quest/
+  317431133450056, read first-hand this run, crawled 2026-12-01 01:50 UTC):
+  "With Meta Quest, you can sync media between your headset, Meta Horizon mobile
+  app and browser. Make sure you install the Meta Horizon app and pair it to your
+  headset using the same Wi-Fi network." — and "Make sure the software on your
+  Meta Quest is up to date and your phone is compatible with Meta Quest." — and
+  the steps — "1. Press Meta button or Oculus button on your right Touch
+  controller to open the Navigator. 2. Select Settings. 3. Select Camera. 4. Next
+  to Sync photos and videos, turn the toggle to the on position." — and the
+  individual route — "1. Select Library. 2. Select Gallery. 3. Navigate to a
+  specific file and select More actions, then select Sync or Unsync." — and the
+  phone download — "1. Open the Meta Horizon app. 2. Tap Menu at the top of your
+  Horizon Feed. 3. Tap Gallery then tap on the media you want to view. 4. Tap
+  Download to save the media to your phone." — and the web route — "From your
+  browser, visit meta.com/gallery and log into your Meta account. Hover over the
+  media you want to view to reveal the menu button. Click the menu button, then
+  click Download." — and the headset view — "From the universal menu, open your
+  app library. Select the Gallery app." — and the corners — "For photos and videos
+  to sync from your headset, your headset needs to be on and idle. The sync will
+  fail if you open another app, if your headset disconnects from Wi-Fi or if your
+  headset turns off." — and "Larger files can take longer to sync. Videos taken
+  from your headset that are over a minute long need to be individually synced."
+  — and "Note: Media will not take up space on your phone unless you download it
+  from the Meta Horizon app." The headset-side route — Meta's own help page "Use
+  Files on Meta Quest" (meta.com/help/quest/1472856609714504, read first-hand this
+  run, crawled 2026-12-01 01:38 UTC; applies to Files v108): "You can use the
+  Files app to view and manage files stored on your headset. You can also use
+  Files to access files on connected USB drives, SD cards, MTP devices (such as
+  Android phones) and your Google Drive account." — and "USB drives and SD cards:
+  appear automatically when connected. They can be safely ejected from the
+  toolbar." — and "MTP devices (connected phones): appear automatically when
+  connected." — and the context menu — "Copy | Copies the file to the clipboard"
+  — "Paste | Pastes a copied file into the current folder" — and "To move a file,
+  press and hold the trigger button on a file and drag it to another folder." —
+  and "Search is available for local files and Google Drive only. It is not
+  available for USB drives, SD cards or MTP devices." — and "Google Drive files
+  are read-only in the Files app." The Files route is a HEADSET-side route: the
+  drive plugs into the headset and the copy happens in the headset, with no phone
+  involved — kept separate in the article, never claimed as the phone route. The
+  subscription half — Meta's own sync page lists no subscription, no payment and
+  no account step anywhere in the sync flow; the flow is a Settings toggle and a
+  Download tap. The app-name half — Meta's own page calls it the Meta Horizon
+  app; older guides call it the Meta Quest app or the Oculus companion app
+  (Android Central, 2021-era, calls it "the Oculus companion app"), labelled as
+  such. The third-party half — CaptureHop (duuro.net, read in the search results
+  this run): "a free app for Meta Quest 3 and Meta Quest 3S that lets you download
+  screenshots and videos to your phone, Mac or PC over your home Wi-Fi" — "Install
+  it on the headset, connect your other device through its browser, and pick the
+  captures you want." — "the files arrive in a ZIP" — "Downloading a ZIP does not
+  automatically put everything in your camera roll." — and "CaptureHop looks in
+  the headset's Oculus/Screenshots and Oculus/VideoShots locations." — third-party,
+  a public beta distributed as an APK outside the Meta Horizon Store, Quest 3/3S
+  only, labelled as such; the screenshot shortcut (hold the Meta button and tap
+  the trigger) and the USB-C copy to a computer (Oculus &gt; Screenshots,
+  Oculus &gt; VideoShots; a charge-only cable will not transfer files) come from
+  third-party guides (eztoolset, cloudspress, Android Central), labelled as such —
+  Meta's own pages name no folder path and no screenshot shortcut at all.
+- Search phrasings (scored first-hand this run): phrasing 1, "save Meta Quest
+  photos to USB from Android" — Meta's own help pages (sync page, Files page)
+  plus a third-party headset app (CaptureHop), a generic phone-to-USB guide
+  (thedroidguy) and a third-party guide about Meta glasses, not the headset —
+  no Quest-photos-to-USB guide, no joined guide; phrasing 2, "Meta Quest
+  screenshots download to phone gallery export USB drive" — third-party transfer
+  guides (eztoolset, cloudspress, Android Central) plus a 2023 university wiki
+  page about the Quest 2 — the phone download and the USB-C copy to a computer,
+  never a USB drive plugged into the phone — no Quest-photos-to-USB guide, no
+  joined guide; phrasing 3, "how to move Quest 3 photos from Android phone to
+  flash drive" — generic phone-to-USB guides (YouTube, groovypost, thedroidguy,
+  coolmuster) that all assume the files are already on the phone, in DCIM/Camera
+  or in Downloads — no Quest in any of them, no joined guide. No
+  Meta-Quest-photos-to-USB guide exists on any phrasing.
+- Own site: 0 "meta quest" hits in WORKLOG.md (whole file, 18,353 lines, read
+  this run at base a98cf7f — the bare "quest" hits are request/question and
+  Conquest-the-game Query 56, read, passing text, not a kill); 0 "meta quest"
+  hits in searches.md whole file (35,769 lines, read this run at base a98cf7f —
+  including the "Not a gap" section, lines 5871–22905, read — no kill);
+  0 "meta-quest-photos-to-usb" slugs in feed.xml (251 items), sitemap.xml
+  (255 urls), blog index, llms.txt, llms-full.txt, searches.md, WORKLOG.md
+  before writing; live slug meta-quest-photos-to-usb.html 404 (verified this run
+  via curl, HTTP 404; nintendo-switch-photos-to-usb.html returns 200 and
+  aqara-photos-to-usb.html returns 200 as controls); no
+  docs/meta-quest-photos-to-usb.html. Article file:
+  docs/meta-quest-photos-to-usb.html. Never scored, never killed.
+  Meta Quest is the first VR headset in the series (first game console Nintendo
+  Switch WL-357, Query 303; six security cameras live — Reolink WL-334, Arlo
+  WL-335, Wyze WL-338, Ring WL-339, Tapo WL-354, Aqara WL-356 — plus Eufy
+  KILLED WL-336, Blink KILLED WL-337, Nest Doorbell KILLED WL-355; eight
+  dashcams live, two mirrorless cameras live).
+- NOT a re-dispatch: the VR-headset frame is the headset-to-phone sync and
+  download, not the phone-to-USB copy; the generic phone-to-USB guides and our
+  own transfer article cover the copy half only. The third-party transfer guides
+  describe the phone download correctly and then stop at the phone or go to a
+  computer, CaptureHop is a third-party headset app that ends in a browser ZIP,
+  and Meta's own pages name no save-straight-to-USB step — none closes the gap.
+  Un-kill only if Meta removes the media-sync step and the phone Download from
+  its own pages AND no current guide joins the query.
+  Do not re-dispatch. Query 304 stays assigned to this row.
