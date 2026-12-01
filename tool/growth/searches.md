@@ -36241,3 +36241,147 @@ unchanged (already "Back up photos & videos to a USB disk").
   Un-kill only if Sony removes the app Download step and the on-device
   destination from its own pages AND no current guide joins the query.
   Do not re-dispatch. Query 305 stays assigned to this row.
+### 307. "Save Steam Deck photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Valve publishes no volume). Briefed as Query 307 (WL-361).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a Steam Deck screenshot on Android, sent from the Deck to the phone with the
+  Steam Mobile App, onto a USB drive plugged into the phone, no computer — with
+  the send step stated (Valve's own Steam client update, September 11th: the
+  redesigned screenshots manager adds easier ways to share screenshots directly
+  from Steam, including "Send to your phone via the Steam Mobile App"), the
+  destination stated honestly as your phone with NO folder named (Valve's own
+  pages name no folder path at all — no DCIM, no Downloads, no folder name of
+  any kind — and your phone is the phone itself, not a folder the picker points
+  at), the capture scope stated (game screenshots taken with Steam + R1 in Game
+  Mode — third-party-documented, not Valve's word — and clips sent to the phone
+  capped at 59 seconds by a third-party limit Valve never states on its own
+  pages), the Deck-side route stated honestly (Desktop Mode and a USB drive on
+  the Deck — third-party only, and the two third-party folder claims contradict
+  each other), and the bulk routes marked as the third-party jobs they are (the
+  QR link, Send to Other Device, Shotport, and KDE Connect / Warpinator — all
+  third-party-reported).
+- Gate: PASS (Valve's own sources, read first-hand this run, Dec 1, 2026 — see
+  the gate note below). Valve's own client update names the send step AND your
+  phone as its destination — a destination ON the phone, the same class as
+  Furbo's "saves automatically on your mobile device" and "saved on your mobile
+  phone's storage", which passed, and Nintendo's "sent to the smart device" with
+  its Save verb, which passed, and Meta's "Tap Download to save the media to
+  your phone.", which passed — and the Deck half is stronger still: Valve's own
+  Game Recording page names the destination a second time as the far end of a
+  send ("from your PC to your phone, Deck to PC"). But Valve names NO folder
+  path on its own pages: no DCIM, no Downloads, no folder name of any kind. So
+  the article states the destination as Valve names it (your phone) and checks
+  by file name and date in the gallery, never by a path or a folder it types.
+  Unlike Reolink, which DOES name a shared folder on the phone, Valve names
+  nothing — so there is NO From-picker route for just the Deck screenshots, and
+  the article says so, rather than claiming a test that never ran. And unlike
+  the camera cases, where the screenshot saves straight to the phone, the Deck
+  screenshot needs two steps — the send and then the download in the app — and
+  a screenshot that is only visible in the app is not a file at all.
+- Gate note (verified from Valve's own sources + code at base 3a83e32
+  this run): send step + destination — Valve's own Steam client update,
+  September 11th (store.steampowered.com/news/app/593110/view/
+  4599952112537386540, read first-hand this run by direct fetch, crawled
+  2026-12-01 04:30 UTC, and the exact line verified a second time by a raw
+  fetch of the page): "Redesigned the screenshots manager" — "Added easier
+  ways to share screenshots directly from Steam, including: Copy directly to
+  your clipboard — Send to friend or chat group via Steam chat — Send to your
+  phone via the Steam Mobile App — Export as a new file on your computer" —
+  and "Improved the ability to share multiple screenshots at once by
+  multi-selecting from the grid view" — and "Pre-emptive work to provide
+  future support for recordings and clips to integrate with the screenshots
+  manager when Steam Game Recording releases out of beta". Valve's own Steam
+  Game Recording page (store.steampowered.com/gamerecording — a direct fetch
+  returns only a JavaScript shell, so its lines are quoted from the search
+  engine's crawl of the page, not from a first-hand read): "From your Steam
+  Deck, select the Media tab from the main menu." — and "Send to Device —
+  Get it where you want it - whether that's from your PC to your phone, Deck
+  to PC, or sending to a friend." — and "Game Recording is fully functional
+  on Steam Deck". Valve's own Steam Deck FAQ (steamdeck.com/en/faq, read
+  first-hand this run by direct fetch, crawled 2026-12-01 04:29 UTC): no
+  screenshots section at all — nothing to cite there. Valve's own Steam
+  Mobile App page (store.steampowered.com/mobile/, read first-hand this run
+  by direct fetch): names no screenshot or download step anywhere in it. The
+  capture key is third-party, not Valve's word: Steam + R1 in Game Mode is
+  the step a dozen third-party guides agree on (XDA, GameSpot, Dexerto,
+  PCGamesN, Tom's Guide, Beebom, How-To Geek), and one 2022 guide gives the
+  older wording — hold the Quick Menu button, the three dots to the right of
+  the screen, and press the right bumper — the same two buttons under an
+  older name. The download in the app is third-party too: Half-Glass Gaming
+  (read in the search results this run): open the Steam app on the phone,
+  profile, then screenshots, open the shot full-screen, "hold your finger on
+  the screen to bring up the menu to download the image" — and "Go to your
+  phones image gallery, and under screenshots ... you should see your
+  gorgeous Steam Deck screenshots" — and the same-filename quirk on a Pixel
+  phone. TheGamer (read in the search results this run): "To take a
+  screenshot on your Steam Deck, you must press the 'Steam' and 'R1' buttons
+  simultaneously." — and from Media, Options, then Share: "Send to Phone —
+  This will send it to your phone if you use the Steam Mobile App." — and
+  "Create a QR Link — This generates a QR Link that you can use to view and
+  share the image elsewhere." decky.net (read in the search results this
+  run): "Send to your phone: Via Steam Mobile App, but limited to 59
+  seconds." — and "Send to a network device: For clips up to 100 MB." The
+  Desktop Mode folder claims contradict each other, both third-party:
+  deckgamer (read in the search results this run): "All screenshots save as
+  PNG files in the Pictures > Screenshots folder accessible via Desktop
+  Mode." — and "If you plug in an external USB keyboard, you might try
+  hitting F12. That works fine in Desktop Mode, but ... F12 does absolutely
+  nothing in Gaming Mode." — while tech-insider (read in the search results
+  this run), citing Rock Paper Shotgun, gives the on-disk path as Home,
+  .local, share, Steam, userdata, your Steam account ID, 760, remote, with a
+  folder for each game named by its app ID — and, citing Yahoo/Tech, that
+  Steam + R1 does not work in Desktop Mode, where Print Screen through
+  Spectacle is the capture instead. Shotport (read in the search results
+  this run): "a tiny program that lives on your Deck and serves your
+  screenshots to any phone on the same wifi" — "Tap one and it lands in your
+  gallery" — "One price. Yours forever. ... €9.99 one-time" with early access
+  free — third-party, not Valve's, not in the Steam store. KDE Connect
+  (MakeUseOf, read in the search results this run) and Warpinator (Android
+  Authority, read in the search results this run) move files between the Deck
+  and a PC, not a phone USB drive. No Valve page in this article documents
+  the QR link, the Shotport route, or a Deck-side USB copy, and all three are
+  labelled third-party wherever they appear.
+- Search phrasings (scored first-hand this run): phrasing 1, "save Steam Deck
+  photos to USB from Android" — generic phone-to-USB guides (thedroidguy,
+  sekin.in, sync.miciniti), a file-manager app page, our own storage-full
+  article, and GameRant's Deck guide (Deck to PC via Steam app upload, the
+  Shotty plugin, Desktop Mode USB) — no Steam-Deck-photos-to-USB guide, no
+  joined guide; phrasing 2, "Steam Deck screenshots download to phone gallery
+  export USB drive" — third-party Deck guides (tech-insider, Half-Glass
+  Gaming, decky.net, Shotport, deckgamer) that describe the phone send and
+  then go to Desktop Mode USB, a wifi serve, or a PC — no
+  Steam-Deck-photos-to-USB guide, no joined guide; phrasing 3, "how to
+  transfer Steam Deck photos videos to USB drive Android phone" — TheGamer
+  (Send to Phone), deckgamer (Desktop Mode USB), KDE Connect (MakeUseOf),
+  generic phone-to-USB guides (itechfaqs, pixoneye), and Android Authority
+  (Deck to PC) — the phone send and the Deck-side USB copy, never a USB drive
+  plugged into the phone — no Steam-Deck-photos-to-USB guide, no joined
+  guide. No Steam-Deck-photos-to-USB guide exists on any phrasing.
+- Own site: 0 "steam deck" hits in WORKLOG.md (whole file, 18,365 lines,
+  read this run at base 3a83e32); 0 "steam deck" hits in searches.md whole
+  file (36,243 lines, read this run at base 3a83e32 — including the "Not a
+  gap" section, lines 5871–23072 — no kill; 0 "steam" hits in the whole file
+  either); 0 "steam-deck-photos-to-usb" slugs in feed.xml (253 items),
+  sitemap.xml (257 urls), blog index, llms.txt, llms-full.txt, searches.md,
+  WORKLOG.md before writing; live slug steam-deck-photos-to-usb.html 404
+  (verified this run via curl, HTTP 404; playstation-5-photos-to-usb.html
+  returns 200 and meta-quest-photos-to-usb.html returns 200 as controls); no
+  docs/steam-deck-photos-to-usb.html. Article file:
+  docs/steam-deck-photos-to-usb.html. Never scored, never killed. Steam Deck
+  is the fifth game console in the series (six security cameras live —
+  Reolink WL-334, Arlo WL-335, Wyze WL-338, Ring WL-339, Tapo WL-354, Aqara
+  WL-356 — plus Eufy KILLED WL-336, Blink KILLED WL-337, Nest Doorbell
+  KILLED WL-355; eight dashcams live, two mirrorless cameras live, three
+  smart glasses live, two pet cameras live, one bird-feeder camera live;
+  Nintendo Switch WL-357 is the first game console, Meta Quest WL-358 the
+  second and the first VR headset, PlayStation 5 WL-359 the third, Xbox
+  WL-360 KILLED).
+- NOT a re-dispatch: the game-console frame is the console-to-phone send,
+  not the phone-to-USB copy; the generic phone-to-USB guides and our own
+  transfer article cover the copy half only. The third-party transfer guides
+  describe the send correctly and then stop at the phone or go to a PC or to
+  the Deck's own USB drive, and Valve's own pages name no
+  save-straight-to-USB step on the phone — neither closes the gap.
+  Un-kill only if Valve removes the phone send step and the on-phone
+  destination from its own pages AND no current guide joins the query.
+  Do not re-dispatch. Query 307 stays assigned to this row.
