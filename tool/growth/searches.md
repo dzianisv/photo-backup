@@ -35454,3 +35454,146 @@ unchanged (already "Back up photos & videos to a USB disk").
   on-phone destination (gallery, album, or folder), and no current guide
   joins the query.
   Do not re-dispatch. Query 301 stays unassigned.
+### 302. "Save Aqara photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 302 (WL-356).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  an Aqara photo on Android, taken in the app, saved onto the phone, onto a USB
+  drive plugged into the phone, no computer — with the screenshot step stated
+  (Aqara's own manual: the Screenshot button, "Click to take a screenshot of
+  the current screen, and the picture will be saved in the phone's local
+  album."), the destination stated honestly as your phone's local album with
+  NO folder named (Aqara's own manual: "Local recording: Click to record the
+  current video screen and keep it in the phone's local album for at least 5
+  seconds." — and "Screenshot/Recording: Can save screenshot and screen
+  recording videos locally on the phone."), the capture scope stated (take the
+  screenshot in live view; the manual Screenshot saves straight to your
+  phone's local album with no export step, unlike Tapo, whose screenshot sits
+  on a Download page inside the app until you export it; the motion-detection
+  push video is 12 seconds, saved in the cloud for up to 7 days; the video
+  message is 15 seconds, saved in the cloud for up to 7 days), the cloud
+  corner stated honestly (the manual Screenshot needs no subscription — only
+  the longer cloud history does: Aqara's own forum says the HomeGuardian
+  plans keep footage for 14 to 90 days, and that pricing is not listed
+  publicly — check the HomeGuardian Service section under your Profile in the
+  Aqara Home app; third-party reviews report about $4.99 a month or $49.99 a
+  year for one camera and about $9.99 a month or $99.99 a year for unlimited
+  cameras, for up to 90 days of cloud history — reported prices, not Aqara's
+  own; the 10-day iCloud history through HomeKit Secure Video is a viewing
+  history, not a file on the phone), and the bulk route marked as the computer
+  job it is (pull the microSD card — G2H up to 32 GB, G3 up to 128 GB exFAT
+  or FAT32, G350/E1/G410 up to 512 GB — read it on a computer with a card
+  reader; Aqara's own manuals name no folder layout for the card; the NAS
+  route writes recordings to a shared folder over SAMBA, a home-network job,
+  not a phone job).
+- Gate: PASS (Aqara's own sources, read first-hand this run, Dec 1,
+  2026 — see the gate note below). Aqara's own manual names the
+  screenshot step AND your phone's local album as its destination — a
+  destination ON the phone, the same class as Wyze's "phone's album or
+  gallery" and Ring's "mobile device's camera roll", which passed, and
+  stronger than Furbo, whose help centre names only your phone's storage
+  with no gallery word. But Aqara names NO folder path on its own pages at
+  all — no DCIM, no folder name of any kind. So the article states the
+  destination as Aqara names it (your phone's local album) and checks by file
+  name and date in the gallery, never by a path or a folder it types. Unlike
+  Reolink, which DOES name a shared folder on the phone, Aqara names nothing
+  — so there is NO From-picker route for just the Aqara photos, and the
+  article says so, rather than claiming a test that never ran. And unlike
+  Petcube, whose cloud clips need a Care subscription to save, Aqara's manual
+  screenshot needs no subscription at all — only the longer cloud history
+  does — so the article states that, instead of claiming the screenshot is
+  paywalled.
+- Gate note (verified from Aqara's own sources + code at base 9cc416f
+  this run): screenshot step + destination — Aqara's own Aqara Home App
+  Installation and Connection User Manual (read first-hand this run via the
+  manuals.plus verbatim mirror, crawled 2026-12-01 00:29 UTC; corroborated
+  word for word by the manualspro.net mirror): the live-view feature list —
+  "Screenshot: Click to take a screenshot of the current screen, and the
+  picture will be saved in the phone's local album." — and "Local recording:
+  Click to record the current video screen and keep it in the phone's local
+  album for at least 5 seconds." — and the settings chapter —
+  "Screenshot/Recording: Can save screenshot and screen recording videos
+  locally on the phone." — and "Album Management: Can view/edit the picture
+  and video contents in the album." — and the G2H user guide repeats it:
+  "Screen shot: Captures a screenshot of the current screen, saved to the
+  phone's local album." Hosting caveat, stated rather than hidden: Aqara's
+  own support site support.aqara.com returned HTTP 500 when checked this run
+  (attempted once, not retried), and Aqara's own manuals index page is a
+  JavaScript product selector with no crawlable manual links — so the manual
+  was read from a verbatim mirror of Aqara's published manual, not from an
+  aqara.com-hosted copy; the words are Aqara's, the host is not. Aqara's own
+  aqara.com-hosted Camera Hub G3 manual PDF was also read first-hand this run
+  (crawled 2026-12-01 00:29 UTC) and contains no "Screenshot" line at all —
+  it is a hardware setup manual only — cited here only for the card capacity
+  (microSD up to 128 GB, exFAT/FAT32) and the 10-day iCloud history. The
+  subscription half — Aqara's own manual: "Motion Detection: After this
+  function is enabled, when the camera detects a moving object, the device
+  will raise an alarm and push a short video. The video will be saved in the
+  cloud." — and "Push Video Notifications: Including short push videos
+  generated by motion detection, sound detection, and automation interaction.
+  They are saved in the cloud. Each video is 12 seconds and can be saved for
+  up to 7 days." — and "Video message: The video message is saved in the
+  cloud by long pressing the function button on the top of the device for 3
+  seconds. Each video is 15 seconds and can be saved for up to 7 days." — and
+  Aqara's own forum, HomeGuardian Details (forum.aqara.com, read this run):
+  the cloud plans keep footage for 14 to 90 days depending on the plan, the
+  Plus plan supports up to 99 cameras while the Pro plan is for a single
+  camera, and "the specific pricing for these cloud service plans isn't
+  listed publicly" — check the "HomeGuardian Service" section under your
+  Profile in the Aqara Home app. Third-party reviews report about $4.99 a
+  month or $49.99 a year for one camera and about $9.99 a month or $99.99 a
+  year for unlimited cameras, for up to 90 days of cloud history — reported
+  prices, labelled as such in the article, never stated as Aqara's own. The
+  doorbell half — Aqara's own manual documents the Screenshot button for the
+  camera hubs and names NO doorbell snapshot step; the only source naming a
+  doorbell Snapshot step is a third-party doorbell guide
+  (surveillanceguides.com, read this run): "Snapshot: Tap the camera icon to
+  take a photo during live view. Images are saved to your phone's gallery."
+  — labelled third-party in the article, kept apart from Aqara's own hub
+  step. The card half — Aqara's own G3 manual PDF (aqara.com, read
+  first-hand this run): "Local Storage: MicroSD card (supports products with
+  CLASS 4 or above, compatible with exFat and FAT32 file formats, and
+  supports a maximum capacity of 128GB)" — and the G2H manual: microSD up to
+  32 GB, CLASS 4 or above — and the manual's recording section: full-time
+  recording 24 hours a day in one-minute segments, event recording 30 seconds
+  per event, loop recording overwriting the earliest video — and "Correlation
+  event: This function can only be configured after the microSD card is
+  inserted." The network half — Aqara's own manual: "The device only
+  supports 2.4 GHz Wi-Fi networks, not 5 GHz networks."
+- Search phrasings (scored first-hand this run): phrasing 1, "save Aqara
+  photos to USB from Android" — Aqara's own Instagram reel about the G350
+  storage settings (NAS, Local Storage up to 512 GB, Cloud Storage through
+  HomeGuardian for up to 90 days — a storage menu, not a phone step) plus
+  generic phone-to-USB guides (Samsung community, YouTube, Dr.Fone,
+  Coolmuster, FotoSafe) — no Aqara-photos-to-USB guide, no joined guide;
+  phrasing 2, "Aqara camera photos download to phone gallery export
+  snapshots" — Aqara's own manuals (G5 Pro, G3, G100, E1 — storage options,
+  no export-to-USB step) plus third-party reviews — the screenshot step and
+  your phone's local album live in Aqara's own pages, not in any guide, and
+  no guide joins them to a USB drive; phrasing 3, "how to transfer Aqara
+  camera hub photos videos to USB drive" — Aqara's own forum tutorial on
+  storage settings (cloud paid for 90 days, local on microSD, NAS over
+  SAMBA) plus third-party reviews and store pages — no Aqara guide at all, no
+  joined guide. No Aqara-photos-to-USB guide exists on any phrasing.
+- Own site: 0 "aqara" hits in WORKLOG.md (whole file, 18,341 lines, read
+  this run at base 9cc416f); 0 "aqara" hits in searches.md "Not a gap"
+  section (lines 5871–22905, read — the section starts at line 5871 "## Not
+  a gap (scored, no article)"); 0 "aqara-photos-to-usb" slugs in feed.xml
+  (249 items), sitemap.xml (253 urls), blog index, llms.txt, llms-full.txt,
+  searches.md, WORKLOG.md before writing; live slug
+  aqara-photos-to-usb.html 404; live URL 404 (aqara-photos-to-usb.html,
+  verified this run via curl, HTTP 404; bird-buddy live URL returns 200 as a
+  control); no docs/aqara-photos-to-usb.html. Article file:
+  docs/aqara-photos-to-usb.html. Never scored, never killed.
+  Aqara is the sixth security camera in the series (Reolink LIVE, WL-334,
+  Query 283; Arlo LIVE, WL-335, Query 284; Wyze LIVE, WL-338, Query 287;
+  Ring LIVE, WL-339, Query 288; Tapo LIVE, WL-354, Query 300; Eufy KILLED,
+  WL-336; Blink KILLED, WL-337; Nest Doorbell KILLED, WL-355, Query 301 —
+  video-doorbell frame, not the camera-hub frame).
+- NOT a re-dispatch: the security-camera frame is the live-tap/screenshot-
+  to-phone capture, not the phone-to-USB copy; the generic phone-to-USB
+  guides and our own transfer article cover the copy half only. The G350
+  storage-settings reel is a storage menu, not a phone step, and Aqara's own
+  pages name no save-straight-to-USB step — it does not close the gap.
+  Un-kill only if Aqara removes the Screenshot step and the local-album save
+  from its own pages AND no current guide joins the query.
+  Do not re-dispatch. Query 302 stays assigned to this row.
