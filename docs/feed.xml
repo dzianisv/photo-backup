@@ -1756,5 +1756,12 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <description>An Aqara photo isn't on your phone until you take it in the Aqara Home app — Screenshot saves it to your phone's local album. Then back it up to USB.</description>
     </item>
+    <item>
+      <title>Save Nintendo Switch photos to USB from Android — SnapDisk</title>
+      <link>https://dzianisv.github.io/photo-backup/nintendo-switch-photos-to-usb.html</link>
+      <guid>https://dzianisv.github.io/photo-backup/nintendo-switch-photos-to-usb.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A Switch photo isn't on your phone until you send it there — Send to Smartphone sends it to your smart device. Then back it up to USB.</description>
+    </item>
 </channel>
 </rss>

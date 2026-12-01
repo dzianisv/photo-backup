@@ -35597,3 +35597,173 @@ unchanged (already "Back up photos & videos to a USB disk").
   Un-kill only if Aqara removes the Screenshot step and the local-album save
   from its own pages AND no current guide joins the query.
   Do not re-dispatch. Query 302 stays assigned to this row.
+### 303. "Save Nintendo Switch photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 303 (WL-357).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a Switch photo on Android, sent from the console, saved onto the phone, onto a USB
+  drive plugged into the phone, no computer — with the send step stated
+  (Nintendo's own support: Album, then a screenshot or video capture, then Sharing
+  and Editing, then Send to Smartphone, then Only This One or Send a Batch, then
+  scan the QR code — and "Once the connection is established, the screenshots
+  and/or videos will be sent to the smart device and the thumbnail(s) will be
+  displayed on the smart device."), the destination stated honestly as your smart
+  device with NO folder named (Nintendo's own pages name no folder path at all —
+  no DCIM, no Downloads, no folder name of any kind — and your smart device is the
+  phone itself, not a folder the picker points at), the capture scope stated (send
+  the screenshot from the Album; up to 10 screenshots and one video capture per
+  wireless batch; system version 11.0.0 or later; the tap-and-hold download in the
+  phone browser is third-party-only — Nintendo's own page never describes how the
+  displayed thumbnail becomes a file), the Switch 2 half stated honestly (upload
+  from the Album to the Nintendo Switch App, then "To download the file to your
+  device, select Save." — Nintendo's own pages; uploaded files are saved on the
+  server for 30 days and then deleted automatically, up to 100 files per Nintendo
+  Account; no Nintendo Switch Online membership needed for the screenshot
+  upload, download or share, by Nintendo's own FAQ), and the bulk route marked as
+  the computer job it is (Copy to a Computer via USB Connection — Nintendo's own
+  Ver. 11.0.0 update notes — plus the microSD card pull; the card folder layout
+  /Nintendo/Album/ is third-party-reported, a forum thread, not Nintendo's word).
+- Gate: PASS (Nintendo's own sources, read first-hand this run, Dec 1,
+  2026 — see the gate note below). Nintendo's own support names the send step AND
+  your smart device as its destination — a destination ON the phone, the same
+  class as Furbo's "saves automatically on your mobile device" and "saved on your
+  mobile phone's storage", which passed, and the Switch 2 half is stronger still:
+  Nintendo's own download page gives the Save verb — "To download the file to
+  your device, select Save." But Nintendo names NO folder path on its own pages:
+  no DCIM, no Downloads, no folder name of any kind. So the article states the
+  destination as Nintendo names it (your smart device) and checks by file name and
+  date in the gallery, never by a path or a folder it types. Unlike Reolink, which
+  DOES name a shared folder on the phone, Nintendo names nothing — so there is NO
+  From-picker route for just the Switch photos, and the article says so, rather
+  than claiming a test that never ran. And unlike the camera cases, where the
+  screenshot saves straight to the phone, the Switch send only displays the
+  thumbnail until it is downloaded — so the article states the browser download as
+  third-party-only (one guide: tap and hold each item and select Download; the
+  saved media can then be found in the device's Downloads folder), instead of
+  claiming Nintendo documents it.
+- Gate note (verified from Nintendo's own sources + code at base ddf13c5
+  this run): send step + destination — Nintendo's own support page "How to
+  Transfer Screenshots and Video Captures to a Smart Device Wirelessly on Nintendo
+  Switch" (en-americas-support.nintendo.com, a_id/53138, read first-hand this run,
+  crawled 2026-12-01 01:31 UTC), for Nintendo Switch, Nintendo Switch Lite and
+  Nintendo Switch - OLED Model: "How to transfer game screenshots and video
+  captures from Nintendo Switch to a smart phone, tablet, or other smart device
+  through a wireless connection." — and "Note: Some software does not support
+  transferring screenshots and videos." — and the steps — "1. From the HOME Menu,
+  select Album. 2. Choose a screenshot or video capture. 3. Select Sharing and
+  Editing. 4. Select Send to Smartphone. 5. Choose Only This One or Send a Batch.
+  6. Use the camera on your smart device to scan the QR code displayed on the
+  Nintendo Switch console." — and "Once the connection is established, the
+  screenshots and/or videos will be sent to the smart device and the thumbnail(s)
+  will be displayed on the smart device." — and "Up to 10 screenshots and one
+  video capture can be transferred wirelessly at one time." Nintendo's own
+  troubleshooting page "Unable to Transfer Screenshots and Video Captures to a
+  Smart Device Wirelessly using a Nintendo Switch" (a_id/53665, read first-hand
+  this run, crawled 2026-12-01 01:33 UTC) repeats the cap — "Up to 10 screenshots
+  and 1 video capture can be transferred wirelessly at one time." — and the
+  source — "Game screenshots and video captures that are saved on the Nintendo
+  Switch system memory or on a microSD card can be transferred wirelessly to a
+  smart device." — and the manual route — "If you are unable to scan the QR Code,
+  click Trouble Connecting at the bottom of the console screen or press the (+)
+  Button on the controller to display the network information necessary to
+  establish the wireless connection." — SSID, Security, Password, the password
+  changing each time — and "If the access point on your smart device does not
+  change to your Nintendo Switch, try temporarily disabling mobile data on your
+  smart device." The Switch 2 half — Nintendo's own "How to Upload Screenshots
+  and Videos from Nintendo Switch 2 to the Nintendo Switch App" (a_id/68386, read
+  first-hand this run, crawled 2026-12-01 01:34 UTC): "Follow these steps to
+  upload screenshots and videos you've captured on Nintendo Switch 2 to the
+  Nintendo Switch App for smart devices." — and "Uploaded screenshots and videos
+  are saved on the server for 30 days. After this point, they will be deleted
+  automatically." — and "Up to 100 files can be stored per Nintendo Account." —
+  and "Some software does not support uploading screenshots and videos." — and
+  the steps — Album from the HOME Menu, select a screenshot/video or the Quick
+  Actions icon on the left menu, "Using the Quick Actions menu, up to 100 files
+  can be uploaded in a single batch", press the A Button, "Select Upload to Smart
+  Device", select a user account, "Select Upload to begin uploading." — and "Once
+  the files are uploaded, you can save or share the files on your smart device
+  from the Nintendo Switch App." — and the auto half — "You can set up your
+  screenshots and videos to automatically upload to the Nintendo Switch App as
+  soon as you capture them. Select the Upload Settings icon on the left side of
+  the Album, then scroll to Automatic Uploads to enable or disable this feature."
+  — and "If you aren't currently connected to the internet, you can queue uploads
+  to begin as soon as you are connected again." Nintendo's own "How to Download
+  or Share Screenshots and Videos from the Nintendo Switch App" (a_id/68387, read
+  first-hand this run, crawled 2026-12-01 01:34 UTC): "Follow these steps to save
+  or share screenshots and videos you've uploaded from Nintendo Switch 2 to the
+  Nintendo Switch App for smart devices." — and "Uploaded screenshots and videos
+  are saved on the server for 30 days. After this point, they will be deleted
+  automatically." — and "Up to 100 files can be stored per Nintendo Account." —
+  and "Users under the age of 13 cannot share screenshots or videos." — and the
+  steps — "1. Open the Nintendo Switch App on your smart device. 2. Select the
+  Album icon on the bottom right. 3. Tap an individual file, or tap Select to
+  pick up to ten. 4. To download the file to your device, select Save. 5. To
+  share it, select Share." Nintendo's own Nintendo Switch App Overview and FAQ
+  (a_id/26938, read first-hand this run, crawled 2026-12-01 01:38 UTC): "Some
+  features are now available to all Nintendo Switch 2 or Nintendo Switch owners,
+  even without a paid Nintendo Switch Online membership." — and "Features that can
+  be used without a membership" includes "Uploading, downloading, and sharing
+  screenshots and videos taken on Nintendo Switch 2" — and "Please note that this
+  feature is not available on Nintendo Switch, which has other methods to move
+  screenshots and videos to a smart device." — and "The features for voice chat
+  and sharing screenshots/videos uploaded from Nintendo Switch 2 are restricted to
+  Nintendo Account holders who are age 13 and older." — and "Please note that
+  users under the age of 13 cannot share screenshots and videos directly from the
+  app." The version half — Nintendo's own Ver. 11.0.0 update notes, read first-hand
+  this run as carried verbatim by two independent guides (Nintendo Life, SwitchBrew,
+  word-identical): "Users can now transfer screenshots and videos from Album to
+  their smart devices." — and "Users can wirelessly connect their smart devices
+  to Nintendo Switch to transfer the screenshots and videos saved within their
+  Album." — and "For screenshots, users can transfer a maximum of 10 screenshots
+  and 1 video capture at once." — and "A new Copy to a Computer via USB Connection
+  feature was added under System Settings > Data Management > Manage Screenshots
+  and Videos." — and "Users can use a USB cable to connect Nintendo Switch to
+  their computers to copy the screenshots and videos saved under Album." — and "A
+  USB charging cable [model HAC-010] or a USB-IF certified USB cable that supports
+  data transfer is required to connect to a computer." Hosting caveat, stated
+  rather than hidden: the 11.0.0 notes were read from the two verbatim carriers,
+  not from a Nintendo-hosted change-history page — the words are Nintendo's, the
+  hosts are not; everything else quoted here was read first-hand from Nintendo's
+  own support pages. The third-party half — one guide (GeekToGeekMedia, read in
+  the search results this run): "For each video or screenshot on the page, tap and
+  hold on the item and select [Download]" — and "You can now find each piece of
+  media you saved in your device's Downloads folder." — the only folder name
+  anywhere, third-party, labelled as such in the article; Nintendo Life and
+  SlashGear describe the same tap-and-hold download without naming a folder; the
+  30-second video figure and the square Capture button on the left Joy-Con come
+  from Nintendo Life's Switch 2 guide, third-party, labelled as such; the
+  /Nintendo/Album/ dated-folder layout comes from a Benchmark Reviews forum
+  thread, third-party, labelled as such.
+- Search phrasings (scored first-hand this run): phrasing 1, "save Nintendo
+  Switch photos to USB from Android" — third-party transfer guides (GeekToGeekMedia,
+  Nintendo Life) plus a forum thread (Switch-to-phone, phone-to-Mac) — no
+  Switch-photos-to-USB guide, no joined guide; phrasing 2, "Nintendo Switch
+  screenshots download to phone gallery export USB drive" — third-party transfer
+  guides (eloutput/itigic, Nintendo Life) plus the same forum thread — the send
+  step and your smart device live in Nintendo's own pages, not in any guide, and
+  no guide joins them to a USB drive; phrasing 3, "how to transfer Nintendo Switch
+  photos videos to USB drive Android phone" — Nintendo Life plus third-party
+  transfer guides (EasyOSX, AnExplorer, itigic) — USB-C to a computer, microSD to
+  a computer, Switch to phone — no Switch-photos-to-USB guide, no joined guide.
+  No Nintendo-Switch-photos-to-USB guide exists on any phrasing.
+- Own site: 0 "nintendo" hits in WORKLOG.md (whole file, 18,347 lines, read
+  this run at base ddf13c5); 0 "nintendo" hits in searches.md whole file
+  (35,599 lines, read this run at base ddf13c5 — including the "Not a gap"
+  section, lines 5871–22905, read — no kill); 0 "nintendo-switch-photos-to-usb"
+  slugs in feed.xml (250 items), sitemap.xml (254 urls), blog index, llms.txt,
+  llms-full.txt, searches.md, WORKLOG.md before writing; live slug
+  nintendo-switch-photos-to-usb.html 404 (verified this run via curl, HTTP 404;
+  aqara-photos-to-usb.html returns 200 and bird-buddy-photos-to-usb.html returns
+  200 as controls); no docs/nintendo-switch-photos-to-usb.html. Article file:
+  docs/nintendo-switch-photos-to-usb.html. Never scored, never killed.
+  Nintendo Switch is the first game console in the series (six security cameras
+  live — Reolink WL-334, Arlo WL-335, Wyze WL-338, Ring WL-339, Tapo WL-354,
+  Aqara WL-356 — plus Eufy KILLED WL-336, Blink KILLED WL-337, Nest Doorbell
+  KILLED WL-355; eight dashcams live, two mirrorless cameras live).
+- NOT a re-dispatch: the game-console frame is the console-to-phone send, not
+  the phone-to-USB copy; the generic phone-to-USB guides and our own transfer
+  article cover the copy half only. The third-party transfer guides describe the
+  send correctly and then stop at the phone, and Nintendo's own pages name no
+  save-straight-to-USB step — neither closes the gap.
+  Un-kill only if Nintendo removes the Send to Smartphone step and the
+  smart-device save from its own pages AND no current guide joins the query.
+  Do not re-dispatch. Query 303 stays assigned to this row.
