@@ -1749,5 +1749,12 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <description>A Tapo photo isn't on your phone until you take it in the Tapo app — Screenshot saves it to Download, then to your phone's album. Then back it up to USB.</description>
     </item>
+    <item>
+      <title>Save Aqara photos to USB from Android — SnapDisk</title>
+      <link>https://dzianisv.github.io/photo-backup/aqara-photos-to-usb.html</link>
+      <guid>https://dzianisv.github.io/photo-backup/aqara-photos-to-usb.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>An Aqara photo isn't on your phone until you take it in the Aqara Home app — Screenshot saves it to your phone's local album. Then back it up to USB.</description>
+    </item>
 </channel>
 </rss>
