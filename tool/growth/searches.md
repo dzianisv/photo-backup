@@ -36385,3 +36385,162 @@ unchanged (already "Back up photos & videos to a USB disk").
   Un-kill only if Valve removes the phone send step and the on-phone
   destination from its own pages AND no current guide joins the query.
   Do not re-dispatch. Query 307 stays assigned to this row.
+### 308. "Save Instax photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Fujifilm publishes no volume). Briefed as Query 308 (WL-362).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a Pal 2 photo on Android, transferred from the camera to the phone with the
+  instax Pal app and saved to the camera roll, onto a USB drive plugged into the
+  phone, no computer — with the transfer step stated (Fujifilm's own Pal 2 launch
+  release, September 15, 2026: transfer captured images to the dedicated app at
+  high speed over USB-C, about 0.7 seconds per image, then "saved to the
+  smartphone camera roll"), the destination stated honestly as the camera roll
+  with NO folder named (Fujifilm's own pages name no folder path at all — no
+  DCIM, no Downloads, no folder name of any kind — and the camera roll is the
+  phone's photo library, not a folder the picker points at), the capture scope
+  stated (Pal 2 digital photos with instax frames, plus the original Pal on the
+  same app; the analog-print route stated honestly as the UP! scan, which Fujifilm
+  keeps in the app's own collection with no camera roll named; the hybrid route
+  stated honestly as the microSD card reader — third-party only, and the Evo app
+  transfers printed images only), and the bulk routes marked as the third-party
+  jobs they are (the microSD reader and the PC copy — the PC copy
+  Fujifilm-documented as a computer job, not a phone job).
+- Gate: PASS (Fujifilm's own sources, read first-hand this run, Dec 1, 2026 — see
+  the gate note below). Fujifilm's own launch release names the transfer step AND
+  the camera roll as its destination — a destination ON the phone, the same class
+  as Furbo's "saves automatically on your mobile device" and "saved on your mobile
+  phone's storage", which passed, and Nintendo's "sent to the smart device" with
+  its Save verb, which passed, and Meta's "Tap Download to save the media to
+  your phone.", which passed, and Sony's "Select Download to save the capture to
+  your device.", which passed — and the Instax half is stronger still: Fujifilm
+  names the camera roll itself, not just the phone. But Fujifilm names NO folder
+  path on its own pages: no DCIM, no Downloads, no folder name of any kind. So
+  the article states the destination as Fujifilm names it (the camera roll) and
+  checks by file name and date in the gallery, never by a path or a folder it
+  types. Unlike Reolink, which DOES name a shared folder on the phone, Fujifilm
+  names nothing — so there is NO From-picker route for just the Pal 2 photos, and
+  the article says so, rather than claiming a test that never ran. And unlike
+  the camera cases, where the screenshot saves straight to the phone, the Pal 2
+  photo needs two steps — the transfer and then the save to the camera roll — and
+  a photo that is only visible in the app is not a file at all.
+- Gate note (verified from Fujifilm's own sources + code at base 31e0ba0
+  this run): transfer step + destination — Fujifilm's own Pal 2 launch release
+  (fujifilm.com/jp/en/news/hq/13922, read first-hand this run by direct fetch,
+  crawled 2026-12-01 05:29 UTC): "After connecting Pal 2 to the dedicated app
+  via Bluetooth, users can transfer captured images to the app at high speed by
+  connecting Pal 2 to a smartphone through the USB Type-C terminal. Images can
+  be transferred in approximately 0.7 seconds per image at most." — and "Images
+  transferred to the dedicated app can be edited with adjustments such as
+  brightness and contrast, saved to the smartphone camera roll, or shared easily
+  on social media platforms." — and "Compatible with iPhone devices equipped
+  with a USB Type-C connector (iOS 16 or later) and Android devices (Android 12
+  or later)." Fujifilm's own Pal 2 product page (instax.com/pal2/en/, read
+  first-hand this run by direct fetch, crawled 2026-12-01 05:34 UTC): "Transfer
+  photos to the app right after you take them" — and "High-Speed Transfer to Your
+  Smartphone" — "Pair the camera with the dedicated app via Bluetooth, then
+  connect your camera to the smartphone's USB Type-C port for fast photo transfer
+  - about 0.7 seconds per image. Wireless Bluetooth transfer is also available."
+  — and "The instax Pal2 (digital camera) does not itself print instax photos;
+  an instax Link Series smartphone printer or hybrid instant cameras (each sold
+  separately) is required to print." — and "If you have already installed the app,
+  please make sure you are running version v2.0.0 or later." Fujifilm's own Pal 2
+  user guide (instax.com/pal2/assets/pdf/manual_wwen_202609.pdf, read first-hand
+  this run by direct fetch, crawled 2026-12-01 05:38 UTC): "You can transfer
+  captured images to a smartphone app. You can transfer images by either plugging
+  the camera directly into your smartphone's Type-C cable port or by pairing the
+  camera." — transfer steps: launch the app, tap [Select photo transfer method],
+  connect the camera, select [Transfer via USB Type-C], move the lever right;
+  "When the message [Transfer complete] appears on the LCD Screen, the transfer
+  is complete." — Android first-connection note: swipe down, tap "Connected to
+  FI054", select [INSTAX Pal] — and, twice: "By default, when you transfer
+  captured images to the app, the captured data on the camera side will be
+  deleted. If you want to keep the shooting data on the camera, you can change
+  the settings in the app." — and "When removing a memory card from the instax
+  Pal 2 before transferring images to the app, images will no longer be
+  transferred to the app. Image data remains on the memory card, simply transfer
+  them to a PC or other device via a card reader." — and the Gallery promise:
+  transferred shots "can then be viewed in the app's gallery or saved to your
+  smartphone." — and "The instax Pal 2 can store approximately 100 images on its
+  internal memory" with microSD/SDHC/SDXC up to 2 TB; 10MP 3776x2832, 1MP
+  1280x960. The instax Pal app listing (Google Play, Fujifilm's own listing text,
+  read first-hand this run, crawled 2026-12-01 05:34 UTC): "This app is designed
+  exclusively for the FUJIFILM palm-sized photography devices instax Pal and
+  instax Pal 2." — "High-speed transfer: Use a USB Type-C connection to transfer
+  photos from the camera to the app. Wireless transfer via Bluetooth is also
+  supported." — "Gallery: View, manage, save and share your photos all from
+  within the app." — "Recommended OS: Android 12 or later" — free. The UP! half
+  is Fujifilm's own too — and it FAILS half (b) on its own: Fujifilm's own instax
+  UP! page (instax.com/up/en/, read first-hand this run by direct fetch, crawled
+  2026-12-01 05:29 UTC, all 212 lines): "Scan any size instax photo with your
+  Smartphone to save it, digitally." — "Organize your collection of scanned
+  instax photos." — "Share your gallery across social media" — and the FAQ: "Any
+  instax mini, SQUARE or WIDE film sold by FUJIFILM can be scanned into the
+  instax UP! App." No camera roll, no export, no folder anywhere on the page:
+  the scans live "digitally in one place", the app's collection. Fujifilm's own
+  UP! launch release (fujifilm.com/au/en/news/hq/9206, March 8, 2023, read in
+  the search results this run): users "can scan INSTAX prints including frames
+  on their smartphone and convert them into digital data that can be saved on the
+  phone" — saved on the phone, not to the camera roll, and no folder named. The
+  Evo half is Fujifilm's own too: Fujifilm's own mini Evo user guide
+  (instax.jp/mini_evo/common/manuals/manual_naen_type_c.pdf, read first-hand this
+  run by direct fetch, crawled 2026-12-01 05:38 UTC): "Printed Image Transfer
+  Function: Send images that were previously printed with the camera to the
+  INSTAX MINI EVO App and save them as INSTAX frame images on your Smartphone."
+  — and "The USB port cannot be used for data transfer." — and photos save "to
+  either the main unit or a micro SD card (sold separately)". The microSD copy
+  itself is third-party: lemonee life (Instagram reel, Dec 3, 2024, read in the
+  search results this run): remove the microSD from the Evo's side slot, Ugreen
+  reader into the Android phone, file manager, SD card storage, select the photos,
+  move to internal storage, visible in the gallery — and mikaylakuehn (Instagram
+  reel, Mar 4, 2026): the app transfers printed photos only, with the white
+  border; microSD transfers do not keep the frame. The X-series near-miss is
+  Fujifilm's own but the wrong camera line: Fujifilm's own X-series manuals
+  (app.fujifilm-dsc.com, read in the search results this run) document USB CARD
+  READER mode + Camera Importer for the X-A7/X-E4 — not instax, and the Evo's
+  USB port cannot transfer data.
+- Search phrasings (scored first-hand this run): phrasing 1, "save Instax photos
+  to USB from Android" — generic phone-to-USB guides (thedroidguy, groovypost,
+  cellularnews, YouTube), our own storage-full article — no Instax-photos-to-USB
+  guide, no joined guide; phrasing 2, "transfer Instax photos to USB Android
+  phone backup" — Pal 2 transfer guides (umatechnology, Fujifilm's own Pal 2 user
+  guide, the instax Pal app Play listing), Evo microSD reels, the Wide 400
+  article — the phone transfer and the computer copy, never a USB drive plugged
+  into the phone — no joined guide; phrasing 3, "how to save Fujifilm Instax
+  photos to USB drive from phone" — Fujifilm's own X-series USB manuals (wrong
+  camera line), our own SD-card article, a generic computer-first USB guide — no
+  Instax-photos-to-USB guide, no joined guide. No Instax-photos-to-USB guide
+  exists on any phrasing.
+- Own site: 0 "instax" hits in WORKLOG.md (whole file, 18,373 lines, read this
+  run at base 31e0ba0); 0 "instax" hits in searches.md whole file (36,387 lines,
+  read this run at base 31e0ba0 — including the "Not a gap" section, lines
+  5871–23072 — no kill; the 54 "fujifilm" hits in searches.md are the Query 250
+  X-series kill (WL-301, see below) and passing mentions, never Instax); 0
+  "instax-photos-to-usb" slugs in feed.xml (254 items), sitemap.xml (258 urls),
+  blog index, llms.txt, llms-full.txt, searches.md, WORKLOG.md before writing;
+  live slug instax-photos-to-usb.html 404 (verified this run via browser.open,
+  HTTP 404; playstation-5-photos-to-usb.html returns 200 as control); the
+  fujifilm-prefixed alternate slug 404 too (verified this run via browser.open,
+  HTTP 404); no docs/instax-photos-to-usb.html. Article file:
+  docs/instax-photos-to-usb.html. Never scored, never killed. Instax Pal 2 is the
+  first instant camera in the series (six security cameras live — Reolink WL-334,
+  Arlo WL-335, Wyze WL-338, Ring WL-339, Tapo WL-354, Aqara WL-356 — plus Eufy
+  KILLED WL-336, Blink KILLED WL-337, Nest Doorbell KILLED WL-355; eight dashcams
+  live, two mirrorless cameras live, three smart glasses live, two pet cameras
+  live, one bird-feeder camera live; Nintendo Switch WL-357 is the first game
+  console, Meta Quest WL-358 the second and the first VR headset, PlayStation 5
+  WL-359 the third, Xbox WL-360 KILLED, Steam Deck WL-361 the fifth).
+- NOT a re-dispatch: the WL-301 kill (Query 250, Nov 28, 2026) killed "save
+  Fujifilm photos to USB from Android" for the X-series flow only — XApp /
+  Camera Remote / Camera Importer on X-T50, X-M5, X-A7, X100V, GFX100S II,
+  X-T30 II — under the old folder gate ("no named folder, KILL"), and its entry
+  never mentions instax, Pal, UP!, or any instant camera (verified by a full read
+  of the entry this run; 0 "instax" hits in the whole searches.md file). The
+  Instax flow is a different product line with different apps and a different
+  vendor-named destination — the camera roll, named by Fujifilm's own Pal 2
+  launch release — and the Pal 2 release postdates the WL-301 kill. The
+  third-party transfer guides describe the phone transfer correctly and then stop
+  at the phone or go to a computer, and Fujifilm's own pages name no
+  save-straight-to-USB step on the phone — neither closes the gap. The generic
+  phone-to-USB guides and our own transfer article cover the copy half only.
+  Un-kill only if Fujifilm removes the camera-roll save step from its own Pal 2
+  pages AND no current guide joins the query.
+  Do not re-dispatch. Query 308 stays assigned to this row.
