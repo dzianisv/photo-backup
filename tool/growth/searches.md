@@ -23192,6 +23192,112 @@ demand is read off competitor install velocity instead (see
   photo app, or folder), and no current guide joins the query. Do not
   re-dispatch.
 
+- "save Owlet photos to USB from Android" /
+  "transfer Owlet camera photos to USB drive Android phone"
+  (briefed as Query 310, Dec 1, 2026): NOT a gap — KILLED Dec 1, 2026
+  (WL-364). Gate FAIL: Owlet's own sources name the Save step but
+  name NO on-phone destination for it. Half (a) — the video step —
+  is documented: Owlet's own "Capture and View Video Clips" help
+  article gives the step — "Video clips will be viewable in the
+  Owlet App and can be saved to your mobile device prior to
+  expiration." — and "In order to save a clip, just select the clip
+  you want to save and hit the share button. You will have the option
+  to save the video to your device, or share it via your preferred
+  platform." But half (b) fails outright: the only destination Owlet
+  names anywhere is "to your device" / "to your mobile device" —
+  "Accessible clips can be saved to your device to share your
+  favorite moments with family and friends." — no camera roll, no
+  gallery, no photo library, no photo app, no folder, no DCIM. The
+  Save step ends at "save the video to your device" with no
+  destination. This is the same shape as the Nanit kill (WL-346,
+  Query 295) and the CuboAi kill (WL-363, Query 309): vendor says
+  "saved to your device" without naming the gallery. Contrast with
+  every live row: Petcube names "the Camera roll on iPhone or the
+  Gallery on Android" (WL-348), Furbo names "your mobile phone's
+  storage" (WL-347), Ring names "mobile device's camera roll", Wyze
+  names "phone's album or gallery". Owlet has no equivalent sentence
+  anywhere in its own sources.
+  Gate evidence (verified first-hand this run, Dec 1, 2026,
+  07:27 UTC): Owlet's own "Capture and View Video Clips"
+  (support.owletcare.com/hc/en-us/articles/38141129533453-Capture-
+  and-View-Video-Clips, read first-hand this run, crawled
+  2026-12-01 07:27 UTC): "The Owlet Dream Sight can capture video
+  clips on sound, motion & cry detection events." — and "Video clips
+  will be ~10 seconds long, and will capture up to 3-5 seconds before
+  the event so that you know what caused the event to occur." — and
+  "Video clips will be viewable in the Owlet App and can be saved to
+  your mobile device prior to expiration." — and "Accessible clips can
+  be saved to your device to share your favorite moments with family
+  and friends." — and "How to save or share my video clips?" — "In
+  order to save a clip, just select the clip you want to save and hit
+  the share button. You will have the option to save the video to
+  your device, or share it via your preferred platform." — the only
+  destination named in the whole article is "your device" / "your
+  mobile device". ABSENCE SEARCHES (the article read in full
+  first-hand this run, 72 lines): "camera roll" 0, "gallery" 0,
+  "photo library" 0, "photo app" 0, "DCIM" 0, "folder" 0 — so the
+  article names no on-phone destination of any kind.
+  Owlet's own FAQ (owletcare.ch/en/pages/haufig-gestellte-fragen-
+  20260715, read first-hand this run, crawled 2026-12-01 07:27 UTC)
+  is the same wording: "CAN I SHARE MY VIDEO WITH OTHERS?" — "Yes,
+  you can save the video in the Owlet app and download it to your
+  device to then share it with your partner or friends." — and "HOW
+  LONG ARE VIDEO CLIPS STORED?" — "Video clips are accessible in the
+  Owlet Dream App for 7 days. From there, clips can be saved to your
+  device and shared with your loved ones. Please note that clips are
+  automatically deleted after 7 days and cannot be recovered." —
+  also no destination. ABSENCE SEARCHES (the page read in full
+  first-hand this run, 187 lines): "camera roll" 0, "gallery" 0,
+  "photo library" 0.
+  Owlet's own "Dream Sight Smart Baby Monitoring User Guide"
+  (manuals.plus/owlet/dream-sight-smart-baby-monitoring-manual, the
+  vendor's guide as hosted on manuals.plus, read first-hand this
+  run, crawled 2026-12-01 07:27 UTC) is the same again: "Video clips
+  can be captured when sound, motion, or crying are detected in
+  Baby's room. Clips will be viewable in the Owlet App and can be
+  saved to your mobile device prior to expiration." — and the share
+  button options are "Delete the video from the account", "Share the
+  video", "Save video to your device" — "to your device" again, no
+  gallery. ABSENCE SEARCHES (whole page): "camera roll" 0, "photo
+  library" 0.
+  Third-party does NOT pass the gate: a HowToTechInfo Owlet Cam 2
+  review says "These recordings save to your phone's camera roll" —
+  third-party, not Owlet's own source, and the gate counts only the
+  vendor's own sentence (Xbox precedent). No Owlet page names a
+  camera-roll/gallery destination.
+  Search phrasings (first-hand this run): phrasing 1, "save Owlet
+  photos to USB from Android" — generic Android-to-USB guides only
+  (thedroidguy, drfone, coolmuster, pixoneye, YouTube, Facebook
+  reels) — no joined Owlet-photos-to-USB guide; phrasing 2, "Owlet
+  Dream Sight save video to camera roll Owlet app FAQ" — Owlet's own
+  support article, FAQ and product pages (all "to your device", no
+  destination) plus the third-party review — no joined guide;
+  phrasing 3, "owletcare.com FAQ save video download device Owlet
+  Dream app" — the same vendor sources, no joined guide. No
+  dedicated Owlet-photos-to-USB guide exists on any phrasing — but
+  the gate fails first, so the absence of a guide does not save it.
+  Own site: 0 "owlet" hits in WORKLOG.md (whole file, 18,381 lines)
+  and in searches.md (whole file, 36,668 lines, at base 27e6c3e —
+  grep this run, supervisor claim check agrees; the "Not a gap" tail
+  read this run ends with the CuboAi kill, no Owlet entry); 0
+  "owlet" and 0 "owlet-photos-to-usb" in the live feed.xml and
+  sitemap.xml (curl, this run, HTTP 200, 0 hits); live slug
+  owlet-photos-to-usb.html 404 (curl, this run, HTTP 404;
+  nanit-photos-to-usb.html returns 404 as control); no
+  docs/owlet-photos-to-usb.html. Never scored, never killed. Owlet
+  is the third baby-monitor name tested (Nanit KILLED, Query 295,
+  WL-346, first; CuboAi KILLED, Query 309, WL-363, second; Furbo
+  LIVE, WL-347, Query 296, and Petcube LIVE, WL-348, Query 297, are
+  the pet cameras, a different frame). NOT a re-dispatch: the
+  baby-monitor frame is the camera-to-phone save, not the phone-to-
+  USB copy; the generic phone-to-USB guides and our own
+  videos-to-usb article cover the copy half only. Query 310 stays
+  unassigned.
+  Un-kill only if Owlet documents a photo/video download/save step in
+  the Owlet Dream app AND names the on-phone destination (camera roll,
+  gallery, photo app, or folder), and no current guide joins the query.
+  Do not re-dispatch.
+
 ## Winners and what changed
 - "save Moultrie photos to USB from Android" /
   "transfer Moultrie trail camera photos to USB drive Android phone"
