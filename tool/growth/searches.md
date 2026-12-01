@@ -35906,3 +35906,170 @@ unchanged (already "Back up photos & videos to a USB disk").
   Un-kill only if Meta removes the media-sync step and the phone Download from
   its own pages AND no current guide joins the query.
   Do not re-dispatch. Query 304 stays assigned to this row.
+### 305. "Save PlayStation 5 photos to USB from Android" — HOW-TO GAP
+- Volume: unknown (Play publishes no volume). Briefed as Query 305 (WL-359).
+- Difficulty: Low on the narrow angle. No guide in search covers the joined job —
+  a PS5 photo on Android, downloaded from the PlayStation App onto the phone,
+  onto a USB drive plugged into the phone, no computer — with the download step
+  stated (Sony's own support: in the PlayStation App, Library, then Captures,
+  and "Select Download to save the capture to your device."), the destination
+  stated honestly as your device with NO folder named (Sony's own pages name no
+  folder path at all — no DCIM, no Downloads, no folder name of any kind — and
+  your device is the device itself, not a folder the picker points at), the
+  capture scope stated (only screenshots from the Create Menu or Create button
+  shortcuts and videos under 3 minutes, non-4K, up to 1920x1080 are uploaded;
+  trophy moments and Activity Challenge auto-captures are not uploaded; content
+  captured before enabling is not available; captures are available in the app
+  for 14 days after they are created), the console-side route stated honestly
+  (Sony's own Media Gallery page: "You can also connect an USB drive device and
+  copy your captures to the device." — More, then Copy to USB Drive — a console
+  job, not a phone job, so SnapDisk cannot see it; the drive must be FAT or
+  exFAT, not USB extended storage), and the bulk routes marked as the
+  third-party jobs they are (the USB-cable phone-as-drive copy, the party-chat
+  workaround, and the computer copy — all third-party-reported).
+- Gate: PASS (Sony's own sources, read first-hand this run, Dec 1, 2026 — see
+  the gate note below). Sony's own support names the download step AND your
+  device as its destination — a destination ON the phone, the same class as
+  Furbo's "saves automatically on your mobile device" and "saved on your mobile
+  phone's storage", which passed, and Nintendo's "sent to the smart device" with
+  its Save verb, which passed, and Meta's "Tap Download to save the media to
+  your phone.", which passed — and the PS5 half is stronger still: Sony's own
+  PlayStation App page names the destination a second time as "your mobile
+  device's internal storage". But Sony names NO folder path on its own pages: no
+  DCIM, no Downloads, no folder name of any kind. So the article states the
+  destination as Sony names it (your device) and checks by file name and date in
+  the gallery, never by a path or a folder it types. Unlike Reolink, which DOES
+  name a shared folder on the phone, Sony names nothing — so there is NO
+  From-picker route for just the PS5 photos, and the article says so, rather
+  than claiming a test that never ran. And unlike the camera cases, where the
+  screenshot saves straight to the phone, the PS5 photo needs two steps — the
+  upload and then the Download — and a capture that is only visible in the app
+  is not a file at all.
+- Gate note (verified from Sony's own sources + code at base c6006c0
+  this run): download step + destination — Sony's own support page "How to
+  access PS5 game captures on PS App" (playstation.com/en-ie/support/games/
+  ps5-game-captures-ps-app/, read first-hand this run by direct fetch, crawled
+  2026-12-01 02:31 UTC): "By enabling this feature, your PS5 console will
+  begin to auto-upload game captures to the cloud. Your captures of games will
+  then be available in PlayStation App for 14 days after they are created on
+  your PS5 console." — and the upload scope — "Gameplay videos under 3 minutes
+  long that are non-4K." — and "Screenshots taken from the Create Menu or
+  Create button shortcuts." — and "You can share captures with your friends or
+  parties from the app, save them to your device, or post them on social media
+  platforms." — and the manual upload — "1. On your PS5 console go to your
+  games home and select Media Gallery. 2. Highlight your captures and press the
+  options button. 3. Select Upload to PlayStation App." — and "Once you have
+  enabled auto-upload, any supported screenshots and video clips captured on
+  your PS5 console will be automatically uploaded. You can see them on
+  PlayStation App by selecting Library > Captures. When viewing a capture on
+  PlayStation App you can: - Select Download to save the capture to your
+  device." — and the FAQ — "Video clips and screenshots of games are available
+  in this app for 14 days after you manually create them on your PS5 console.
+  Trophy moments and Activity Challenge auto-captures aren't uploaded." — and
+  "Your video clips up to 1920x1080 in resolution and up to 3 minutes in
+  duration are uploaded. Video clips saved in a higher resolution will not be
+  uploaded." — and "Do I need a PlayStation Plus subscription to use this
+  feature? No. Your captures are stored for 14 days on SIE's cloud servers in
+  order to make them available to you via PlayStation App." — and "You will
+  begin to see captures after this feature is enabled. Content captured on your
+  PS5 console before activating this feature is not available for sharing." —
+  and "Will deleting a screenshot or video on my console also delete it from
+  PlayStation App? No. Captures can still be accessed on PlayStation App for 14
+  days if the Capture setting has been enabled." Sony's own PlayStation App page
+  (playstation.com/en-hk/playstation-app/, read first-hand this run by direct
+  fetch, crawled 2026-12-01 02:31 UTC): "Automatically upload screenshots and
+  video clips from your PS5 console to the cloud and view them* via the Game
+  Captures feature of PlayStation App." — and "Share your captures from
+  PlayStation App to your friends and groups or to supported social media apps,
+  download captures from the app* to your mobile device's internal storage and
+  keep them for as long as you like." — and the footnote — "*Uploaded
+  screenshots and video clips are available to view on PlayStation App for 14
+  days from the date of upload. Only video clips up to three minutes created on
+  PS5 consoles can be uploaded. Some restrictions apply." Sony's own Media
+  Gallery page (playstation.com/en-hk/support/games/
+  ps5-media-gallery-view-screenshots/, read first-hand this run by direct fetch,
+  crawled 2026-12-01 02:33 UTC): "The Media Gallery app is your place to view
+  and manage all your screenshots and video clips. You can also connect an USB
+  drive device and copy your captures to the device." — and "Copy to USB Drive
+  — When you have an external USB storage device connected, you can copy the
+  capture to the connected device." — and "To copy to the USB drive, select a
+  capture in the Media Gallery and select ... More > Copy to USB Drive." Sony's
+  own storage page (playstation.com/en-za/support/hardware/
+  ps5-manage-storage-space/, read first-hand this run by direct fetch, crawled
+  2026-12-01 02:33 UTC): "You can only copy screenshots and video clips to a
+  USB drive. Media can't be copied from the USB drive to your console storage."
+  — and "You can use a commercially available USB drive that's formatted to FAT
+  or exFAT (but not as USB extended storage) to store files like screenshots and
+  PlayStation®4 saved data. Not all devices work with your console." The
+  third-party half — How-To Geek (read in the search results this run): "Use
+  the PlayStation app to quickly transfer captures under 3 minutes in length at
+  less than 4K resolution to your mobile device." — and "Download them to your
+  device by opening them and selecting the arrow icon in the bottom right
+  corner." — and its USB section, which is wrong for media and corrected in the
+  article: "You may need to format this drive using your PS5 under Settings >
+  Storage > USB Extended Storage > Format as USB Extended Storage before it can
+  be used." — Sony's own storage page says FAT or exFAT, not USB extended
+  storage. gameranx (read in the search results this run): "the image will save
+  onto your phone's camera roll" — the camera-roll name is third-party,
+  labelled as such in the article; Sony's own page names no folder. laptops251
+  (read in the search results this run): "After download, open the phone's
+  Photos (iOS) or Gallery (Android) to confirm the file is there." — also
+  third-party. NextGenConsole (read in the search results this run): "Sony's
+  capture guide gives supported captures a 14-day window in the app after
+  creation on the console." — and "Sony uses both 'under' and 'up to' three
+  minutes" — the ambiguity is real on Sony's own page ("under 3 minutes long"
+  in the body, "up to 3 minutes in duration" in the FAQ), and the article tells
+  the reader to stay below three minutes. seekingtech (read in the search
+  results this run): the USB-cable route — connect the Android phone to the PS5
+  with a USB cable, set File Transfer, Media Gallery, then Copy to USB Drive —
+  third-party, labelled as such. Android Police 2021 (read in the search results
+  this run): the party-chat workaround — send the capture in a party message,
+  open it in the app, tap Download — and its video limit: "If it's a video,
+  you're going to have to use a screen recorder to save it since there's no
+  option to download the video to your phone from the app." — a 2021 guide from
+  before the Captures feature, labelled as such. No Sony page in this article
+  documents the cable route, the party-chat download, or a social-share save,
+  and all three are labelled third-party wherever they appear.
+- Search phrasings (scored first-hand this run): phrasing 1, "save PlayStation
+  5 photos to USB from Android" — Sony's own captures and Media Gallery pages,
+  third-party transfer guides (How-To Geek, MakeUseOf, gameranx, laptops251,
+  seekingtech, NextGenConsole), a file-manager app page (AnExplorer), and a
+  console-USB guide — no PS5-photos-to-USB guide, no joined guide; phrasing 2,
+  "PS5 screenshots download to phone gallery export USB drive" — third-party
+  transfer guides (Android Police 2021, NextGenConsole, How-To Geek,
+  androidheadlines, techobservatory) that describe the phone download and then
+  go to a computer or to the console's USB drive — no PS5-photos-to-USB guide,
+  no joined guide; phrasing 3, "how to transfer PS5 photos videos to USB drive
+  Android phone" — the cable method (seekingtech), the file-manager page
+  (AnExplorer), androidheadlines, digistatement, and How-To Geek — the phone
+  download and the console USB copy, never a USB drive plugged into the phone —
+  no PS5-photos-to-USB guide, no joined guide. No
+  PlayStation-5-photos-to-USB guide exists on any phrasing.
+- Own site: 0 "playstation" word-boundary hits in WORKLOG.md (whole file,
+  18,359 lines, read this run at base c6006c0); 0 "playstation" word-boundary
+  hits in searches.md whole file (35,908 lines, read this run at base c6006c0 —
+  including the "Not a gap" section, lines 5871–22904 — no kill; 0 "ps5"
+  word-boundary hits in the whole file either); 0
+  "playstation-5-photos-to-usb" slugs in feed.xml (252 items), sitemap.xml (256
+  urls), blog index, llms.txt, llms-full.txt, searches.md, WORKLOG.md before
+  writing; live slug playstation-5-photos-to-usb.html 404 (verified this run via
+  curl, HTTP 404; nintendo-switch-photos-to-usb.html returns 200 and
+  meta-quest-photos-to-usb.html returns 200 as controls); no
+  docs/playstation-5-photos-to-usb.html. Article file:
+  docs/playstation-5-photos-to-usb.html. Never scored, never killed. PlayStation
+  5 is the third game console in the series (six security cameras live —
+  Reolink WL-334, Arlo WL-335, Wyze WL-338, Ring WL-339, Tapo WL-354, Aqara
+  WL-356 — plus Eufy KILLED WL-336, Blink KILLED WL-337, Nest Doorbell KILLED
+  WL-355; eight dashcams live, two mirrorless cameras live, three smart glasses
+  live, two pet cameras live, one bird-feeder camera live; Nintendo Switch
+  WL-357 is the first game console, Meta Quest WL-358 the second and the first
+  VR headset).
+- NOT a re-dispatch: the game-console frame is the console-to-phone download,
+  not the phone-to-USB copy; the generic phone-to-USB guides and our own
+  transfer article cover the copy half only. The third-party transfer guides
+  describe the download correctly and then stop at the phone or go to a computer
+  or to the console's own USB drive, and Sony's own pages name no
+  save-straight-to-USB step on the phone — neither closes the gap.
+  Un-kill only if Sony removes the app Download step and the on-device
+  destination from its own pages AND no current guide joins the query.
+  Do not re-dispatch. Query 305 stays assigned to this row.
