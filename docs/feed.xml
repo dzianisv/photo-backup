@@ -1791,5 +1791,12 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <description>A Pal 2 photo isn't on your phone until you save it — Fujifilm names the step: save it to the camera roll on your phone.</description>
     </item>
+    <item>
+      <title>Save photos to USB from Android — SnapDisk</title>
+      <link>https://dzianisv.github.io/photo-backup/save-photos-to-usb.html</link>
+      <guid>https://dzianisv.github.io/photo-backup/save-photos-to-usb.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Every photo source in one place: get the photo onto your phone first, then back it up to a USB drive with SnapDisk — oldest-first, no computer.</description>
+    </item>
 </channel>
 </rss>

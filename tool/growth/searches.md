@@ -36772,3 +36772,8 @@ unchanged (already "Back up photos & videos to a USB disk").
   Un-kill only if Fujifilm removes the camera-roll save step from its own Pal 2
   pages AND no current guide joins the query.
   Do not re-dispatch. Query 308 stays assigned to this row.
+### 311. Consolidation (WL-365): 255 how-to guides into one page
+- Owner decision Dec 1, 2026: the 255 live how-to guides are now one page — docs/save-photos-to-usb.html — with one short section per source (anchor id = the old slug) and every old guide page kept as a redirect stub to its section. Nothing was deleted and no kill entry was touched.
+- Each section keeps its guide's own title and its own meta wording for the transfer step — the meta is the article's own one-sentence summary of its verified step — plus "Then back it up to a USB drive with SnapDisk" where the meta does not already say it (8 sections: avif, gif, instax, jxl, ntfs, steam-deck, wd-my-cloud, webp). Where the vendor names no folder, the page says so; no folder was invented anywhere.
+- The 5 comparison guides (snapdisk-vs-*) and the 8 generic guides keep their own meta wording too — they have no transfer step of their own, and their sections say what they are instead of inventing one.
+- Query 311 stays assigned to this consolidation note. The daily article mill is stopped (owner decision Dec 1, 2026); no new standalone guide is created.
