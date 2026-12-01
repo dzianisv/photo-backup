@@ -23070,6 +23070,128 @@ demand is read off competitor install velocity instead (see
   library, gallery, or folder), and no current guide joins the query.
   Do not re-dispatch.
 
+- "save CuboAi photos to USB from Android" /
+  "transfer CuboAi camera photos to USB drive Android phone"
+  (briefed as Query 309, Dec 1, 2026): NOT a gap — KILLED Dec 1, 2026
+  (WL-363). Gate FAIL: CuboAi's own help centre names the Save step
+  but names NO on-phone destination for it. Half (a) — the photo step
+  — is documented: CuboAi's own "CuboAi Monitor 3 'Auto Photo/Video
+  Capture'" article gives the step — "To save photos, you can click on
+  any photo on the moment wall, then click "Save" in the top right
+  corner to save a single photo, or click the "..." icon and choose
+  "Save all photos & videos" to save all photos and videos on the
+  moment wall at once." But half (b) fails outright: the only
+  destination CuboAi names anywhere is "to their phones" — "Parents
+  can easily save these photos directly to their phones." — no camera
+  roll, no gallery, no photo library, no photo app, no folder, no
+  DCIM. The Save step ends at "click "Save"" with no destination.
+  This is the same shape as the Nanit kill (WL-346, Query 295):
+  vendor says "saved on the phone" without naming the gallery.
+  Contrast with every live row: Petcube names "the Camera roll on
+  iPhone or the Gallery on Android" (WL-348), Furbo names "your mobile
+  phone's storage" (WL-347), Ring names "mobile device's camera roll",
+  Wyze names "phone's album or gallery". CuboAi has no equivalent
+  sentence anywhere in its own sources.
+  Gate evidence (verified first-hand this run, Dec 1, 2026,
+  06:27 UTC): CuboAi's own "CuboAi Monitor 3 'Auto Photo/Video
+  Capture'" (help.getcubo.com/hc/en-us/articles/39502534850329-
+  CuboAi-Monitor-3-Auto-Photo-Video-Capture, read first-hand this
+  run, crawled 2026-12-01 06:27 UTC): "The Auto Photo/Video Capture
+  is a patented technology developed by CuboAi that automatically
+  recognizes large or unique movements of babies such as turning
+  over, kicking, twisting, biting their hands/feet, staring at the
+  baby monitor, crying, or just generally smiling." — and "Cubo Ai is
+  expected to provide 3 to 12 photos per day, consolidating photos
+  every 12 hours and sending mobile push notifications" — and "The
+  automatically captured photos will be added to CuboAi App's
+  Homepage on the Moments Wall and will be displayed in reverse
+  chronological order (with the most recent ones on top). You may view
+  photos/videos captured on the Moments Wall." — and "Photos taken by
+  AI or manually will be compiled in the CuboAi app's home screen
+  under the Baby Moments Wall. Each day, 3–12 photos are generated
+  and organized chronologically by your baby's age. Parents can easily
+  save these photos directly to their phones." — the only destination
+  named in the whole article — and "How to save and manually delete
+  photos/videos" — "1. To save photos, you can click on any photo on
+  the moment wall, then click "Save" in the top right corner to save a
+  single photo, or click the "..." icon and choose "Save all photos &
+  videos" to save all photos and videos on the moment wall at once."
+  — and "2. If you'd like to delete any automatically captured
+  photos, simply navigate to the album of the day, select the photo
+  you'd like to delete, click on the ellipses in the upper right-hand
+  corner, and choose whether you'd like to delete the photo selected
+  or all photos from that day. Please note that the photos cannot be
+  recovered once deleted." — and the storage half — "Photos/videos
+  taken by the Auto Photo/Video Capture function will be kept on the
+  Moments Wall in reverse chronological order. If you have CuboAi
+  Care Premium activated, you can enjoy 30 days of Moments Wall
+  storage or if you have the CuboAi Care Ultimate plan, you will have
+  90 days of Moments Wall storage. (The photos/videos will be
+  automatically deleted after the set period)." — Moments Wall
+  storage, not a phone destination. ABSENCE SEARCHES (the article
+  read in full first-hand this run, 103 lines): "camera roll" 0,
+  "gallery" 0, "photo library" 0, "photo app" 0, "DCIM" 0, "folder" 0
+  — so the article names no on-phone destination of any kind.
+  CuboAi's own "CuboAi Plus 'Auto Photo/Video Capture'"
+  (help.getcubo.com/hc/en-us/articles/36358886520601-CuboAi-Plus-
+  Auto-Photo-Video-Capture, read first-hand this run, crawled
+  2026-12-01 06:29 UTC) is the same text with 5–10 photos a day
+  instead of 3–12: the same Save steps and the same "You can easily
+  save these photos directly to your phones." — also no destination.
+  CuboAi's own "CuboAi Monitor 3 App User Guide"
+  (help.getcubo.com/hc/en-us/articles/39210882057241-CuboAi-Monitor-
+  3-App-User-Guide, read first-hand this run, crawled 2026-12-01
+  06:27 UTC) gives no save-to-phone step at all: the Moment Wall is
+  where "Photos/videos taken by Auto Photos/Videos Capture and Daily
+  Highlights time-lapse videos will be displayed" — a view, not a
+  file — and the only "save" is the warning "Reminder: Notification
+  Wall videos will be converted to photos after 72 hours. Please
+  remember to save them before the deadline." — a save verb with no
+  step and no destination.
+  Third-party does NOT pass the gate: a parent review (mumslounge)
+  says "now I have it saved on my phone" — third-party, not CuboAi's
+  own source, and it names no gallery either. No third-party page
+  names a CuboAi save destination.
+  Search phrasings (first-hand this run): phrasing 1, "save CuboAi
+  photos to USB from Android" — our own Cubot article (Cubot is a
+  phone brand, WL-75, Query 43 — NOT CuboAi) plus CuboAi's own help
+  article plus generic Android-to-USB guides (thedroidguy,
+  groovypost, askfilo) — no joined CuboAi-photos-to-USB guide;
+  phrasing 2, "transfer CuboAi camera photos to USB drive Android
+  phone" — our own Cubot article again plus the same generic guides
+  (askfilo, thedroidguy, YouTube, sync.miciniti) — no joined guide;
+  phrasing 3, "CuboAi save photos phone gallery download Moments
+  Wall" — CuboAi's own Plus help article (same wording, no
+  destination), CuboAi product pages, parent reviews — no joined
+  guide. No dedicated CuboAi-photos-to-USB guide exists on any
+  phrasing — but the gate fails first, so the absence of a guide
+  does not save it.
+  Own site: 0 "cuboai" hits in WORKLOG.md (whole file, 18,381 lines,
+  read this run at base 5daef18); 0 "cuboai" hits in searches.md
+  (whole file, 36,546 lines, read this run at base 5daef18 —
+  including the "Not a gap" section, lines 5871–23072, read, no
+  kill — the 27 "cubo" hits in searches.md (lines 2992–3094) and 32
+  in WORKLOG.md (lines 13361–13517) are all Cubot, the phone brand
+  (Query 43 row and WL-75 row respectively), read, passing text,
+  NOT a kill); 0 "cuboai-photos-to-usb" slugs in feed.xml (255
+  items), sitemap.xml (259 urls), blog index, llms.txt, llms-full.txt,
+  searches.md, WORKLOG.md before writing; live slug
+  cuboai-photos-to-usb.html 404 (curl, this run, HTTP 404;
+  cubot-photos-to-usb.html returns 200 and nanit-photos-to-usb.html
+  returns 404 as controls); no docs/cuboai-photos-to-usb.html.
+  Never scored, never killed. CuboAi is the second baby-monitor name
+  tested (Nanit KILLED, Query 295, WL-346, first; Furbo LIVE,
+  WL-347, Query 296, and Petcube LIVE, WL-348, Query 297, are the
+  pet cameras, a different frame). NOT a re-dispatch: the
+  baby-monitor frame is the camera-to-phone save, not the phone-to-
+  USB copy; the generic phone-to-USB guides and our own
+  videos-to-usb article cover the copy half only. Query 309 stays
+  unassigned.
+  Un-kill only if CuboAi documents a photo download/save step in the
+  CuboAi app AND names the on-phone destination (camera roll, gallery,
+  photo app, or folder), and no current guide joins the query. Do not
+  re-dispatch.
+
 ## Winners and what changed
 - "save Moultrie photos to USB from Android" /
   "transfer Moultrie trail camera photos to USB drive Android phone"
