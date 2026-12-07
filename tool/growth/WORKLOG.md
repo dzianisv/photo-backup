@@ -1,3 +1,11 @@
+## WL-367 — Weekly reflection top three growth actions, week of Dec 7, 2026
+
+- Owner: Product lead. State: OPEN — filed by the Monday Dec 7 weekly reflection; these are the week's top three growth actions, in order.
+- 1. Play upload-key reset, then upload the v0.1.5 AAB (WL-31/WL-350 follow-up) — owner: Dzianis (reset) / product session (upload) — due Dec 8, 2026. Evidence: app record, store listing and pro_unlock ($9.99, ACTIVE) already exist in Play Console; v0.1.3 was rejected on Play Billing Library 7.1.1 (< 8.0.0 minimum) and v0.1.4 on the signing key (throwaway CI keystore); v0.1.5 carries the stable keystore and smoke-green 18/18, but Play still expects v0.1.3's unrecoverable key, so the one-time upload-key reset gates the upload. Downloads stay unknown until the listing is live — never invent.
+- 2. Submit SnapDisk to AlternativeTo with the WL-30 copy (WL-32) — owner: Growth lead (account: Dzianis) — due Dec 9, 2026. Copy ready verbatim in tool/growth/directories.md; 0 directory submissions made so far.
+- 3. Create the Medium publication and cross-post the consolidated mega page save-photos-to-usb.html with canonical back to GitHub Pages (WL-33, re-scoped Dec 7: the 255 guides were consolidated into one page Dec 1, WL-365/WL-366, so cross-post the one page, not 255 articles) — owner: Growth lead (publication: Dzianis) — due Dec 10, 2026. 0 Medium cross-posts so far.
+- Next step: action 1 first — it is the only gate between v0.1.5 and a live Play listing.
+
 ## WL-366 — Save photos to USB from Android: rewrite the mega page, one flow, one sentence per source
 
 - Owner: SEO/GEO lane lead. State: DONE — article PR #665 MERGED (76797e1, squash; build check SUCCESS); row PR #666 MERGED (cc3d244, squash; build check SUCCESS); branches deleted (remote 404). Row flipped to DONE by direct commit (parent settle, this run). Canonical checker reproduced independently by the parent (51 PASS / 1 FAIL — see Diff summary); staged payload byte-identical to PR head 44e427f (mega page md5 0dc502a7); blog-card fix commit f98e5a6 on the article branch. Live verified — see flip commit message. Staged payload in goal hidden_files/wl-366/ as a FLAT staged tree (docs/ + tool/ directly under wl-366/, no article-branch/ nesting — per task direction). Base: origin/main f1ac417 (WL-365 flip; mega page live at 72,601 B, 13 min read).
